@@ -1,0 +1,10 @@
+import PoincareResults
+
+#print axioms RieszPoincareDraft.cor_Rperturb_DRAFT
+#print axioms RieszPoincareDraft.cor_prescribed_gap_DRAFT
+#print axioms RieszPoincareDraft.cor_prescribed_well_DRAFT
+#print axioms RieszPoincareDraft.euclidModulatedLaw_agree_gap_DRAFT
+#print axioms RieszPoincareDraft.euclidModulatedLaw_agree_well_DRAFT
+#print axioms RieszPoincareDraft.pr_tag_euclid_DRAFT
+#print axioms RieszPoincareDraft.th_whole_DRAFT
+#print axioms RieszPoincareDraft.thm_boundedprofile_DRAFT

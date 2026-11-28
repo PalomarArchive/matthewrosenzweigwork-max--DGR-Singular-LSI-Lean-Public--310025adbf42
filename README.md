@@ -33,8 +33,12 @@ The source snapshot had successful source builds, kernel replays, and type/axiom
 
 The upstream snapshot is commit `664d3fdb102267d3e7440fd4889dc2fe1a354855`. No upstream runtime Git history is imported. Historical certificates and logs remain in the authors' original repository.
 
+## Diffusive Poincaré extension
+
+The [diffusive Poincaré extension](Poincare/Diffusive/) supplies separately buildable periodic and whole-space packages. Its scope, verification, and license are documented there.
+
 ## Citation
 
 See [CITATION.bib](CITATION.bib). This repository is a software source release; it is not a substitute for the forthcoming mathematical paper.
 
-No new license is assigned by this publication. Third-party dependencies retain their respective licenses.
+No new license is assigned to the original snapshot in `trials/`. Third-party dependencies retain their respective licenses.
