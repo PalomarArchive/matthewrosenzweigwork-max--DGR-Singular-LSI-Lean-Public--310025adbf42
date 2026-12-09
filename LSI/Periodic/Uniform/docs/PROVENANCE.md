@@ -1,0 +1,11 @@
+# Source provenance, licensing, and citation
+
+This is the Lean formalization of the uniform labeled inequalities from “Uniform logarithmic Sobolev inequalities for periodic gases with measurable reference densities.” The [results](RESULTS.md) state the mathematical scope. For citation, use this package title, the repository revision containing the package, and the theorem name `UniformLSI.uniform_labeled_inequalities`.
+
+The [module ledger](MODULE-PROVENANCE.tsv) records the SHA-256 of each of the 381 distributed source modules before and after export. The shared code hash records the bytes of each module after masking comments and discarding trailing spaces while retaining the code layout. The [declaration comparison](DECLARATION-PRESERVATION.tsv) records the same check for all 20 statement-facing definitions and exact signature hashes for the 11 theorem exports. The dependency manifest and toolchain file are copied from the checked source. See [verification](VERIFICATION.md) for the Lake configuration change.
+
+The four files in `UniformLSI.Lib.Port` carry forward earlier work within this formalization. [`Collision`](../UniformLSI/Lib/Port/Collision.lean) carries the collision proof, [`Entropy`](../UniformLSI/Lib/Port/Entropy.lean) the entropy nonnegativity proof, [`FourierUniqueness`](../UniformLSI/Lib/Port/FourierUniqueness.lean) the uniqueness proof, and [`HeatKernel`](../UniformLSI/Lib/Port/HeatKernel.lean) the heat-series proofs. The module ledger identifies the verified versions of those four files.
+
+The package imports [Mathlib at its pinned revision](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612). Mathlib is distributed under its [Apache 2.0 license](https://github.com/leanprover-community/mathlib4/blob/d13f23b723b8a846827a245b89c10fc7d3f11612/LICENSE). Lean and the transitive dependencies retain their own licenses. The package fetches these dependencies through Lake. The license for the separate Diffusive Poincaré package covers that package. No new redistribution license is granted here.
+
+Scott Armstrong's [LeanAutoformalizationSkills](https://github.com/scottnarmstrong/LeanAutoformalizationSkills/tree/ad66167fc8997111c3e227a50bdbca622ce69d20) (CC BY 4.0) guided preparation of this export. The package contains its own build instructions and audit.

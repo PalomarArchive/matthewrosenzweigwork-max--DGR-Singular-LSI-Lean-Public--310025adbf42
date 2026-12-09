@@ -1,0 +1,29 @@
+
+
+module
+
+public import Mathlib
+public import UniformLSI.Frozen.Torus
+public import UniformLSI.Frozen.FreqSq
+import UniformLSI.Provider.HeatKernelSummable
+
+@[expose] public section
+
+open MeasureTheory ProbabilityTheory
+open scoped ENNReal NNReal ContDiff
+
+namespace UniformLSI
+
+/-- The heat series converges at every point (the `tsum` fallback is inactive). -/
+theorem heatKernel_summable (d : ℕ) (t : Set.Ioi (0 : ℝ)) (x : Torus d) :
+    Summable fun k : Fin d → ℤ =>
+      Real.exp (-(4 * Real.pi ^ 2 * freqSq k * (t : ℝ))) * (UnitAddTorus.mFourier k x).re :=
+
+  by exact UniformLSI.Provider.heatKernel_summable d t x
+
+
+
+end UniformLSI
+
+end
+
