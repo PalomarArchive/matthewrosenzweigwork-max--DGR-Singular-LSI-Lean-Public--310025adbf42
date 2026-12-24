@@ -45,7 +45,10 @@ https://submit.palomar-registry.org with that commit. The repository's
 `formalization.yaml` describes the entire 11-export submission.
 The original proof code is preserved except for the one Mathlib API
 compatibility adjustment described in [the port record](docs/LEAN-4.35-PORT.md).
-The candidate wrappers are separate.
+The candidate wrappers are separate. The revised statement surface
+compiles using canonical Mathlib imports alone; the Solution imports
+that same statement surface before importing the original proofs.
+See [Comparator-typing repair](docs/COMPARATOR-TYPING.md).
 
 ## License
 

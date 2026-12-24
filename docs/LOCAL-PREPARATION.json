@@ -2,20 +2,22 @@
   "original_release": "61f22c57f231fe22baafd8a807df45dd05dbe05f",
   "candidate_toolchain": "leanprover/lean4:v4.35.0",
   "source_manifest_verified": 380,
-  "challenge_sha256": "6e8ffa1bd2ec265204c63019e25f7c8d2e577f50ad25479ef0b428635e92248f",
-  "solution_sha256": "afa2abb44d4f77e0d270e25f4a8b50b42070cbbe9b7e9df948bf3ba13545d4c0",
+  "challenge_sha256": "07c54b50d7e8df970df4f398f6af4d649efa00f8bf061c0b3537c8db9fba5ca9",
+  "solution_sha256": "91cea75cf1151d40d1681951c32e5d1d4d7d544900662e22e94ffb23f0be5e0a",
   "theorem_count": 11,
   "challenge_elaboration": {
     "exit_code": 0,
-    "intentional_sorry_warnings": 11
+    "intentional_sorry_warnings": 11,
+    "autoImplicit": false
   },
   "solution_transport_type_probe": {
     "exit_code": 0,
+    "autoImplicit": false,
     "qualification": "Signature-only surrogate originals with admitted proof placeholders outside candidate; this checks wrapper type compatibility, not proof certification."
   },
   "metadata_configuration_source_contract": {
     "result": "pass",
-    "source_files_checked": 384
+    "source_files_checked": 385
   },
   "proof_bearing_port_and_official_preflight": "pending",
   "strict_raw_type_diagnostic": {
@@ -34,5 +36,17 @@
     "repaired_sha256": "80a2b47a87822fc591135af112065e2fe74dc18f83bc83a30b1cb22f2cd96406",
     "same_old_api_calls_elsewhere": 0,
     "targeted_proof_expression_probe_exit": 0
-  }
+  },
+  "previous_official_preflight": {
+    "run_id": 51630394505,
+    "commit": "a664ed2a16f078ad0847fe21bfd286aa079d5309",
+    "solution_build": "passed, 9427 jobs",
+    "comparator": "rejected raw type for PalomarUniformLSI.heatKernel_fourierCoeff"
+  },
+  "statement_surface_sha256": "c6a210a0a80da4e83ba369f8950ac2893e339ebc2e083b7e162935e84524ef3c",
+  "statement_surface_elaboration": {
+    "exit_code": 0,
+    "autoImplicit": false
+  },
+  "revised_candidate_proof_bearing_preflight": "pending"
 }

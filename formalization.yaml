@@ -37,8 +37,7 @@ sources:
 related_formalizations:
 - id: https://github.com/matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public/tree/61f22c57f231fe22baafd8a807df45dd05dbe05f/LSI/Periodic/Uniform
   relationship: builds-on
-  note: 380 original released modules are copied verbatim and one has the documented Mathlib API adaptation. The Palomar wrapper uses independently
-    reproduced statement-facing definitions and transports the existing proofs.
+  note: 380 original released modules are copied verbatim and one has the documented Mathlib API adaptation. The Palomar wrapper uses a canonical-import-only statement surface and transports the existing proofs.
 status:
   scope: All 11 exports of the verified December periodic UniformLSI library. No whole-space logarithmic
     Sobolev inequality, mixtures, general manifolds, or out-of-range Riesz exponents are claimed.
@@ -62,12 +61,12 @@ review:
   notes: The original December release on Lean v4.34.1 reports 381 stock module replays, 11 standard-axiom
     checks, an independent root correspondence review, and a two-kernel Comparator acceptance of the main
     theorem. This candidate pins Lean v4.35.0 to meet present Palomar intake requirements. The
-    application proofs and newly packaged statement and solution surfaces must pass fresh Palomar preflight.
+    application proofs completed all 9,427 build jobs in the second official preflight; the revised independent statement surface needs a fresh Comparator preflight.
     The earlier root-only Comparator verdict is not asserted as verification of this candidate.
 fidelity:
   divergences: See the eleven documented deviations and zero substantiated external errata in docs/ERRATA-AND-DEVIATIONS.md.
     The 20 definitions and 11 theorem signatures are taken from the release and reproduced in a distinct
-    namespace; the Solution uses the original checked proofs under these definitions. Toolchain and dependency
+    namespace, with each full theorem type represented by a named closed proposition. Challenge and Solution use an identical canonical-import-only surface; the Solution uses the original checked proofs under these definitions. Toolchain and dependency
     pin are updated for Palomar compatibility; the only source adaptation is the documented one-line Mathlib API change in docs/LEAN-4.35-PORT.md.
 alignment:
   namespace: PalomarUniformLSI

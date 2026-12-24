@@ -10,8 +10,11 @@ published export SHA-256 ledger. One module now has the precisely recorded
 Lean 4.35 compatibility patch in [the port record](LEAN-4.35-PORT.md). All 20 public frozen definition bodies and 11 theorem signatures
 are reproduced in `PalomarUniformLSI`. Challenge imports only canonical Mathlib modules; its
 11 intentionally unproved theorem declarations have the exact statements.
-Solution imports the original frozen proofs, repeats the definition and
-statement surfaces, and applies the existing source declarations.
+The independent statement-only module `ULSIStatements` reproduces the
+20 definitions and turns the 11 frozen theorem types into closed
+proposition definitions. The Challenge contains the identical
+canonical-Mathlib-only surface. Solution imports that surface before
+the original frozen proofs and applies the existing source declarations.
 The single API adjustment does not alter a statement or mathematical argument. There are no admitted proofs in
 the candidate Solution.
 
@@ -22,8 +25,10 @@ Palomar minimum is 4.35.0-rc2, so this candidate pins stable Lean v4.35.0
 and Mathlib v4.35.0 (56a005855ea17e0b0958f73ec801ae140b0a1679), with
 its matching transitive dependency lockfile. The original Lake, dependency
 manifest and toolchain are preserved in docs for provenance.
-All candidate proof-bearing builds and official Comparator/Con-Ron
-checks remain pending; source verification from the older toolchain
+The second official preflight successfully built the whole Lean 4.35.0
+proof-bearing library, but its Comparator rejected the raw elaborated
+statement for one theorem. See [Comparator-typing repair](COMPARATOR-TYPING.md).
+The revised candidate still needs official Comparator/Con-Ron checks; source verification from the older toolchain
 must not be confused with verification of this port.
 
 The root Apache-2.0 license applies only to the code in this isolated

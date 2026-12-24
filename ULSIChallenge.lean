@@ -135,63 +135,70 @@ def gradientGraphClosure {d N : ℕ} (P : Measure (Config d N)) :
 
 /-- Entropy on its domain: if `F log F ∈ L¹` then `F ∈ L¹` and the formula is nonnegative
 (Jensen for `x log x`), so the `ofReal` in `entropyExt` never truncates. -/
-theorem entropyExt_formula_nonneg {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)
+def entropyExt_formula_nonnegStatement : Prop :=
+  ∀ {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)
     [IsProbabilityMeasure μ] (F : Ω → ℝ≥0) (hFm : AEMeasurable F μ)
-    (hFlog : Integrable (fun x => (F x : ℝ) * Real.log (F x)) μ) :
+    (hFlog : Integrable (fun x => (F x : ℝ) * Real.log (F x)) μ),
     Integrable (fun x => (F x : ℝ)) μ ∧
     0 ≤ ∫ x, (F x : ℝ) * Real.log (F x) ∂μ -
-      (∫ x, (F x : ℝ) ∂μ) * Real.log (∫ x, (F x : ℝ) ∂μ) := by sorry
+      (∫ x, (F x : ℝ) ∂μ) * Real.log (∫ x, (F x : ℝ) ∂μ)
 
 /-- The law does not depend on the kernel's value at the collision point `0`: it is
 the normalized Gibbs measure of any `g'` agreeing with `g_ε` off `0`. -/
-theorem gibbsLaw_collision_value {d N : ℕ} (s a : ℝ) (hd : 2 ≤ d) (hs : 0 ≤ s) (hsd : s < d)
+def gibbsLaw_collision_valueStatement : Prop :=
+  ∀ {d N : ℕ} (s a : ℝ) (hd : 2 ≤ d) (hs : 0 ≤ s) (hsd : s < d)
     (ha : 0 < a) (ε : ℝ≥0) (β : ℝ) (hβ : 0 ≤ β) (q : Fin N → Torus d → ℝ)
     (hqm : ∀ i, Measurable (q i)) (hq0 : ∀ i, ∀ᵐ x ∂torusHaar d, 0 ≤ q i x)
     (hq1 : ∀ i, ∫ x, q i x ∂torusHaar d = 1) (g' : Torus d → ℝ)
-    (hg' : ∀ x, x ≠ 0 → g' x = kernel d s a hd hs hsd ha ε x) :
+    (hg' : ∀ x, x ≠ 0 → g' x = kernel d s a hd hs hsd ha ε x),
     gibbsLaw s a hd hs hsd ha ε β hβ q hqm hq0 hq1 =
       (configHaar d N).withDensity fun X =>
-        ENNReal.ofReal (gibbsWeight g' β q X / ∫ Y, gibbsWeight g' β q Y ∂configHaar d N) := by sorry
+        ENNReal.ofReal (gibbsWeight g' β q X / ∫ Y, gibbsWeight g' β q Y ∂configHaar d N)
 
 /-- Well-definedness of (1.2) on its whole domain: the weight is integrable, `0 < Z`, and `P` is
 a probability measure. -/
-theorem gibbsLaw_wellDefined {d N : ℕ} (s a : ℝ) (hd : 2 ≤ d) (hs : 0 ≤ s) (hsd : s < d)
+def gibbsLaw_wellDefinedStatement : Prop :=
+  ∀ {d N : ℕ} (s a : ℝ) (hd : 2 ≤ d) (hs : 0 ≤ s) (hsd : s < d)
     (ha : 0 < a) (ε : ℝ≥0) (β : ℝ) (hβ : 0 ≤ β) (q : Fin N → Torus d → ℝ)
     (hqm : ∀ i, Measurable (q i)) (hq0 : ∀ i, ∀ᵐ x ∂torusHaar d, 0 ≤ q i x)
-    (hq1 : ∀ i, ∫ x, q i x ∂torusHaar d = 1) :
+    (hq1 : ∀ i, ∫ x, q i x ∂torusHaar d = 1),
     Integrable (gibbsWeight (kernel d s a hd hs hsd ha ε) β q) (configHaar d N) ∧
     0 < ∫ X, gibbsWeight (kernel d s a hd hs hsd ha ε) β q X ∂configHaar d N ∧
-    IsProbabilityMeasure (gibbsLaw s a hd hs hsd ha ε β hβ q hqm hq0 hq1) := by sorry
+    IsProbabilityMeasure (gibbsLaw s a hd hs hsd ha ε β hβ q hqm hq0 hq1)
 
 /-- For fixed parameters, the ordinary gradient form is closable (the closed graph is the
 graph of a function), and smooth tests supported away from every collision form a core. -/
-theorem gradientForm_closable_and_core (d : ℕ) (hd : 2 ≤ d) (s a qlo qhi : ℝ)
+def gradientForm_closable_and_coreStatement : Prop :=
+  ∀ (d : ℕ) (hd : 2 ≤ d) (s a qlo qhi : ℝ)
     (hs : 0 ≤ s) (hsd : s ≤ (d : ℝ) - 2) (ha : 0 < a) (hqlo : 0 < qlo) (hqhi : qlo ≤ qhi)
     (N : ℕ) (hN : 2 ≤ N) (β : ℝ) (hβ : 0 ≤ β) (ε : ℝ≥0)
     (q : Fin N → Torus d → ℝ) (hqm : ∀ i, Measurable (q i))
     (hqb : ∀ i, ∀ᵐ x ∂torusHaar d, qlo ≤ q i x ∧ q i x ≤ qhi)
-    (hq1 : ∀ i, ∫ x, q i x ∂torusHaar d = 1) :
+    (hq1 : ∀ i, ∫ x, q i x ∂torusHaar d = 1),
     let P := gibbsLaw s a hd hs (hsd.trans_lt (sub_lt_self (d : ℝ) two_pos)) ha ε β hβ q hqm
       (fun i => (hqb i).mono fun _ hx => hqlo.le.trans hx.1) hq1
     (∀ (f : Lp ℝ 2 P) (v w : Lp (Cover d N) 2 P),
       (f, v) ∈ gradientGraphClosure P → (f, w) ∈ gradientGraphClosure P → v = w) ∧
-    closure (collisionFreeGraph P) = gradientGraphClosure P := by sorry
+    closure (collisionFreeGraph P) = gradientGraphClosure P
 
 /-- Heat kernel: Fourier coefficients `e^{-4π²|k|²t}` (the defining property of `e^{tΔ}`). -/
-theorem heatKernel_fourierCoeff (d : ℕ) (t : Set.Ioi (0 : ℝ)) (k : Fin d → ℤ) :
+def heatKernel_fourierCoeffStatement : Prop :=
+  ∀ (d : ℕ) (t : Set.Ioi (0 : ℝ)) (k : Fin d → ℤ),
     UnitAddTorus.mFourierCoeff (fun x => (heatKernel d t x : ℂ)) k =
-      (Real.exp (-(4 * Real.pi ^ 2 * freqSq k * (t : ℝ))) : ℂ) := by sorry
+      (Real.exp (-(4 * Real.pi ^ 2 * freqSq k * (t : ℝ))) : ℂ)
 
 /-- The heat series converges at every point (the `tsum` fallback is inactive). -/
-theorem heatKernel_summable (d : ℕ) (t : Set.Ioi (0 : ℝ)) (x : Torus d) :
+def heatKernel_summableStatement : Prop :=
+  ∀ (d : ℕ) (t : Set.Ioi (0 : ℝ)) (x : Torus d),
     Summable fun k : Fin d → ℤ =>
-      Real.exp (-(4 * Real.pi ^ 2 * freqSq k * (t : ℝ))) * (UnitAddTorus.mFourier k x).re := by sorry
+      Real.exp (-(4 * Real.pi ^ 2 * freqSq k * (t : ℝ))) * (UnitAddTorus.mFourier k x).re
 
 /-- Exact source characterization of `g_ε` (`g_ε = e^{εΔ} g`):
 integrable on `(𝕋^d, m)`, Fourier coefficients `0` at `k = 0` and
 `a (2π|k|)^{s-d} e^{-4π²|k|²ε}` otherwise, and these determine it up to `m`-null sets. -/
-theorem kernel_characterization (d : ℕ) (s a : ℝ) (hd : 2 ≤ d) (hs : 0 ≤ s) (hsd : s < d)
-    (ha : 0 < a) (ε : ℝ≥0) :
+def kernel_characterizationStatement : Prop :=
+  ∀ (d : ℕ) (s a : ℝ) (hd : 2 ≤ d) (hs : 0 ≤ s) (hsd : s < d)
+    (ha : 0 < a) (ε : ℝ≥0),
     Integrable (kernel d s a hd hs hsd ha ε) (torusHaar d) ∧
     (∀ k : Fin d → ℤ,
       UnitAddTorus.mFourierCoeff (fun x => (kernel d s a hd hs hsd ha ε x : ℂ)) k =
@@ -201,28 +208,31 @@ theorem kernel_characterization (d : ℕ) (s a : ℝ) (hd : 2 ≤ d) (hs : 0 ≤
     (∀ h : Torus d → ℝ, Integrable h (torusHaar d) →
       (∀ k : Fin d → ℤ, UnitAddTorus.mFourierCoeff (fun x => (h x : ℂ)) k =
         UnitAddTorus.mFourierCoeff (fun x => (kernel d s a hd hs hsd ha ε x : ℂ)) k) →
-      h =ᵐ[torusHaar d] kernel d s a hd hs hsd ha ε) := by sorry
+      h =ᵐ[torusHaar d] kernel d s a hd hs hsd ha ε)
 
 /-- Off the exceptional collision point, the time integrand of (2.1) is integrable (the Bochner
 fallback is inactive pointwise). -/
-theorem kernel_integrand_integrable (d : ℕ) (s a : ℝ) (hd : 2 ≤ d) (hs : 0 ≤ s) (hsd : s < d)
-    (ha : 0 < a) (ε : ℝ≥0) (x : Torus d) (hx : ε ≠ 0 ∨ x ≠ 0) :
+def kernel_integrand_integrableStatement : Prop :=
+  ∀ (d : ℕ) (s a : ℝ) (hd : 2 ≤ d) (hs : 0 ≤ s) (hsd : s < d)
+    (ha : 0 < a) (ε : ℝ≥0) (x : Torus d) (hx : ε ≠ 0 ∨ x ≠ 0),
     Integrable (fun t : Set.Ioi (0 : ℝ) => (t : ℝ) ^ (((d : ℝ) - s) / 2 - 1) *
         (heatKernel d ⟨(t : ℝ) + ε, add_pos_of_pos_of_nonneg t.2 ε.2⟩ x - 1))
-      (volume.comap ((↑) : Set.Ioi (0 : ℝ) → ℝ)) := by sorry
+      (volume.comap ((↑) : Set.Ioi (0 : ℝ) → ℝ))
 
 /-- The labeled gradient does not depend on the chosen lift: at every point of the cover it is
 the Euclidean gradient of the lifted test. -/
-theorem labeledGradient_coverProj {d N : ℕ} (f : Config d N → ℝ) (hf : IsSmoothTest f)
-    (y : Cover d N) :
-    labeledGradient f hf (coverProj y) = gradient (f ∘ coverProj) y := by sorry
+def labeledGradient_coverProjStatement : Prop :=
+  ∀ {d N : ℕ} (f : Config d N → ℝ) (hf : IsSmoothTest f)
+    (y : Cover d N),
+    labeledGradient f hf (coverProj y) = gradient (f ∘ coverProj) y
 
 /-- Non-vacuity: every smooth labeled test lies in the smooth graph for every finite law; the
 `MemLp` side conditions in `smoothGraph` do not shrink the test class. -/
-theorem smooth_mem_smoothGraph (d N : ℕ) (P : Measure (Config d N)) [IsFiniteMeasure P]
-    (f : Config d N → ℝ) (hf : IsSmoothTest f) :
+def smooth_mem_smoothGraphStatement : Prop :=
+  ∀ (d N : ℕ) (P : Measure (Config d N)) [IsFiniteMeasure P]
+    (f : Config d N → ℝ) (hf : IsSmoothTest f),
     ∃ (h1 : MemLp f 2 P) (h2 : MemLp (labeledGradient f hf) 2 P),
-      (h1.toLp f, h2.toLp (labeledGradient f hf)) ∈ smoothGraph P := by sorry
+      (h1.toLp f, h2.toLp (labeledGradient f hf)) ∈ smoothGraph P
 
 /-- **Uniform labeled inequalities.** For `d ≥ 2`, `0 ≤ s ≤ d - 2`, `a > 0`, `B < ∞` and
 `0 < q₋ ≤ 1 ≤ q₊ < ∞` there are finite `C, C_P` depending only on these data such that for
@@ -230,9 +240,10 @@ every `N ≥ 2`, `β ∈ [0, B]`, `ε ≥ 0` (as `ε : ℝ≥0`) and measurable 
 `q₋ ≤ q_i ≤ q₊`, the law (1.2) is a probability measure and satisfies `Ent_P(f²) ≤ C 𝓔_P(f)`
 and `Var_P(f) ≤ C_P 𝓔_P(f)` for every labeled test in the closure of smooth functions in the
 graph norm. -/
-theorem uniform_labeled_inequalities (d : ℕ) (hd : 2 ≤ d) (s a B qlo qhi : ℝ)
+def uniform_labeled_inequalitiesStatement : Prop :=
+  ∀ (d : ℕ) (hd : 2 ≤ d) (s a B qlo qhi : ℝ)
     (hs : 0 ≤ s) (hsd : s ≤ (d : ℝ) - 2) (ha : 0 < a)
-    (hqlo : 0 < qlo) (hqlo1 : qlo ≤ 1) (hqhi : 1 ≤ qhi) :
+    (hqlo : 0 < qlo) (hqlo1 : qlo ≤ 1) (hqhi : 1 ≤ qhi),
     ∃ C CP : ℝ, ∀ N : ℕ, 2 ≤ N → ∀ β : ℝ, ∀ hβ : 0 ≤ β, β ≤ B → ∀ ε : ℝ≥0,
       ∀ q : Fin N → Torus d → ℝ, ∀ hqm : (∀ i, Measurable (q i)),
         ∀ hqb : (∀ i, ∀ᵐ x ∂torusHaar d, qlo ≤ q i x ∧ q i x ≤ qhi),
@@ -245,7 +256,29 @@ theorem uniform_labeled_inequalities (d : ℕ) (hd : 2 ≤ d) (s a B qlo qhi : �
           entropyExt P (fun X => ‖f X‖₊ ^ 2)
               ((Lp.aestronglyMeasurable f).aemeasurable.nnnorm.pow_const 2) ≤
             ENNReal.ofReal (C * ‖v‖ ^ 2) ∧
-          variance (fun X => f X) P ≤ CP * ‖v‖ ^ 2 := by sorry
+          variance (fun X => f X) P ≤ CP * ‖v‖ ^ 2
+
+theorem entropyExt_formula_nonneg : entropyExt_formula_nonnegStatement := by sorry
+
+theorem gibbsLaw_collision_value : gibbsLaw_collision_valueStatement := by sorry
+
+theorem gibbsLaw_wellDefined : gibbsLaw_wellDefinedStatement := by sorry
+
+theorem gradientForm_closable_and_core : gradientForm_closable_and_coreStatement := by sorry
+
+theorem heatKernel_fourierCoeff : heatKernel_fourierCoeffStatement := by sorry
+
+theorem heatKernel_summable : heatKernel_summableStatement := by sorry
+
+theorem kernel_characterization : kernel_characterizationStatement := by sorry
+
+theorem kernel_integrand_integrable : kernel_integrand_integrableStatement := by sorry
+
+theorem labeledGradient_coverProj : labeledGradient_coverProjStatement := by sorry
+
+theorem smooth_mem_smoothGraph : smooth_mem_smoothGraphStatement := by sorry
+
+theorem uniform_labeled_inequalities : uniform_labeled_inequalitiesStatement := by sorry
 
 end PalomarUniformLSI
 

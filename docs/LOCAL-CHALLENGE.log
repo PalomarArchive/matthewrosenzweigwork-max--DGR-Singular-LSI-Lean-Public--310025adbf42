@@ -1,11 +1,83 @@
-ULSIChallenge.lean:138:8: warning: declaration uses `sorry`
-ULSIChallenge.lean:147:8: warning: declaration uses `sorry`
-ULSIChallenge.lean:158:8: warning: declaration uses `sorry`
-ULSIChallenge.lean:168:8: warning: declaration uses `sorry`
-ULSIChallenge.lean:181:8: warning: declaration uses `sorry`
-ULSIChallenge.lean:186:8: warning: declaration uses `sorry`
-ULSIChallenge.lean:193:8: warning: declaration uses `sorry`
-ULSIChallenge.lean:208:8: warning: declaration uses `sorry`
-ULSIChallenge.lean:216:8: warning: declaration uses `sorry`
-ULSIChallenge.lean:222:8: warning: declaration uses `sorry`
-ULSIChallenge.lean:233:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:140:44: warning: Variable name `hFm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hFm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:141:5: warning: Variable name `hFlog` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hFlog
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:153:5: warning: Variable name `hg'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:173:72: warning: Variable name `hqhi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hqhi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:174:13: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:216:23: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:216:36: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:216:49: warning: Variable name `hsd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hsd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:217:5: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:217:42: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:246:22: warning: Variable name `hqlo1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hqlo1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:246:40: warning: Variable name `hqhi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hqhi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ULSIChallenge.lean:261:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:263:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:265:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:267:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:269:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:271:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:273:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:275:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:277:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:279:8: warning: declaration uses `sorry`
+ULSIChallenge.lean:281:8: warning: declaration uses `sorry`
