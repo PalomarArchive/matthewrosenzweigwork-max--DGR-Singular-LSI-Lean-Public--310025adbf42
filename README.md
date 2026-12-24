@@ -28,7 +28,7 @@ lake build Solution Challenge
 lake env lean Audit.lean
 ```
 
-The `Challenge` build emits intentional warnings for the 6 comparison theorem holes only; no such holes are permitted in the proof closure. The exact configuration is `comparator.json`. Run the pinned `Palomar preflight` workflow on the proposed public commit and inspect its full mechanical report before [registry submission](https://submit.palomar-registry.org/). The opposite-domain package is deliberately a distinct Lean project because the model modules share names.
+The `Challenge` build emits intentional warnings for the 6 comparison theorem holes only; no such holes are permitted in the proof closure. The exact intake configuration is `comparator-poincare-torus-diffusive.json`; it is a byte-identical copy of the previously verified `comparator.json`, retained for historical receipts. The distinct path identifies this mathematical project separately in the Registry. Run the pinned `Palomar preflight` workflow on the proposed public commit and inspect its full mechanical report before [registry submission](https://submit.palomar-registry.org/). The opposite-domain package is deliberately a distinct Lean project because the model modules share names.
 
 ## Licence and provenance
 
