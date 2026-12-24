@@ -1,0 +1,142 @@
+version: v0.4
+project:
+  name: Uniform logarithmic Sobolev inequalities for periodic gases with measurable reference densities
+  description: Lean formalization of particle-number-uniform logarithmic Sobolev and Poincaré inequalities
+    for labeled periodic Riesz Gibbs measures in every dimension d ≥ 2 and for the complete sub-Coulomb
+    and Coulomb range 0 ≤ s ≤ d − 2. For fixed kernel scale, finite inverse-temperature bound and positive
+    lower and finite upper reference-density bounds, the constants are independent of N ≥ 2, inverse temperature
+    within the bound, heat regularization ε ≥ 0, and the individual measurable normalized reference densities,
+    which may vary by label. Both inequalities are stated on the closed graph of the full labeled gradient.
+    The submission also includes the ten supporting theorem exports about closability, the collision-free
+    core, entropy, the heat kernel and its Fourier characterization, and the Gibbs law.
+  authors:
+  - Matias Delgadino
+  - Rishabh Gvalani
+  - Matthew Rosenzweig
+  license: Apache-2.0
+  responsible_maintainers:
+  - Matthew Rosenzweig
+classification:
+  arxiv:
+  - math.PR
+  - math.AP
+  msc2020:
+  - 60E15
+  - 82B05
+sources:
+- title: Uniform logarithmic Sobolev inequalities for periodic gases with measurable reference densities
+  authors:
+  - Matias Delgadino
+  - Rishabh Gvalani
+  - Matthew Rosenzweig
+  type: paper
+  relationship: formalizes
+  location: Uniform labeled inequalities and ten supporting theorem exports
+  note: The public Lean source records the mathematical source and correspondence review in docs/RESULTS.md
+    and docs/ERRATA-AND-DEVIATIONS.md.
+related_formalizations:
+- id: https://github.com/matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public/tree/61f22c57f231fe22baafd8a807df45dd05dbe05f/LSI/Periodic/Uniform
+  relationship: builds-on
+  note: All 381 original released modules are copied verbatim. The Palomar wrapper uses independently
+    reproduced statement-facing definitions and transports the existing proofs.
+status:
+  scope: All 11 exports of the verified December periodic UniformLSI library. No whole-space logarithmic
+    Sobolev inequality, mixtures, general manifolds, or out-of-range Riesz exponents are claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    prompting_notes: The original technical formalization and statement-review work used AI. Exact model
+      records are not asserted here.
+  - method: agent
+    framework: ChatGPT
+    prompting_notes: Repackaged copied frozen statement-facing definitions and theorem signatures in a
+      standalone namespace with exact proof transports, preserving the original proof source.
+review:
+  status: agent-reviewed
+  notes: The original December release on Lean v4.34.1 reports 381 stock module replays, 11 standard-axiom
+    checks, an independent root correspondence review, and a two-kernel Comparator acceptance of the main
+    theorem. This candidate pins Lean v4.35.0 to meet present Palomar intake requirements. The unchanged
+    application proofs and newly packaged statement and solution surfaces must pass fresh Palomar preflight.
+    The earlier root-only Comparator verdict is not asserted as verification of this candidate.
+fidelity:
+  divergences: See the eleven documented deviations and zero substantiated external errata in docs/ERRATA-AND-DEVIATIONS.md.
+    The 20 definitions and 11 theorem signatures are taken from the release and reproduced in a distinct
+    namespace; the Solution uses the original checked proofs under these definitions. Toolchain and dependency
+    pin are updated for Palomar compatibility; the source library itself is unchanged.
+alignment:
+  namespace: PalomarUniformLSI
+  statements:
+  - source: entropyExt_formula_nonneg
+    lean: PalomarUniformLSI.entropyExt_formula_nonneg
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+  - source: gibbsLaw_collision_value
+    lean: PalomarUniformLSI.gibbsLaw_collision_value
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+  - source: gibbsLaw_wellDefined
+    lean: PalomarUniformLSI.gibbsLaw_wellDefined
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+  - source: gradientForm_closable_and_core
+    lean: PalomarUniformLSI.gradientForm_closable_and_core
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+  - source: heatKernel_fourierCoeff
+    lean: PalomarUniformLSI.heatKernel_fourierCoeff
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+  - source: heatKernel_summable
+    lean: PalomarUniformLSI.heatKernel_summable
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+  - source: kernel_characterization
+    lean: PalomarUniformLSI.kernel_characterization
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+  - source: kernel_integrand_integrable
+    lean: PalomarUniformLSI.kernel_integrand_integrable
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+  - source: labeledGradient_coverProj
+    lean: PalomarUniformLSI.labeledGradient_coverProj
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+  - source: smooth_mem_smoothGraph
+    lean: PalomarUniformLSI.smooth_mem_smoothGraph
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+  - source: uniform_labeled_inequalities
+    lean: PalomarUniformLSI.uniform_labeled_inequalities
+    module: ULSISolution
+    status: proved
+    note: Exact original released signature with a wrapper applying the corresponding existing proof.
+      Candidate preflight pending.
+acknowledgements: See docs/PROVENANCE.md. Uses Lean and Mathlib; dependent projects retain their own licenses.
+  Armstrong's LeanAutoformalizationSkills guided the original source export.

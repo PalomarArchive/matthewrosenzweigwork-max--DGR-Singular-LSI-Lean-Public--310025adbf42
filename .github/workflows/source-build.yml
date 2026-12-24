@@ -1,0 +1,24 @@
+name: Source build and stock replay
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: 'false'
+          use-mathlib-cache: 'true'
+      - name: Compile original source and proof wrapper
+        run: |
+          lake build UniformLSI ULSISolution
+          python3 audit-axioms.py
+      - name: Stock-kernel replay of all original modules and solution
+        run: |
+          set -euo pipefail
+          tail -n +2 docs/MODULE-PROVENANCE.tsv | cut -f1 | sed -e 's/\.lean$//' -e 's|/|.|g' | while read m; do lake env leanchecker "$m"; done
+          lake env leanchecker ULSISolution

@@ -1,0 +1,23 @@
+{
+  "challenge_module": "ULSIChallenge",
+  "solution_module": "ULSISolution",
+  "theorem_names": [
+    "PalomarUniformLSI.entropyExt_formula_nonneg",
+    "PalomarUniformLSI.gibbsLaw_collision_value",
+    "PalomarUniformLSI.gibbsLaw_wellDefined",
+    "PalomarUniformLSI.gradientForm_closable_and_core",
+    "PalomarUniformLSI.heatKernel_fourierCoeff",
+    "PalomarUniformLSI.heatKernel_summable",
+    "PalomarUniformLSI.kernel_characterization",
+    "PalomarUniformLSI.kernel_integrand_integrable",
+    "PalomarUniformLSI.labeledGradient_coverProj",
+    "PalomarUniformLSI.smooth_mem_smoothGraph",
+    "PalomarUniformLSI.uniform_labeled_inequalities"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

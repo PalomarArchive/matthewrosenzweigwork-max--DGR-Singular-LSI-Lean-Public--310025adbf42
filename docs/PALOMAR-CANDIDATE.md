@@ -1,0 +1,51 @@
+# Standalone Palomar candidate (December 24, 2026)
+
+Source: the complete `LSI/Periodic/Uniform` subtree at
+https://github.com/matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public/tree/61f22c57f231fe22baafd8a807df45dd05dbe05f/LSI/Periodic/Uniform.
+
+This standalone candidate isolates the newer complete periodic uniform LSI
+source, not the October snapshot or the separate whole-space Poincaré library.
+The original 381 library source files match the published export SHA-256
+ledger. All 20 public frozen definition bodies and 11 theorem signatures
+are reproduced in `PalomarUniformLSI`. Challenge imports only canonical Mathlib modules; its
+11 intentionally unproved theorem declarations have the exact statements.
+Solution imports the original frozen proofs, repeats the definition and
+statement surfaces, and applies the existing source declarations.
+No mathematical proof body is rewritten. There are no admitted proofs in
+the candidate Solution.
+
+The original version used Lean 4.34.1 and its pinned Mathlib, and the
+published receipts report 381 stock replays, 11 standard-axiom reports,
+and a successful primary-theorem two-kernel Comparator run. The current
+Palomar minimum is 4.35.0-rc2, so this candidate pins stable Lean v4.35.0
+and Mathlib v4.35.0 (56a005855ea17e0b0958f73ec801ae140b0a1679), with
+its matching transitive dependency lockfile. The original Lake, dependency
+manifest and toolchain are preserved in docs for provenance.
+All candidate proof-bearing builds and official Comparator/Con-Ron
+checks remain pending; source verification from the older toolchain
+must not be confused with verification of this port.
+
+The root Apache-2.0 license applies only to the code in this isolated
+candidate, as approved by Matthew Rosenzweig on December 24, 2026.
+No manuscript is included or relicensed, and no license is assigned
+to the original repository's old trials tree. Mathlib and other fetched
+dependencies retain their upstream licenses. The original provenance file
+describes the licensing status **before** this candidate was prepared.
+
+## Local preparation checks
+
+Palomar's own metadata, Comparator configuration, and source module/line
+validators passed (384 Lean files). The 252-line Challenge (14,941
+bytes), after replacing the omnibus Mathlib import by its directly needed
+canonical imports, elaborated locally on v4.35.0 with eleven intentional
+specification warnings and no errors. A temporary signature-only surrogate
+for the original namespace was compiled outside the submission candidate:
+all eleven Solution transports elaborated against those exact original
+statement signatures. This is a type diagnostic, not a proof-bearing
+verification of the original source on the newer Lean toolchain.
+
+Both local statement-only Lean exports were generated successfully. The raw
+strict Comparator diagnostic and an equivalent direct environment diagnostic
+were stopped after prolonged local processing without a verdict. No
+statement mismatch was reported, but no strict-match conclusion follows.
+The proof-bearing fresh hosted Palomar verification is required.

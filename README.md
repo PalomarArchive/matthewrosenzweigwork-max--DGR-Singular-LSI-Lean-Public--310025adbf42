@@ -1,44 +1,52 @@
-# Singular Riesz functional inequalities in Lean
+# Uniform logarithmic Sobolev inequalities for periodic gases
 
 Matias Delgadino, Rishabh Gvalani, and Matthew Rosenzweig.
 
-This repository contains the Lean proof sources for periodic logarithmic Sobolev and Poincaré inequalities and whole-space Riesz Poincaré inequalities. Precise assumptions and conclusions are given by the declarations linked below. The whole-space component does not claim a whole-space logarithmic Sobolev inequality.
+This is a pending Palomar submission candidate for the newer fully
+verified uniform periodic LSI development. It includes all 11 exported
+theorems, notably the joint uniform logarithmic Sobolev and Poincaré
+inequality on the closed labeled gradient graph for every dimension
+d ≥ 2 and 0 ≤ s ≤ d − 2, including the Coulomb endpoint. Constants
+are uniform in N ≥ 2, bounded nonnegative inverse temperature, all
+heat regularization down to zero, and varying label-wise measurable
+normalized reference densities within fixed positive lower and finite
+upper bounds. It does not assert a whole-space LSI.
 
-## Proof sources
+## Source and verification
 
-- [Periodic library](trials/periodic/project/Tablet.lean): 312 proof modules, including the uniform, modulated, and external-potential full-gradient inequalities.
-- [Whole-space library](trials/whole-space/project/Tablet.lean): 154 proof modules, including bounded-Hessian and growth-class closed Poincaré inequalities.
-- [Periodic application checks](trials/periodic/applications/) and [whole-space application checks](trials/whole-space/applications/) provide concrete specialization and statement checks.
+See [mathematical results](docs/RESULTS.md), [deviations](docs/ERRATA-AND-DEVIATIONS.md),
+[previous verification](docs/VERIFICATION.md), [source provenance](docs/PROVENANCE.md)
+and [candidate details](docs/PALOMAR-CANDIDATE.md).
 
-All 466 proof modules are dependencies of their respective library entrypoint. The proof files, application files, toolchain declarations, and dependency manifests are unchanged from the source snapshot. Historical duplicate trees, archived ZIP files, and operational logs are omitted.
+The original source is checked on Lean 4.34.1. This candidate updates the
+toolchain and dependency pin to v4.35.0 and needs a fresh build and
+mechanical verification, including the 11-theorem Comparator configuration.
+The historical source receipts are preserved as historical records.
 
-## Build
-
-Install elan from its official distribution. In either `trials/periodic/project` or `trials/whole-space/project`, run:
+Install elan, then run
 
 ```sh
 lake exe cache get
-lake build
+lake build UniformLSI ULSISolution
+python3 audit-axioms.py
+lake env leanchecker ULSISolution
 ```
 
-Both projects pin Lean 4.33.0 and Mathlib commit `db584cd6d46c92f209a44c0f1c829460d327499d`. The exact transitive dependency revisions are in each `lake-manifest.json`.
+The GitHub workflows run the source build and official Palomar mechanical
+preflight. The Challenge's 11 sorries are specification placeholders
+by design; the Solution must prove the same theorems without them.
+Official registration is separate from preflight.
 
-To run a Lean kernel replay after building, use `lake env leanchecker Tablet.ModuleName`, replacing `ModuleName` with the module being checked. Application checks are supplied separately and may require adding their containing directory to the Lean search path.
+## Submission
 
-## Provenance and verification
+After successful official preflight of an immutable public commit in an
+isolated repository, submit `comparator.json` at
+https://submit.palomar-registry.org with that commit. The repository's
+`formalization.yaml` describes the entire 11-export submission.
+The original proof code is unchanged; the candidate wrappers are
+separate.
 
-`SOURCE_MANIFEST.json` records the SHA-256 and original Git blob identity of every copied input. Run `python3 scripts/check-source-integrity.py` to check those bytes.
+## License
 
-The source snapshot had successful source builds, kernel replays, and type/axiom checks in its original verification campaign; its GitHub verification run on 14 October 2026 also passed. This clean mirror preserves the checked proof bytes. Publication of this mirror is not a new independent kernel-verification run. Standard logical axioms permitted by the source projects are `propext`, `Classical.choice`, and `Quot.sound`.
-
-The upstream snapshot is commit `664d3fdb102267d3e7440fd4889dc2fe1a354855`. No upstream runtime Git history is imported. Historical certificates and logs remain in the authors' original repository.
-
-## Diffusive Poincaré extension
-
-The [diffusive Poincaré extension](Poincare/Diffusive/) supplies separately buildable periodic and whole-space packages. Its scope, verification, and license are documented there.
-
-## Citation
-
-See [CITATION.bib](CITATION.bib). This repository is a software source release; it is not a substitute for the forthcoming mathematical paper.
-
-No new license is assigned to the original snapshot in `trials/`. Third-party dependencies retain their respective licenses.
+Apache-2.0 for this isolated code candidate only; see [LICENSE](LICENSE)
+and the [candidate provenance](docs/PALOMAR-CANDIDATE.md).
