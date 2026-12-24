@@ -203,7 +203,7 @@ theorem integrable_torusDist_rpow_damped (hd : 2 ≤ d) {s a : ℝ} (hs : (d : �
     have hP : ProductDensity q X ≤ Q ^ N := by
       unfold ProductDensity
       calc ∏ i, q (X i) ≤ ∏ _i : Fin N, Q :=
-            Finset.prod_le_prod (fun i _ => hq0 _) fun i _ => hqQ _
+            Finset.prod_le_prod₀ (fun i _ => hq0 _) fun i _ => hqQ _
         _ = Q ^ N := by simp
     have hPD0 : 0 ≤ ProductDensity q X := Finset.prod_nonneg fun i _ => hq0 _
     have hKX : Real.exp (-(β / N) * g (X i - X j)) * F X ≤ K := by

@@ -66,7 +66,7 @@ theorem integral_psiQ_le (j : ℕ) (κ : Fin d → ℤ) :
       exact min_le_right _ _
     calc ∏ k, ((volume : Measure UnitAddCircle) (Metric.closedBall (c k) ρ)).toReal
         ≤ ∏ _k : Fin d, 2 * ρ :=
-          Finset.prod_le_prod (fun _ _ => ENNReal.toReal_nonneg) fun k _ => hk k
+          Finset.prod_le_prod₀ (fun _ _ => ENNReal.toReal_nonneg) fun k _ => hk k
       _ = (2 * ρ) ^ d := by rw [Finset.prod_const, Finset.card_univ, Fintype.card_fin]
   calc ∫ y, psiQ d j κ y ≤ ∫ y, S.indicator 1 y := integral_mono hi1 hi2 hle
     _ = (volume : Measure (UnitAddTorus (Fin d))).real S := integral_indicator_one hSm

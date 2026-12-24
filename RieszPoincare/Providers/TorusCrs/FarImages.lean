@@ -36,6 +36,7 @@ theorem farImage_exp_joint_smooth {d : ℕ} (α : ℝ) (n : Fin d → ℤ) :
   · simp only [farImage, hn, if_true]; exact contDiff_const
   · simp only [farImage, hn, if_false]; exact image_exp_joint_smooth α n
 
+set_option maxHeartbeats 1000000 in
 theorem farImage_product_derivative_measurable (d : ℕ) (α : ℝ) (y : EuclideanSpace ℝ (Fin d))
     (m : ℕ) :
     AEStronglyMeasurable (fun p : ℝ × (Fin d → ℤ) => iteratedFDeriv ℝ m (farImage α p.2 p.1) y)
@@ -118,7 +119,7 @@ theorem farImage_local_dominated (d : ℕ) (α : ℝ) (x : EuclideanSpace ℝ (F
     positivity
   by_cases hn : p.2 = 0
   · have : farImage α p.2 p.1 = fun _ => (0 : ℝ) := by funext y; simp [farImage, hn]
-    rw [this, iteratedFDeriv_zero_fun]
+    rw [this, iteratedFDeriv_fun_zero]
     simpa using hb0
   · have : farImage α p.2 p.1 = image α p.2 p.1 := by funext y; simp [farImage, hn]
     rw [this]

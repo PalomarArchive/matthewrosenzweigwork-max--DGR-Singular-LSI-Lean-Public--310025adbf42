@@ -175,7 +175,7 @@ lemma gibbsWeight_le (g q : UnitAddTorus (Fin d) → ℝ) {c : ℝ} (hc : 0 ≤ 
     nlinarith [mul_le_mul_of_nonneg_left hA hβ]
   have h2 : ProductDensity q X ≤ qh ^ N := by
     calc ProductDensity q X ≤ ∏ _i : Fin N, qh :=
-          Finset.prod_le_prod (fun i _ => (hq _).1) fun i _ => (hq _).2
+          Finset.prod_le_prod₀ (fun i _ => (hq _).1) fun i _ => (hq _).2
       _ = qh ^ N := by simp
   exact mul_le_mul h1 h2 (Finset.prod_nonneg fun i _ => (hq _).1) (Real.exp_pos _).le
 

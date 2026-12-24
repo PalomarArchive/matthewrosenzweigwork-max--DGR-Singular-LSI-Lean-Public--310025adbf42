@@ -75,6 +75,17 @@ lemma continuous_lineVec (i : Fin N) (k : Fin d) :
     · simpa [hm] using continuous_const
   · simpa [hj] using continuous_const
 
+lemma measurable_lineVec (i : Fin N) (k : Fin d) :
+    Measurable (lineVec (d := d) (N := N) i k) := by
+  unfold lineVec
+  refine Measurable.of_eval fun j => Measurable.of_eval fun m => ?_
+  by_cases hj : j = i
+  · subst hj
+    by_cases hm : m = k
+    · subst hm; simp only [Pi.single_eq_same]; exact measurable_id
+    · simpa [hm] using (measurable_const : Measurable (fun _ : UnitAddCircle => (0 : UnitAddCircle)))
+  · simpa [hj] using (measurable_const : Measurable (fun _ : UnitAddCircle => (0 : UnitAddCircle)))
+
 lemma measurable_lineCfg_uncurry (i : Fin N) (k : Fin d) :
     Measurable (fun p : UnitAddCircle × Configuration d N => lineCfg p.2 i k p.1) := by
   unfold lineCfg
@@ -98,7 +109,7 @@ theorem integral_eq_integral_circle_line {F : Configuration d N → ℝ} (hFm : 
   have hinv : ∀ θ : UnitAddCircle, ∫ X, F (lineVec i k θ + X) = ∫ X, F X := fun θ =>
     integral_add_left_eq_self F (lineVec i k θ)
   have hmeas : Measurable (fun p : UnitAddCircle × Configuration d N => F (lineVec i k p.1 + p.2)) :=
-    hFm.comp (((continuous_lineVec i k).measurable.comp measurable_fst).add measurable_snd)
+    hFm.comp (((measurable_lineVec i k).comp measurable_fst).add measurable_snd)
   have hint : Integrable (fun p : UnitAddCircle × Configuration d N => F (lineVec i k p.1 + p.2))
       ((volume : Measure UnitAddCircle).prod (volume : Measure (Configuration d N))) := by
     refine (integrable_prod_iff hmeas.aestronglyMeasurable).2 ⟨?_, ?_⟩
@@ -120,7 +131,7 @@ theorem lintegral_eq_lintegral_circle_line {F : Configuration d N → ℝ≥0∞
     (i : Fin N) (k : Fin d) :
     ∫⁻ X, F X = ∫⁻ X, ∫⁻ θ : UnitAddCircle, F (lineCfg X i k θ) := by
   have hmeas : Measurable (fun p : UnitAddCircle × Configuration d N => F (lineVec i k p.1 + p.2)) :=
-    hFm.comp (((continuous_lineVec i k).measurable.comp measurable_fst).add measurable_snd)
+    hFm.comp (((measurable_lineVec i k).comp measurable_fst).add measurable_snd)
   calc ∫⁻ X, F X = ∫⁻ θ : UnitAddCircle, ∫⁻ X, F (lineVec i k θ + X) := by
         have hinv : ∀ θ : UnitAddCircle, ∫⁻ X, F (lineVec i k θ + X) = ∫⁻ X, F X := fun θ =>
           lintegral_add_left_eq_self F (lineVec i k θ)

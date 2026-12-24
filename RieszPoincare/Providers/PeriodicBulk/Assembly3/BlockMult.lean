@@ -239,12 +239,12 @@ theorem blockMult_ratio {s κ δ C B β ql qh Γ : ℝ} (hC : 0 ≤ C)
   have kY := abs_le.1 (key y' hy')
   have hpX : ∏ a : Fin S.card, q (TorusLift d (particle y a)) ≤ qh ^ S.card := by
     calc ∏ a : Fin S.card, q (TorusLift d (particle y a)) ≤ ∏ _a : Fin S.card, qh :=
-          Finset.prod_le_prod (fun a _ => hql.le.trans (hqb _).1) fun a _ => (hqb _).2
+          Finset.prod_le_prod₀ (fun a _ => hql.le.trans (hqb _).1) fun a _ => (hqb _).2
       _ = qh ^ S.card := by simp
   have hpY : ql ^ S.card ≤ ∏ a : Fin S.card, q (TorusLift d (particle y' a)) := by
     calc ql ^ S.card = ∏ _a : Fin S.card, ql := by simp
       _ ≤ ∏ a : Fin S.card, q (TorusLift d (particle y' a)) :=
-          Finset.prod_le_prod (fun a _ => hql.le) fun a _ => (hqb _).1
+          Finset.prod_le_prod₀ (fun a _ => hql.le) fun a _ => (hqb _).1
   have hqlN : 0 < ql ^ S.card := pow_pos hql _
   set E := B * (S.card : ℝ) ^ 2 * C + Γ with hE
   unfold blockMult

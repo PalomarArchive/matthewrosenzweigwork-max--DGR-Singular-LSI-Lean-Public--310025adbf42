@@ -99,7 +99,7 @@ theorem map_flowT {v : ℝ} (hv : v < 1) :
       (fun y => y + shiftT j0 v) ∘ Matrix.toLin' (Matrix.diagonal (diagT (n := n) j0 v)) := by
     funext x; exact flowT_eq_affine j0 v x
   rw [hfun, ← Measure.map_map (measurable_add_const _) hL,
-    Real.map_matrix_volume_pi_eq_smul_volume_pi hdet, Measure.map_smul,
+    Real.map_matrix_volume_pi_eq_smul_volume_pi hdet, Measure.map_smul _ (measurable_add_const _).aemeasurable,
     map_add_right_eq_self volume (shiftT j0 v), det_diagT, abs_of_pos (by positivity)]
 
 lemma ofReal_inv_pow_ne_top {v : ℝ} :

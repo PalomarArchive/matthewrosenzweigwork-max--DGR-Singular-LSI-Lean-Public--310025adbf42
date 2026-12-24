@@ -58,7 +58,7 @@ theorem pi_withDensity_ofReal {Ω ι : Type*} [MeasurableSpace Ω] [Fintype ι]
       (ae_of_all _ fun X => ?_)
     rw [Real.norm_eq_abs, abs_of_nonneg (prod_nonneg fun i _ => hF0 i _)]
     calc ∏ i, F i (X i) ≤ ∏ _i : ι, Q :=
-          prod_le_prod (fun i _ => hF0 i _) fun i _ => hFQ i _
+          prod_le_prod₀ (fun i _ => hF0 i _) fun i _ => hFQ i _
       _ = Q ^ Fintype.card ι := by rw [prod_const, card_univ]
   have hFi : ∀ i, Integrable (F i) μ := fun i =>
     Integrable.of_bound (hFm i).aestronglyMeasurable Q (ae_of_all _ fun x => by

@@ -261,7 +261,9 @@
     },
     "RieszPoincare/Providers/PeriodicBulk/Assembly/FixedN.lean": {
       "original_sha256": "6549e4d1c82033f056de07e944a34685d78798af4f761609115a919375ae37f2",
-      "port_sha256": "03fb2286fa21b8c944442763cd528df00d526db6b2e3a24761139be5a7a197d0"
+      "port_sha256": "ad88c6bdfc8066af9b0bfa45afc8733d14e3363476f4b4fc050c2df2462f9876",
+      "before_preflight_r2_sha256": "03fb2286fa21b8c944442763cd528df00d526db6b2e3a24761139be5a7a197d0",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/PeriodicBulk/Assembly/FixedNGeom.lean": {
       "original_sha256": "789443b03fe433d751a5a52775b537c534390ffc89b3451bb108ceb456f5cc15",
@@ -269,9 +271,11 @@
     },
     "RieszPoincare/Providers/PeriodicBulk/Assembly/KernelBridge.lean": {
       "original_sha256": "afa49f3c01e1d584fd3f84d16dd7165bd943747bf701a626651d97b90a06b598",
-      "port_sha256": "441c8595fd9e257b1e08e3419c4e5e4251d3bff2ef88b8c1499372af782d31cc",
+      "port_sha256": "252e30f97a618b036d7ce5824d759590fb2accab9a1bf5966edcfe1896660df9",
       "before_preflight_r1_sha256": "2a2ad02c6d08f591679febbf9f8e59ecedcb9d501291372d5befdbc538878b9f",
-      "preflight_r1_compatibility_repair": true
+      "preflight_r1_compatibility_repair": true,
+      "before_preflight_r2_sha256": "441c8595fd9e257b1e08e3419c4e5e4251d3bff2ef88b8c1499372af782d31cc",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/PeriodicBulk/Assembly/Transport.lean": {
       "original_sha256": "ca9b67ff02b3ab84ca5b78540be25c3a7001315c4382e63984ba3f10e16e76cd",
@@ -313,9 +317,11 @@
     },
     "RieszPoincare/Providers/PeriodicBulk/Assembly3/BlockMult.lean": {
       "original_sha256": "40698b2164a9c2620ad670ef0fcc0429ae4d265bb4dd52f9ddf2705b59d792b2",
-      "port_sha256": "41d0fcba58831a49d3f03a8ed2f62222bb6c36abdd37156c133e7009f391c47a",
+      "port_sha256": "07b6590fd37bc6791dbb41e5f81c333a897a1eb89c42c0328839ded20f3bfdf4",
       "before_preflight_r1_sha256": "c9ee319f68251b3f719799c07bf3b0426ea1de8c0a6ae3d1e5e9ebfd0b7234d3",
-      "preflight_r1_compatibility_repair": true
+      "preflight_r1_compatibility_repair": true,
+      "before_preflight_r2_sha256": "41d0fcba58831a49d3f03a8ed2f62222bb6c36abdd37156c133e7009f391c47a",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/PeriodicBulk/Assembly3/BlockPoincare.lean": {
       "original_sha256": "32488d035424bd3d5df900b24f5920463f4e6c803e247b5723e75a3be0ae1cef",
@@ -395,11 +401,15 @@
     },
     "RieszPoincare/Providers/PeriodicBulk/Assembly5/SlotCell.lean": {
       "original_sha256": "51fb049e9959a7a286f67d9267818e3beaeb33bdd0da51910923de2fd2c01df6",
-      "port_sha256": "6243e0bbafadd32cd43bf51c43b8725feae674e971470f925b4129acecd96ab6"
+      "port_sha256": "a44afb2717988e7c373a8ba0c529462bb49b7601ac36f3c34d8f38e51ce32ef2",
+      "before_preflight_r2_sha256": "6243e0bbafadd32cd43bf51c43b8725feae674e971470f925b4129acecd96ab6",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/PeriodicBulk/Assembly6/Bridge.lean": {
       "original_sha256": "dc6a4d80f6f35bfaf3df8ba2bf9ff68d62484584164942e59e28e5b34c3a93ef",
-      "port_sha256": "7d9df330a3edf768af4507df29c9028cde97d0d609e6ede49f78eacd6015d36a"
+      "port_sha256": "243412d586b11b4bcb6f37c6a7a20de28c83386cc5d45a1157f0885b5a9c277f",
+      "before_preflight_r2_sha256": "7d9df330a3edf768af4507df29c9028cde97d0d609e6ede49f78eacd6015d36a",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/PeriodicBulk/Assembly6/Centered.lean": {
       "original_sha256": "b6173744b9090b2fd1a60aa7b1de6399e73943dd24fa5ef73fba67f08bb8d0d5",
@@ -593,13 +603,17 @@
     },
     "RieszPoincare/Providers/PlanarCount/Common.lean": {
       "original_sha256": "f5d1e6adc193387b9e1619a033d392d1e610a1da33d02c5a805081f5e4d5e1ad",
-      "port_sha256": "caabda3b15d9e9c0796d859bcf725d38c91281c0cc2858fe32f3b7d092741fd5",
+      "port_sha256": "294cc96f0db708e0e030770e186be8ccd1a22ab8d59f84f862a796f7adc4f831",
       "before_preflight_r1_sha256": "5c30846ae2dcc2bbf016b07a5dce08594be835d8c4e2afc77bf37354ba077fca",
-      "preflight_r1_compatibility_repair": true
+      "preflight_r1_compatibility_repair": true,
+      "before_preflight_r2_sha256": "caabda3b15d9e9c0796d859bcf725d38c91281c0cc2858fe32f3b7d092741fd5",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/PlanarCount/DirAux.lean": {
       "original_sha256": "389d6e842c6064e9265b9fe14e62e42efc45a354a5e850c272c147f909dbe546",
-      "port_sha256": "0b3104042cbbf8cf0e34c18d837ad27ccfd57d0179a7d6a6598afac749ad7801"
+      "port_sha256": "5607155413c4c2ec54aa8cce1d523771fdbc33d3b9c24c5ddd62beebc132e23e",
+      "before_preflight_r2_sha256": "0b3104042cbbf8cf0e34c18d837ad27ccfd57d0179a7d6a6598afac749ad7801",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/PlanarCount/DirBins.lean": {
       "original_sha256": "0b1e018648ae292dc28493963bfddb9d911875767dcf47137a6cca7779cb4aa9",
@@ -719,7 +733,9 @@
     },
     "RieszPoincare/Providers/PlanarMain/Smoothing/Limit.lean": {
       "original_sha256": "9ad31bc22e8d12b660067202d50eeb616fc6be7cd65a93750b3302775723272d",
-      "port_sha256": "4b031c25ba0ed806ef1a04211923d9dbe9e11f373a0fd2a5b2ba7fa36d46778e"
+      "port_sha256": "edbba6ede5306668e763e0b714e1bddce33f8d8544e8ffc409525548f52d2194",
+      "before_preflight_r2_sha256": "4b031c25ba0ed806ef1a04211923d9dbe9e11f373a0fd2a5b2ba7fa36d46778e",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/PlanarMain/Smoothing/Line.lean": {
       "original_sha256": "9ae62830b54397bfeebd77b1f4e3650bf19b7ac117ed0cc60f6af526d3381c3e",
@@ -1131,9 +1147,11 @@
     },
     "RieszPoincare/Providers/SmoothCase/Micro/DiluteFlow.lean": {
       "original_sha256": "8237e375195b7f00430201577c5bd3de31ccb6c4db69f26270b1fb7629053bd5",
-      "port_sha256": "18077010b0e8ce2dd6433fa425985db31c1c471b0d570ca108d41be8cf3442c8",
+      "port_sha256": "f05334aafa117a409aa9b2e6b72bea87c2e634b1e57ef7139304d0b31f6dd0d6",
       "before_preflight_r1_sha256": "a0d84747d5f77d7268181ee3fd993031c95b747f08e8156d927b9ab369cd3a2a",
-      "preflight_r1_compatibility_repair": true
+      "preflight_r1_compatibility_repair": true,
+      "before_preflight_r2_sha256": "18077010b0e8ce2dd6433fa425985db31c1c471b0d570ca108d41be8cf3442c8",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/SmoothCase/Micro/DiluteMain.lean": {
       "original_sha256": "153a40248fded7809cfcd94ec11b3538c2a5bd5403d0e6b495cbc2d7b456530d",
@@ -1237,7 +1255,9 @@
     },
     "RieszPoincare/Providers/SmoothCase/MidEqV/Bounds.lean": {
       "original_sha256": "f56ce9748d2fe6b5f25bf1b886f041e33f0770bf4fab108f52997fe9b2ad5bec",
-      "port_sha256": "b5b89e779ae0b6aaa44034247a9268efa5c60662d96acfb42f5421db719ef2fd"
+      "port_sha256": "ca0a6f4b0b148f919d488333bcdf1380bce0e1229a7c6b205fbc8aae8b36f6be",
+      "before_preflight_r2_sha256": "b5b89e779ae0b6aaa44034247a9268efa5c60662d96acfb42f5421db719ef2fd",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/SmoothCase/MidEqV/Field.lean": {
       "original_sha256": "50bf919c338df684b7f744da33080111d52ca019b87d783f03c4afd7f46b48d2",
@@ -1253,7 +1273,9 @@
     },
     "RieszPoincare/Providers/SmoothCase/MidFreq/Damping.lean": {
       "original_sha256": "f6a7dea3fb3a203ac5d51ff4787010bcdf028c39fe8ecd0a9a9586f9193f589d",
-      "port_sha256": "ab6b428179b708193b2ad66dc238c175b0adb6ff5a5eea2c608458abf530c9b6"
+      "port_sha256": "9c358a9b5bf972407c6cfd89931f3737c17c4642d7f8d2929b52d019a081b92e",
+      "before_preflight_r2_sha256": "ab6b428179b708193b2ad66dc238c175b0adb6ff5a5eea2c608458abf530c9b6",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/SmoothCase/MidFreq/Field.lean": {
       "original_sha256": "d1803d3967445a1ec3696c6a6037b70e767898fcf5efa0f4a32ae6035ba7c462",
@@ -1289,7 +1311,9 @@
     },
     "RieszPoincare/Providers/SmoothCase/MidTestCost/Bump.lean": {
       "original_sha256": "f715b08af26201a4d47238c1c3825b62d751cdd119e07786fb2c2c6946820037",
-      "port_sha256": "c63e56c9eb8ac1f28ebb5ad6982dc25e85a97a028aa72047ababcfe14699247b"
+      "port_sha256": "7b45de221099c298c9bfc3cb142f91e43756ce8c0b54f329ba22933a88c9e06c",
+      "before_preflight_r2_sha256": "c63e56c9eb8ac1f28ebb5ad6982dc25e85a97a028aa72047ababcfe14699247b",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/SmoothCase/MidTestCost/Pointwise.lean": {
       "original_sha256": "ecfe9a6edebc13d4cd73aae93997e7e394e20a54d10c62f8bc87e56faa6cf5bd",
@@ -1317,7 +1341,9 @@
     },
     "RieszPoincare/Providers/SmoothCase/Middle/Cells.lean": {
       "original_sha256": "abff972709d25cc380fabf1faae00630b24f02b2d5e17658f0f9e065c3e7ea58",
-      "port_sha256": "d669282a7cce2d16a09e34126d1c132dc5a953ac20975ff275cf7dc050256dfa"
+      "port_sha256": "14c2dc83cddc2c4827c02a8629d0c11f4fa5f75ff68a79cd5473949733b04165",
+      "before_preflight_r2_sha256": "d669282a7cce2d16a09e34126d1c132dc5a953ac20975ff275cf7dc050256dfa",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/SmoothCase/Middle/Population.lean": {
       "original_sha256": "e6de8cbcb2d7dcf96410bd585dda852ad65034315bfae65580a7b87044acbdef",
@@ -1341,7 +1367,9 @@
     },
     "RieszPoincare/Providers/SmoothCase/MiddleCore/Assembly.lean": {
       "original_sha256": "e992dd198dc82d1fac298cac52ebf2b8eaa664edc4fdad438d6a88cdbe8030e1",
-      "port_sha256": "ca94b2eeb687dc3da1243d74e61d850570a1c1441a4721400a28b95c660cad98"
+      "port_sha256": "c23950f18a70ff202bccf6165b342a7c43009522f5fb50bf23c6d856a5f1b495",
+      "before_preflight_r2_sha256": "ca94b2eeb687dc3da1243d74e61d850570a1c1441a4721400a28b95c660cad98",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/SmoothCase/MiddleCore/Defs.lean": {
       "original_sha256": "b1f91a7cd421677511f608db4a476006fc916a3a07cacf88e5f23836773a3cec",
@@ -1405,7 +1433,9 @@
     },
     "RieszPoincare/Providers/TorusCrs/FarImages.lean": {
       "original_sha256": "5099d800a6580338e2d6b7643afdcf8f1d80364f8ff0c444de4aa0b5b0ae5600",
-      "port_sha256": "7064e9d87409af57676117844ce34e47a2dd7b2ec44430c420214a382b8695c0"
+      "port_sha256": "597a26ebcf332e70d6d23aa749bf29725637b8135dd66098f1e1e9efa4a8574e",
+      "before_preflight_r2_sha256": "7064e9d87409af57676117844ce34e47a2dd7b2ec44430c420214a382b8695c0",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/TorusCrs/HeatLemmas.lean": {
       "original_sha256": "46cd769e3074d6f1532b7713eb0bcb51875b7e9f4be7b40db1548c7e4e4f3aa5",
@@ -1565,9 +1595,11 @@
     },
     "RieszPoincare/Providers/TorusPair/RegBounds.lean": {
       "original_sha256": "dd8d4fd5b2c6ce1cf2694273408aeefd280b6409e387aa67d7db585b886c3462",
-      "port_sha256": "97e39472978b229811169830849adacf1a2ba56770d9614ec3783af724eb9e3d",
+      "port_sha256": "997623af1e28d88ef0d2c515a172a6eacd6175fe5804c6bb2ea989681908945a",
       "before_preflight_r1_sha256": "96381b64e0178667de4f5e58031f739c4fef9f43cba22b767b7965d87bae4a77",
-      "preflight_r1_compatibility_repair": true
+      "preflight_r1_compatibility_repair": true,
+      "before_preflight_r2_sha256": "97e39472978b229811169830849adacf1a2ba56770d9614ec3783af724eb9e3d",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/TorusPair/RegCommon.lean": {
       "original_sha256": "7b9a5446c8a63f5a43f22fd0039416736ff397a85d088638d6c4b2dec361db12",
@@ -1599,9 +1631,11 @@
     },
     "RieszPoincare/Providers/TorusPair/RegTorusDist.lean": {
       "original_sha256": "b947a4cae88ee341a11a1e5ad449a528511572c75e6c07c21d1cccaff31f45ae",
-      "port_sha256": "21e9e405bf3f4c2ed26bb882e1cdef214fe150d69f7b5b165389358e97b0f320",
+      "port_sha256": "09d142921257c2263857e012374c992764c7b3d2f81252caf2ff7062cc6a1006",
       "before_preflight_r1_sha256": "422d053ab3d91466ed3ce8dff08dbbbc852d4dd5d00762998b93ee74bb7efc74",
-      "preflight_r1_compatibility_repair": true
+      "preflight_r1_compatibility_repair": true,
+      "before_preflight_r2_sha256": "21e9e405bf3f4c2ed26bb882e1cdef214fe150d69f7b5b165389358e97b0f320",
+      "preflight_r2_compatibility_repair": true
     },
     "RieszPoincare/Providers/TorusPair/Riemann.lean": {
       "original_sha256": "7ac7792a470bc5bb242d344067dd58699cb0480da97faa797caeca2756af88de",
@@ -1841,6 +1875,30 @@
       "Tablet/ProbabilityMapCompat.lean"
     ],
     "status": "compatibility repair pending next exact-commit proof-bearing preflight",
+    "math_scope": "No target theorem statement or physical definition changed."
+  },
+  "preflight_r2": {
+    "failed_run": "51630813012",
+    "changed_files": [
+      "RieszPoincare/Providers/PeriodicBulk/Assembly/FixedN.lean",
+      "RieszPoincare/Providers/PeriodicBulk/Assembly/KernelBridge.lean",
+      "RieszPoincare/Providers/PeriodicBulk/Assembly3/BlockMult.lean",
+      "RieszPoincare/Providers/PeriodicBulk/Assembly5/SlotCell.lean",
+      "RieszPoincare/Providers/PeriodicBulk/Assembly6/Bridge.lean",
+      "RieszPoincare/Providers/PlanarCount/Common.lean",
+      "RieszPoincare/Providers/PlanarCount/DirAux.lean",
+      "RieszPoincare/Providers/PlanarMain/Smoothing/Limit.lean",
+      "RieszPoincare/Providers/SmoothCase/Micro/DiluteFlow.lean",
+      "RieszPoincare/Providers/SmoothCase/MidEqV/Bounds.lean",
+      "RieszPoincare/Providers/SmoothCase/MidFreq/Damping.lean",
+      "RieszPoincare/Providers/SmoothCase/MidTestCost/Bump.lean",
+      "RieszPoincare/Providers/SmoothCase/Middle/Cells.lean",
+      "RieszPoincare/Providers/SmoothCase/MiddleCore/Assembly.lean",
+      "RieszPoincare/Providers/TorusCrs/FarImages.lean",
+      "RieszPoincare/Providers/TorusPair/RegBounds.lean",
+      "RieszPoincare/Providers/TorusPair/RegTorusDist.lean"
+    ],
+    "status": "compatibility repair pending exact-commit proof-bearing preflight",
     "math_scope": "No target theorem statement or physical definition changed."
   }
 }

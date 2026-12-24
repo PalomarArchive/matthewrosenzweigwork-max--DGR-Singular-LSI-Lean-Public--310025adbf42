@@ -146,7 +146,7 @@ theorem periodic_bulk_fixedN (hd : 2 ≤ d) {s κ : ℝ} (hs : 0 < s) (hsd : s <
       linarith
     have h2 : ProductDensity q' X ≤ qH ^ N := by
       calc ProductDensity q' X ≤ ∏ _i : Fin N, qH :=
-            Finset.prod_le_prod (fun i _ => hql.le.trans (hq'l _))
+            Finset.prod_le_prod₀ (fun i _ => hql.le.trans (hq'l _))
               fun i _ => (hq'h _).trans (le_max_right _ _)
         _ = qH ^ N := by simp
     exact mul_le_mul h1 h2 (Finset.prod_nonneg fun i _ => hql.le.trans (hq'l _)) (Real.exp_pos _).le
@@ -196,7 +196,7 @@ theorem periodic_bulk_fixedN (hd : 2 ≤ d) {s κ : ℝ} (hs : 0 < s) (hsd : s <
         nlinarith
       have h2 : ql ^ N ≤ ProductDensity q' (ConfigurationLift d N Y) := by
         calc ql ^ N = ∏ _i : Fin N, ql := by simp
-          _ ≤ _ := Finset.prod_le_prod (fun i _ => hql.le) fun i _ => hq'l _
+          _ ≤ _ := Finset.prod_le_prod₀ (fun i _ => hql.le) fun i _ => hq'l _
       exact mul_le_mul h1 h2 (pow_pos hql N).le (Real.exp_pos _).le
     have hvol : (volume : Measure (Configuration d N)).real commonD = δ ^ (N * d) := by
       rw [Measure.real, commonD, volume_liftImage (fun _ => by linarith), volume_pBox,

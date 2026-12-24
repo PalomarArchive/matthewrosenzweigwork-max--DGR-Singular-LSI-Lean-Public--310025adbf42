@@ -127,7 +127,7 @@ lemma gibbsWeight_bdd (g q : UnitAddTorus (Fin d) → ℝ) {c₀ : ℝ} (hc₀ :
   have hP : ProductDensity q X ≤ qhi ^ N := by
     unfold ProductDensity
     calc ∏ i, q (X i) ≤ ∏ _i : Fin N, qhi :=
-          Finset.prod_le_prod (fun i _ => hq0 _) fun i _ => hqhi _
+          Finset.prod_le_prod₀ (fun i _ => hq0 _) fun i _ => hqhi _
       _ = qhi ^ N := by simp
   show |Real.exp (-β * PairEnergy g X) * ProductDensity q X| ≤ _
   rw [abs_of_nonneg (mul_nonneg (Real.exp_pos _).le hP0)]

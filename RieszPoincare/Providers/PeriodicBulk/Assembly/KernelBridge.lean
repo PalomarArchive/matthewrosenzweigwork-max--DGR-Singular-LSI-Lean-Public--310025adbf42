@@ -305,12 +305,12 @@ theorem cubeMult_ratio {s κ δ C B β ql qh : ℝ} (hC : 0 ≤ C)
   have kY := abs_le.1 (key Y hY'.1 hY'.2)
   have hpX : ∏ i : Fin N, q (TorusLift d (particle X i)) ≤ qh ^ N := by
     calc ∏ i : Fin N, q (TorusLift d (particle X i)) ≤ ∏ _i : Fin N, qh :=
-          Finset.prod_le_prod (fun i _ => hql.le.trans (hqb _).1) fun i _ => (hqb _).2
+          Finset.prod_le_prod₀ (fun i _ => hql.le.trans (hqb _).1) fun i _ => (hqb _).2
       _ = qh ^ N := by simp
   have hpY : ql ^ N ≤ ∏ i : Fin N, q (TorusLift d (particle Y i)) := by
     calc ql ^ N = ∏ _i : Fin N, ql := by simp
       _ ≤ ∏ i : Fin N, q (TorusLift d (particle Y i)) :=
-          Finset.prod_le_prod (fun i _ => hql.le) fun i _ => (hqb _).1
+          Finset.prod_le_prod₀ (fun i _ => hql.le) fun i _ => (hqb _).1
   have hqlN : 0 < ql ^ N := pow_pos hql N
   unfold cubeMult
   calc Real.exp (-(β * (N : ℝ)⁻¹ * localPairDev s κ X)) * ∏ i : Fin N, q (TorusLift d (particle X i))

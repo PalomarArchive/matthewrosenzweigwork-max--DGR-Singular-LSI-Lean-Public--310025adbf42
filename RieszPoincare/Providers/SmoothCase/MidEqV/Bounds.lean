@@ -139,7 +139,7 @@ lemma term_bound {K : ℝ} (hK : 2 ≤ K) {i j : ℕ} (hij : i < j) (κ : Fin d 
   by_cases h : ∀ l, ‖((z l - cellCenterReal j κ l : ℝ) : UnitAddCircle)‖ ≤ 3 / 2 ^ (i + 1)
   · rw [if_pos (level_le hij κ z h), abs_prod]
     calc ∏ l, |fac i k l (z l - cellCenterReal j κ l)| ≤ ∏ l, bw K i k l :=
-          prod_le_prod (fun _ _ => abs_nonneg _) fun l _ => abs_fac_le hK i k l _
+          prod_le_prod₀ (fun _ _ => abs_nonneg _) fun l _ => abs_fac_le hK i k l _
       _ = K * (K * 2 ^ i) ^ (d - 1) := prod_bw K i k
       _ = K * K ^ (d - 1) * ((2 : ℝ) ^ i) ^ (d - 1) := by rw [mul_pow]; ring
   · push Not at h
@@ -167,7 +167,7 @@ lemma dterm_bound {B K : ℝ} (hB0 : 0 ≤ B) (hB : ∀ u, |deriv bumpProfile u|
       intro l
       rw [abs_prod]
       calc _ ≤ (∏ m ∈ univ.erase l, bw K i k m) * (2 ^ i * bw K i k l) :=
-            mul_le_mul (prod_le_prod (fun _ _ => abs_nonneg _) fun m _ => abs_fac_le hK i k m _)
+            mul_le_mul (prod_le_prod₀ (fun _ _ => abs_nonneg _) fun m _ => abs_fac_le hK i k m _)
               (abs_deriv_fac_le hB0 hB hK hKB i k l _) (abs_nonneg _)
               (prod_nonneg fun m _ => bw_nonneg hK0 i k m)
         _ = 2 ^ i * ∏ m, bw K i k m := by

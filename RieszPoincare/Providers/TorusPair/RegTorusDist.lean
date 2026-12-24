@@ -286,7 +286,7 @@ theorem integrable_torusDist_rpow (hd : 2 ≤ d) {s a : ℝ} (hs : (d : ℝ) - 2
     have hP : ProductDensity q X ≤ Q ^ N := by
       unfold ProductDensity
       calc ∏ i, q (X i) ≤ ∏ _i : Fin N, Q :=
-            Finset.prod_le_prod (fun i _ => hq0 _) fun i _ => hqQ _
+            Finset.prod_le_prod₀ (fun i _ => hq0 _) fun i _ => hqQ _
         _ = Q ^ N := by simp
     exact mul_le_mul hex hP (Finset.prod_nonneg fun i _ => hq0 _) (Real.exp_nonneg _)
   set Z := ∫ Y, W Y ∂(volume : Measure (Configuration d N))

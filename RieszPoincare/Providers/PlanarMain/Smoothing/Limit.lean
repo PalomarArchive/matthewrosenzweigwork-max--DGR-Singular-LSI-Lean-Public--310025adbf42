@@ -61,7 +61,7 @@ theorem tendsto_integral_canonicalLaw (g : UnitAddTorus (Fin d) → ℝ) (hg : M
       nlinarith [mul_le_mul_of_nonneg_left hA hβ]
     have hp : ∏ i : Fin N, qs n (X i) ≤ Q ^ N := by
       calc ∏ i : Fin N, qs n (X i) ≤ ∏ _i : Fin N, Q :=
-            Finset.prod_le_prod (fun i _ => (hqs n _).1) fun i _ => (hqs n _).2
+            Finset.prod_le_prod₀ (fun i _ => (hqs n _).1) fun i _ => (hqs n _).2
         _ = Q ^ N := by simp
     exact mul_le_mul hex hp (Finset.prod_nonneg fun i _ => (hqs n _).1) (Real.exp_nonneg _)
   -- dominated convergence for `∫ W_n G`

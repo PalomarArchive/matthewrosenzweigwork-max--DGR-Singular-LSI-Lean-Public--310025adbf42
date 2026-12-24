@@ -160,7 +160,7 @@ theorem hasFDerivAt_psiLift (i : ℕ) (κ : Fin d → ℤ) (z : E d) :
     have hp0 : 0 ≤ ∏ j ∈ univ.erase k, g j z :=
       prod_nonneg fun j _ => bumpProfile_nonneg _
     have hp1 : ∏ j ∈ univ.erase k, g j z ≤ 1 :=
-      prod_le_one (fun j _ => bumpProfile_nonneg _) fun j _ => bumpProfile_le_one _
+      prod_le_one₀ (fun j _ => bumpProfile_nonneg _) fun j _ => bumpProfile_le_one _
     have h1 : ‖∏ j ∈ univ.erase k, g j z‖ ≤ 1 := by
       rw [Real.norm_eq_abs, abs_of_nonneg hp0]; exact hp1
     have h2 : ‖Φ' k (z k)‖ ≤ bumpD * (4 * π / ρ) := abs_bump_sinSq_deriv_le _ hρ0 _

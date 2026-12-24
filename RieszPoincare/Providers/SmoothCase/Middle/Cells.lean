@@ -81,7 +81,7 @@ lemma psiQ_nonneg (i : ℕ) (κ : Fin d → ℤ) (x : UnitAddTorus (Fin d)) : 0 
   Finset.prod_nonneg fun _ _ => bumpProfile_nonneg _
 
 lemma psiQ_le_one (i : ℕ) (κ : Fin d → ℤ) (x : UnitAddTorus (Fin d)) : psiQ d i κ x ≤ 1 :=
-  Finset.prod_le_one (fun _ _ => bumpProfile_nonneg _) fun _ _ => bumpProfile_le_one _
+  Finset.prod_le_one₀ (fun _ _ => bumpProfile_nonneg _) fun _ _ => bumpProfile_le_one _
 
 lemma continuous_psiQ (i : ℕ) (κ : Fin d → ℤ) : Continuous (psiQ d i κ) := by
   unfold psiQ
