@@ -110,7 +110,7 @@ theorem torusProj_torusRep (d : ℕ) (x : UnitAddTorus (Fin d)) :
 theorem torusRep_measurable (d : ℕ) : Measurable (torusRep d) := by
   have h : Measurable (fun x : UnitAddTorus (Fin d) => fun j =>
       (AddCircle.equivIco (1 : ℝ) 0 (x j) : ℝ)) :=
-    measurable_pi_lambda _ fun j =>
+    Measurable.of_eval fun j =>
       (measurable_subtype_coe.comp (AddCircle.measurableEquivIco (1 : ℝ) 0).measurable).comp
         (measurable_pi_apply j)
   exact (PiLp.continuous_toLp 2 _).measurable.comp h
@@ -178,8 +178,8 @@ theorem coordinateGradient_oneParticle (d N : ℕ) (i : Fin N) (h : UnitAddTorus
     ext j'
     rw [labelProj_apply]
     by_cases hi : i' = i
-    · subst hi; simp [EuclideanSpace.single_apply, Prod.ext_iff]
-    · simp [hi, EuclideanSpace.single_apply, Prod.ext_iff, Ne.symm hi]
+    · subst hi; simp [PiLp.single_apply, Prod.ext_iff]
+    · simp [hi, PiLp.single_apply, Prod.ext_iff, Ne.symm hi]
   simp only [ContinuousLinearMap.comp_apply, PiLp.toLp_apply, hsingle, Real.norm_eq_abs, sq_abs,
     gradient_apply_eq]
   rw [Fintype.sum_prod_type, Finset.sum_eq_single i]

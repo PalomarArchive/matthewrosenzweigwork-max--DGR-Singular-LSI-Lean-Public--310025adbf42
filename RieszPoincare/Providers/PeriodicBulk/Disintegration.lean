@@ -228,7 +228,7 @@ lemma tilt_eq_zero (i : Fin N) (X : Fin N → Ω) (x : Ω)
 /-! Measurability from measurable `G` and measurable admissibility sets. -/
 
 lemma measurable_addPt : Measurable fun p : (Fin N → Ω) × Ω => addPt p.1 p.2 := by
-  refine measurable_pi_lambda _ fun k => ?_
+  refine Measurable.of_eval fun k => ?_
   refine Fin.lastCases ?_ (fun j => ?_) k
   · simpa [addPt] using measurable_snd
   · simp only [addPt, Fin.snoc_castSucc]

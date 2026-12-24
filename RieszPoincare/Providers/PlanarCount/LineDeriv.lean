@@ -44,7 +44,7 @@ lemma configLift_linePath (X : Configuration d N) (i : Fin N) (k : Fin d) (θ : 
     ConfigurationLift d N (linePath X i k θ) = lineCfg X i k (θ : UnitAddCircle) := by
   funext j m
   simp only [ConfigurationLift, linePath, PiLp.add_apply, PiLp.smul_apply,
-    EuclideanSpace.single_apply, smul_eq_mul, RieszPoincare.Providers.TorusIBP.configRep_apply,
+    PiLp.single_apply, smul_eq_mul, RieszPoincare.Providers.TorusIBP.configRep_apply,
     lineCfg]
   by_cases hj : j = i
   · subst hj
@@ -144,11 +144,11 @@ lemma torusProj_line (x₀ c : UnitAddTorus (Fin d)) (k : Fin d) (θ : ℝ) :
   simp only [torusProj] at hx hc ⊢
   by_cases hm : m = k
   · subst hm
-    simp only [PiLp.add_apply, PiLp.sub_apply, PiLp.smul_apply, EuclideanSpace.single_apply,
+    simp only [PiLp.add_apply, PiLp.sub_apply, PiLp.smul_apply, PiLp.single_apply,
       if_true, smul_eq_mul, mul_one, Function.update_self, Pi.sub_apply]
     rw [show shortLift d x₀ m - shortLift d c m - shortLift d x₀ m + θ = θ - shortLift d c m by ring,
       AddCircle.coe_sub, hc]
-  · simp only [PiLp.add_apply, PiLp.sub_apply, PiLp.smul_apply, EuclideanSpace.single_apply, hm,
+  · simp only [PiLp.add_apply, PiLp.sub_apply, PiLp.smul_apply, PiLp.single_apply, hm,
       if_false, smul_eq_mul, mul_zero, add_zero, sub_zero, Function.update_of_ne hm,
       Pi.sub_apply]
     rw [AddCircle.coe_sub, hx, hc]

@@ -1,5 +1,7 @@
 module
 
+public import Tablet.ProbabilityMapCompat
+
 public import RieszPoincare.Providers.SmoothCase.Macro.Cells
 
 @[expose] public section

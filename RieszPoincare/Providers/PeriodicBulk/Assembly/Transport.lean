@@ -233,7 +233,7 @@ lemma liftSection_mem (Z : Configuration d N) (p : Fin N × Fin d) :
   exact ⟨this.1, this.2.le⟩
 
 lemma measurable_liftSection : Measurable (liftSection (d := d) (N := N)) := by
-  refine (PiLp.continuous_toLp 2 _).measurable.comp (measurable_pi_lambda _ fun ij => ?_)
+  refine (PiLp.continuous_toLp 2 _).measurable.comp (Measurable.of_eval fun ij => ?_)
   exact measurable_subtype_coe.comp ((AddCircle.measurableEquivIco (1 : ℝ) 0).measurable.comp
     ((measurable_pi_apply ij.2).comp (measurable_pi_apply ij.1)))
 

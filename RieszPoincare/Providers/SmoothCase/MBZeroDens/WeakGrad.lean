@@ -53,7 +53,7 @@ lemma norm_sq_fieldOf (h : Fin d → UnitAddTorus (Fin d) → ℂ) (x : UnitAddT
 lemma measurable_fieldOf {h : Fin d → UnitAddTorus (Fin d) → ℂ}
     (hm : ∀ j, StronglyMeasurable (h j)) : Measurable (fieldOf h) :=
   (PiLp.continuous_toLp 2 _).measurable.comp
-    (measurable_pi_lambda _ fun j => Complex.measurable_re.comp (hm j).measurable)
+    (Measurable.of_eval fun j => Complex.measurable_re.comp (hm j).measurable)
 
 lemma memLp_fieldOf {h : Fin d → UnitAddTorus (Fin d) → ℂ}
     (hm : ∀ j, StronglyMeasurable (h j)) (h2 : ∀ j, MemLp (h j) 2) :

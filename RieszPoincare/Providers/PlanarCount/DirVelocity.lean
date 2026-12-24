@@ -41,7 +41,7 @@ lemma oCoord_mem (o : ℝ) (k : Fin d) (X : Configuration d N) (j : Fin N) :
 
 lemma measurable_oCoord (o : ℝ) (k : Fin d) :
     Measurable (fun X : Configuration d N => oCoord o k X) := by
-  refine measurable_pi_lambda _ fun j => ?_
+  refine Measurable.of_eval fun j => ?_
   unfold oCoord
   exact (measurable_fract (R := ℝ)).comp (measurable_const.mul
     (measurable_subtype_coe.comp ((AddCircle.measurableEquivIco (1 : ℝ) 0).measurable.comp
@@ -98,7 +98,7 @@ lemma measurable_delWeights (J : ℕ) [NeZero J] (lam : ℝ) (i : Fin N) (ℓ : 
         (fun t : Fin N → ℝ => fun k => binIndex J (t k)) := rfl
   rw [this]
   exact (measurable_of_countable _).comp
-    (measurable_pi_lambda _ fun k => (measurable_binIndex J).comp (measurable_pi_apply k))
+    (Measurable.of_eval fun k => (measurable_binIndex J).comp (measurable_pi_apply k))
 
 lemma measurable_roughVelocity (J : ℕ) [NeZero J] (lam : ℝ) (i : Fin N) :
     Measurable (fun t : Fin N → ℝ => roughVelocity J lam t i) := by

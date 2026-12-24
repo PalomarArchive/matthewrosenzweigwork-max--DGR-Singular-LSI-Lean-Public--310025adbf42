@@ -65,8 +65,8 @@ lemma labelProj_single (i i' : Fin N) (j : Fin d) :
   ext j'
   rw [labelProj_apply]
   by_cases hi : i' = i
-  · subst hi; simp [EuclideanSpace.single_apply, Prod.ext_iff]
-  · simp [hi, EuclideanSpace.single_apply, Prod.ext_iff, Ne.symm hi]
+  · subst hi; simp [PiLp.single_apply, Prod.ext_iff]
+  · simp [hi, PiLp.single_apply, Prod.ext_iff, Ne.symm hi]
 
 lemma labelProj_configRep (X : Configuration d N) (i : Fin N) :
     labelProj d N i (configRep d N X) = torusRep d (X i) := rfl

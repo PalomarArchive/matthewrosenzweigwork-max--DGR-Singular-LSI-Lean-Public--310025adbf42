@@ -33,3 +33,5 @@ The `Challenge` build emits intentional warnings for the 6 comparison theorem ho
 ## Licence and provenance
 
 Apache-2.0 for the copied December Poincaré release and packaging only. No licence is assigned here to any excluded trials or manuscript. The predecessor Tablet modules retain their original attribution; see [source attribution](docs/release/SOURCE-ATTRIBUTION.md) and [file origins](docs/TABLET-PROVENANCE.tsv). Third-party dependencies retain their own licences. See [citation](CITATION.bib).
+
+The [Lean 4.35 compatibility follow-up](docs/PREFLIGHT-R1-PORT.md) records the first preflight failure and the API/import adjustments made for the retry. No selected theorem statement was changed; the revised proof-bearing build is not yet certified.

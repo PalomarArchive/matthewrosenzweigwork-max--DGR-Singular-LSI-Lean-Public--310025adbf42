@@ -61,7 +61,7 @@ lemma blockMerge_self (S : Finset (Fin N)) (X : Configuration d N) : blockMerge 
 
 lemma measurable_blockMerge (S : Finset (Fin N)) :
     Measurable fun p : Configuration d N × Configuration d N => blockMerge S p.1 p.2 := by
-  refine measurable_pi_lambda _ fun k => ?_
+  refine Measurable.of_eval fun k => ?_
   unfold blockMerge
   by_cases hk : k ∈ S
   · simp only [hk, if_true]

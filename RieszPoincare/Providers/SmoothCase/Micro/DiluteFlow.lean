@@ -82,7 +82,7 @@ lemma flowT_mem_chamberJ (hn : 1 ≤ n) {v : ℝ} (hv0 : 0 ≤ v) (hv1 : v < 1)
   linarith
 
 lemma measurable_flowT (v : ℝ) : Measurable (flowT (n := n) j0 v) := by
-  refine measurable_pi_lambda _ fun p => ?_
+  refine Measurable.of_eval fun p => ?_
   unfold flowT
   split_ifs
   · exact (measurable_const.mul (measurable_pi_apply p)).add measurable_const

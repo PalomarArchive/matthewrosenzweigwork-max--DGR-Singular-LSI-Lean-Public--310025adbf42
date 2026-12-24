@@ -138,9 +138,9 @@ theorem isCylinder_comb {F G : EmpSpace d → ℝ} (hF : IsCylinder F) (hG : IsC
   refine ⟨m₁ + m₂, fun t => op (φ₁ (fun i => t (Fin.castAdd m₂ i)))
     (φ₂ (fun i => t (Fin.natAdd m₁ i))), Fin.append ψ₁ ψ₂, ?_, ?_, ?_⟩
   · have h1 : ContDiff ℝ ∞ (fun t : Fin (m₁ + m₂) → ℝ => fun i => t (Fin.castAdd m₂ i)) :=
-      contDiff_pi.2 fun i => contDiff_apply ℝ ℝ (Fin.castAdd m₂ i)
+      contDiff_pi.2 fun i => contDiff_apply ℝ (fun _ => ℝ) (Fin.castAdd m₂ i)
     have h2 : ContDiff ℝ ∞ (fun t : Fin (m₁ + m₂) → ℝ => fun i => t (Fin.natAdd m₁ i)) :=
-      contDiff_pi.2 fun i => contDiff_apply ℝ ℝ (Fin.natAdd m₁ i)
+      contDiff_pi.2 fun i => contDiff_apply ℝ (fun _ => ℝ) (Fin.natAdd m₁ i)
     exact hop.comp ((hφ₁.comp h1).prodMk (hφ₂.comp h2))
   · intro i
     refine Fin.addCases (fun i => ?_) (fun i => ?_) i
@@ -153,7 +153,7 @@ theorem isCylinder_comb {F G : EmpSpace d → ℝ} (hF : IsCylinder F) (hG : IsC
 theorem isCylinder_integral {ψ : UnitAddTorus (Fin d) → ℝ}
     (hψ : ContDiff ℝ ∞ (fun z => ψ (torusProj d z))) :
     IsCylinder (fun μ : EmpSpace d => ∫ x, ψ x ∂μ.toMeasure) :=
-  ⟨1, fun t => t 0, fun _ => ψ, contDiff_apply ℝ ℝ (0 : Fin 1), fun _ => hψ, fun _ => rfl⟩
+  ⟨1, fun t => t 0, fun _ => ψ, contDiff_apply ℝ (fun _ => ℝ) (0 : Fin 1), fun _ => hψ, fun _ => rfl⟩
 
 /-- Smooth cylinder functions, as a subalgebra of `C(𝒫(𝕋^d), ℝ)`. -/
 noncomputable def cylAlg (d : ℕ) : Subalgebra ℝ C(EmpSpace d, ℝ) where

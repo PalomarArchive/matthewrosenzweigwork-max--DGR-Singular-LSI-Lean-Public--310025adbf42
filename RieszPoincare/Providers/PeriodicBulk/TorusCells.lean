@@ -43,7 +43,7 @@ noncomputable def torusIdx (d : ℕ) (j : ℕ) (x : UnitAddTorus (Fin d)) : Fin 
   fun k => circIdx j (x k)
 
 lemma measurable_torusIdx (d j : ℕ) : Measurable (torusIdx d j) :=
-  measurable_pi_lambda _ fun k => (measurable_circIdx j).comp (measurable_pi_apply k)
+  Measurable.of_eval fun k => (measurable_circIdx j).comp (measurable_pi_apply k)
 
 /-- A level-`j` arc has length `≤ 2^{-j}`. -/
 lemma volume_circIdx_le (j : ℕ) (n : ℤ) :

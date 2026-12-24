@@ -152,7 +152,7 @@ noncomputable def corner (X : EuclideanSpace ℝ (Fin n × Fin d)) :
 
 lemma measurable_corner : Measurable (corner : EuclideanSpace ℝ (Fin n × Fin d) → _) := by
   unfold corner
-  exact (PiLp.continuous_toLp 2 _).measurable.comp (measurable_pi_lambda _ fun p =>
+  exact (PiLp.continuous_toLp 2 _).measurable.comp (Measurable.of_eval fun p =>
     measurable_const.add (measurable_const.mul (measurable_rankR p.2 p.1)))
 
 /-- The basic box `[0, γ]^{n d}`. -/

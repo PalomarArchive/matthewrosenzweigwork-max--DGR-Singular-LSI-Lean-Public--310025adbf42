@@ -232,7 +232,7 @@ lemma measurable_cubeMult (hd : 2 ≤ d) (s κ β : ℝ) (hs : 0 ≤ s) (hsd : s
     (RieszPoincare.Providers.TorusCrs.lift_continuous d).measurable
   have hpart : ∀ i : Fin N, Measurable fun X : EuclideanSpace ℝ (Fin N × Fin d) => particle X i :=
     fun i => (PiLp.continuous_toLp 2 _).measurable.comp
-      (measurable_pi_lambda _ fun a => (measurable_pi_apply (i, a)).comp
+      (Measurable.of_eval fun a => (measurable_pi_apply (i, a)).comp
         (PiLp.continuous_ofLp 2 _).measurable)
   unfold cubeMult localPairDev
   refine (Measurable.exp ?_).mul (Finset.measurable_prod _ fun i _ => hq.comp (hlift.comp (hpart i)))

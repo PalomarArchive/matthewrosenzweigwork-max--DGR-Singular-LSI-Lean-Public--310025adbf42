@@ -71,7 +71,7 @@ lemma measurable_binMax {d N : ℕ} (J : ℕ) (k₀ : Fin d) :
     exact (measurable_const.mul (measurable_subtype_coe.comp
       (AddCircle.measurableEquivIco (1 : ℝ) 0).measurable)).floor
   have hφ : Measurable fun X : Configuration d N => fun i : Fin N => binIdx J (X i k₀) :=
-    measurable_pi_lambda _ fun i => hb.comp ((measurable_pi_apply k₀).comp (measurable_pi_apply i))
+    Measurable.of_eval fun i => hb.comp ((measurable_pi_apply k₀).comp (measurable_pi_apply i))
   have hψ : Measurable fun b : Fin N → ℤ =>
       (((Finset.range J).sup fun ℓ =>
         (Finset.univ.filter fun i : Fin N => b i = (ℓ : ℤ)).card : ℕ) : ℝ) :=

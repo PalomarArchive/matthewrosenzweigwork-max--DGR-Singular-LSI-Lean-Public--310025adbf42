@@ -61,7 +61,7 @@ lemma continuous_configLift : Continuous (ConfigurationLift d N) := by
 
 lemma measurable_configRep : Measurable (configRep d N) := by
   unfold configRep
-  refine (WithLp.measurable_toLp 2 _).comp (measurable_pi_lambda _ fun ij => ?_)
+  refine (WithLp.measurable_toLp 2 _).comp (Measurable.of_eval fun ij => ?_)
   exact measurable_subtype_coe.comp ((AddCircle.measurableEquivIco 1 0).measurable.comp
     ((measurable_pi_apply ij.2).comp (measurable_pi_apply ij.1)))
 

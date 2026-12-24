@@ -181,7 +181,7 @@ lemma blockMult_pos {s κ β ql : ℝ} (hql : 0 < ql) {q : UnitAddTorus (Fin d) 
 lemma measurable_particle {n : ℕ} (i : Fin n) :
     Measurable fun X : EuclideanSpace ℝ (Fin n × Fin d) => particle X i :=
   (PiLp.continuous_toLp 2 _).measurable.comp
-    (measurable_pi_lambda _ fun a => (measurable_pi_apply (i, a)).comp
+    (Measurable.of_eval fun a => (measurable_pi_apply (i, a)).comp
       (PiLp.continuous_ofLp 2 _).measurable)
 
 lemma measurable_blockMult (hd : 2 ≤ d) {s κ : ℝ} (hs : 0 ≤ s) (hsd : s < (d : ℝ)) (hκ : 0 < κ)

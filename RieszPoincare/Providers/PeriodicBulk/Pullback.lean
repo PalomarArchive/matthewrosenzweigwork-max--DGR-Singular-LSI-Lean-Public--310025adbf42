@@ -19,13 +19,14 @@ variable {α β : Type*} [MeasurableSpace α] [MeasurableSpace β] {P : Measure 
   {g : β → α}
 
 lemma qmp_of_map_le (hg : Measurable g) (hle : W.map g ≤ P) :
-    Measure.QuasiMeasurePreserving g W P :=
+    QuasiMeasurePreserving g W P :=
   ⟨hg, Measure.absolutelyContinuous_of_le hle⟩
 
 lemma memLp_comp_of_map_le (hg : Measurable g) (hle : W.map g ≤ P) (f : Lp ℝ 2 P) :
     MemLp ((f : α → ℝ) ∘ g) 2 W := by
   have hf := Lp.aestronglyMeasurable f
-  refine ⟨hf.comp_quasiMeasurePreserving (qmp_of_map_le hg hle), ?_⟩
+  -- In Mathlib 4.35 MemLp is the finite eLpNorm predicate.
+  change eLpNorm ((f : α → ℝ) ∘ g) 2 W < ∞
   rw [← eLpNorm_map_measure (hf.mono_measure hle) hg.aemeasurable]
   exact (eLpNorm_mono_measure _ hle).trans_lt (Lp.eLpNorm_lt_top f)
 
@@ -47,7 +48,7 @@ noncomputable def pullbackₗ (hg : Measurable g) (hle : W.map g ≤ P) :
         ((memLp_comp_of_map_le hg hle h).toLp _),
       MemLp.coeFn_toLp (memLp_comp_of_map_le hg hle f),
       MemLp.coeFn_toLp (memLp_comp_of_map_le hg hle h),
-      q.ae_eq_comp (Lp.coeFn_add f h)] with x h1 h2 h3 h4 h5
+      QuasiMeasurePreserving.ae_eq_comp q (Lp.coeFn_add f h)] with x h1 h2 h3 h4 h5
     rw [h1, h2, Pi.add_apply, h3, h4]
     simpa using h5
   map_smul' c f := by
@@ -56,7 +57,7 @@ noncomputable def pullbackₗ (hg : Measurable g) (hle : W.map g ≤ P) :
     filter_upwards [MemLp.coeFn_toLp (memLp_comp_of_map_le hg hle (c • f)),
       Lp.coeFn_smul c ((memLp_comp_of_map_le hg hle f).toLp _),
       MemLp.coeFn_toLp (memLp_comp_of_map_le hg hle f),
-      q.ae_eq_comp (Lp.coeFn_smul c f)] with x h1 h2 h3 h4
+      QuasiMeasurePreserving.ae_eq_comp q (Lp.coeFn_smul c f)] with x h1 h2 h3 h4
     rw [h1, RingHom.id_apply, h2, Pi.smul_apply, h3]
     simpa using h4
 

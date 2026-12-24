@@ -96,7 +96,7 @@ lemma measurable_coordinateGradient {f : Configuration d N → ℝ}
   have hc : Continuous (fun y => fderiv ℝ (fun y => f (ConfigurationLift d N y)) y) :=
     hf.continuous_fderiv (by simp)
   simp only [coordinateGradient_eq]
-  refine (PiLp.continuous_toLp 2 _).measurable.comp (measurable_pi_lambda _ fun ij => ?_)
+  refine (PiLp.continuous_toLp 2 _).measurable.comp (Measurable.of_eval fun ij => ?_)
   exact ((ContinuousLinearMap.apply ℝ ℝ (EuclideanSpace.single ij (1 : ℝ))).continuous.comp
     hc).measurable.comp measurable_configRep
 

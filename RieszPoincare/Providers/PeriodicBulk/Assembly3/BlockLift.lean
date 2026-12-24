@@ -62,11 +62,11 @@ lemma blockMerge_eq_blockInsert (S : Finset (Fin N)) (X Y : Configuration d N) :
 
 lemma measurable_blockRestrict (S : Finset (Fin N)) :
     Measurable (blockRestrict (d := d) S) :=
-  measurable_pi_lambda _ fun _ => measurable_pi_apply _
+  Measurable.of_eval fun _ => measurable_pi_apply _
 
 lemma measurable_blockInsert (S : Finset (Fin N)) (X : Configuration d N) :
     Measurable (blockInsert (d := d) S X) := by
-  refine measurable_pi_lambda _ fun k => ?_
+  refine Measurable.of_eval fun k => ?_
   unfold blockInsert
   by_cases h : k ∈ S
   · simp only [h, dif_pos]; exact measurable_pi_apply _

@@ -391,7 +391,7 @@ lemma abs_modW_le (hΦ : ∀ x, |Φ x| ≤ 1) (X : Configuration d N) (i : Fin N
 
 lemma measurable_binVec :
     Measurable fun X : Configuration d N => fun j => binIndex J (coordT k X j) :=
-  measurable_pi_lambda _ fun j => (measurable_binIndex J).comp (measurable_coordT k j)
+  Measurable.of_eval fun j => (measurable_binIndex J).comp (measurable_coordT k j)
 
 lemma measurable_delWeights (i : Fin N) (ℓ : Fin J) :
     Measurable fun X : Configuration d N => delWeights J lam (coordT k X) i ℓ := by

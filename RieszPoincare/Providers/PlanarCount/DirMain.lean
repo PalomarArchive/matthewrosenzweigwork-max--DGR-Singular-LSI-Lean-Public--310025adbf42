@@ -34,7 +34,7 @@ lemma measurable_binMax (J : ℕ) (k₀ : Fin d) :
         (Finset.univ.filter fun i => b i = (ℓ : ℤ)).card) : ℕ) : ℝ)) ∘
         (fun X i => RieszPoincare.Providers.PlanarMain.binIdx J (X i k₀)) := rfl
   rw [this]
-  refine (measurable_of_countable _).comp (measurable_pi_lambda _ fun i => ?_)
+  refine (measurable_of_countable _).comp (Measurable.of_eval fun i => ?_)
   unfold RieszPoincare.Providers.PlanarMain.binIdx
   exact Int.measurable_floor.comp (measurable_const.mul (measurable_subtype_coe.comp
     ((AddCircle.measurableEquivIco (1 : ℝ) 0).measurable.comp

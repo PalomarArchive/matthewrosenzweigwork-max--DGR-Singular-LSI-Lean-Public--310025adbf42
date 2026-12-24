@@ -25,7 +25,7 @@ variable {d : ℕ}
 
 theorem measurable_update_line (j : Fin d) :
     Measurable fun p : UnitAddTorus (Fin d) × UnitAddCircle => Function.update p.1 j p.2 :=
-  measurable_pi_lambda _ fun i => by
+  Measurable.of_eval fun i => by
     by_cases hij : i = j
     · subst hij; simpa using measurable_snd
     · simp only [Function.update_of_ne hij]

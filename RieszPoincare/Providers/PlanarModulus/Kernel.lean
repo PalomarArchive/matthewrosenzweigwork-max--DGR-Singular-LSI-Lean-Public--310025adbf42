@@ -218,11 +218,11 @@ lemma lineCfg_sub_right (X : Configuration d N) (i b : Fin N) (k : Fin d) (t : �
   simp only [torusProj, Pi.sub_apply, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]
   by_cases hm : m = k
   · subst hm
-    simp only [Function.update_self, EuclideanSpace.single_apply, if_true, mul_one]
+    simp only [Function.update_self, PiLp.single_apply, if_true, mul_one]
     rw [AddCircle.coe_add, AddCircle.coe_sub, coe_minImage, coe_coordT]
     simp only [Pi.sub_apply]
     abel
-  · simp only [Function.update_of_ne hm, EuclideanSpace.single_apply, if_neg hm, mul_zero,
+  · simp only [Function.update_of_ne hm, PiLp.single_apply, if_neg hm, mul_zero,
       add_zero]
     rw [coe_minImage]
     rfl
@@ -235,11 +235,11 @@ lemma lineCfg_sub_left (X : Configuration d N) (a i : Fin N) (k : Fin d) (t : �
   simp only [torusProj, Pi.sub_apply, PiLp.sub_apply, PiLp.smul_apply, smul_eq_mul]
   by_cases hm : m = k
   · subst hm
-    simp only [Function.update_self, EuclideanSpace.single_apply, if_true, mul_one]
+    simp only [Function.update_self, PiLp.single_apply, if_true, mul_one]
     rw [AddCircle.coe_sub, AddCircle.coe_sub, coe_minImage, coe_coordT]
     simp only [Pi.sub_apply]
     abel
-  · simp only [Function.update_of_ne hm, EuclideanSpace.single_apply, if_neg hm, mul_zero,
+  · simp only [Function.update_of_ne hm, PiLp.single_apply, if_neg hm, mul_zero,
       sub_zero]
     rw [coe_minImage]
     rfl

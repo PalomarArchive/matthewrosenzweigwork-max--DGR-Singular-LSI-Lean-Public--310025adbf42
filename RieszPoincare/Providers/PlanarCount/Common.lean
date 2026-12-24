@@ -78,11 +78,11 @@ lemma continuous_lineVec (i : Fin N) (k : Fin d) :
 lemma measurable_lineCfg_uncurry (i : Fin N) (k : Fin d) :
     Measurable (fun p : UnitAddCircle × Configuration d N => lineCfg p.2 i k p.1) := by
   unfold lineCfg
-  refine measurable_pi_lambda _ fun j => ?_
+  refine Measurable.of_eval fun j => ?_
   by_cases hj : j = i
   · subst hj
     simp only [Function.update_self]
-    refine measurable_pi_lambda _ fun m => ?_
+    refine Measurable.of_eval fun m => ?_
     by_cases hm : m = k
     · subst hm; simpa using measurable_fst
     · simp only [Function.update_of_ne hm]

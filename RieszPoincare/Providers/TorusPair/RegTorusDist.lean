@@ -50,7 +50,7 @@ lemma abs_shortLift_le (x : UnitAddTorus (Fin d)) (j : Fin d) : |shortLift d x j
 lemma measurable_shortLift : Measurable (shortLift d) := by
   have h : Measurable (fun x : UnitAddTorus (Fin d) => fun j =>
       (AddCircle.equivIco (1 : ℝ) (-(1 / 2)) (x j) : ℝ)) :=
-    measurable_pi_lambda _ fun j =>
+    Measurable.of_eval fun j =>
       (measurable_subtype_coe.comp (AddCircle.measurableEquivIco (1 : ℝ) (-(1 / 2))).measurable).comp
         (measurable_pi_apply j)
   exact (PiLp.continuous_toLp 2 _).measurable.comp h
