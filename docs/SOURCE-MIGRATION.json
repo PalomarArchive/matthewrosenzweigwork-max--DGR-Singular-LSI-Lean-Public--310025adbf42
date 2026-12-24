@@ -1607,13 +1607,15 @@
     },
     "RieszPoincare/Providers/TorusPair/RegBounds.lean": {
       "original_sha256": "dd8d4fd5b2c6ce1cf2694273408aeefd280b6409e387aa67d7db585b886c3462",
-      "port_sha256": "4e3eec0aa7fbda995a242fdc49b3aa4d17b68393a7bc45979f25ae9d412dcbf5",
+      "port_sha256": "25dbbd5ec7b86951b293bea970d0d714d8fdaa90b76d730a2bcaeac448f39d4d",
       "before_preflight_r1_sha256": "96381b64e0178667de4f5e58031f739c4fef9f43cba22b767b7965d87bae4a77",
       "preflight_r1_compatibility_repair": true,
       "before_preflight_r2_sha256": "97e39472978b229811169830849adacf1a2ba56770d9614ec3783af724eb9e3d",
       "preflight_r2_compatibility_repair": true,
       "before_preflight_r5_sha256": "997623af1e28d88ef0d2c515a172a6eacd6175fe5804c6bb2ea989681908945a",
-      "preflight_r5_compatibility_repair": true
+      "preflight_r5_compatibility_repair": true,
+      "before_preflight_r6_sha256": "4e3eec0aa7fbda995a242fdc49b3aa4d17b68393a7bc45979f25ae9d412dcbf5",
+      "preflight_r6_compatibility_repair": true
     },
     "RieszPoincare/Providers/TorusPair/RegCommon.lean": {
       "original_sha256": "7b9a5446c8a63f5a43f22fd0039416736ff397a85d088638d6c4b2dec361db12",
@@ -1941,6 +1943,14 @@
     "failed_run": "51641216697",
     "changed_files": [
       "RieszPoincare/Providers/SmoothCase/MPCloseCut/Family.lean",
+      "RieszPoincare/Providers/TorusPair/RegBounds.lean"
+    ],
+    "status": "compatibility repair pending exact-commit proof-bearing preflight",
+    "math_scope": "No target theorem statement or physical definition changed."
+  },
+  "preflight_r6": {
+    "failed_run": "51644521012",
+    "changed_files": [
       "RieszPoincare/Providers/TorusPair/RegBounds.lean"
     ],
     "status": "compatibility repair pending exact-commit proof-bearing preflight",
