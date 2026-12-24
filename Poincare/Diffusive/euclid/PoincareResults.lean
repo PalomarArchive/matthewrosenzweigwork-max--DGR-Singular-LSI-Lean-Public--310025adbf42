@@ -1,8 +1,0 @@
-import RieszPoincare.Statements.cor_Rperturb_DRAFT
-import RieszPoincare.Statements.cor_prescribed_gap_DRAFT
-import RieszPoincare.Statements.cor_prescribed_well_DRAFT
-import RieszPoincare.Statements.euclidModulatedLaw_agree_gap_DRAFT
-import RieszPoincare.Statements.euclidModulatedLaw_agree_well_DRAFT
-import RieszPoincare.Statements.pr_tag_euclid_DRAFT
-import RieszPoincare.Statements.th_whole_DRAFT
-import RieszPoincare.Statements.thm_boundedprofile_DRAFT

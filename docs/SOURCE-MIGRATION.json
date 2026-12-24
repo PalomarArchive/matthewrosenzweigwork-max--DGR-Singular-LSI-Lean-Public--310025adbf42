@@ -1,0 +1,1745 @@
+{
+  "source_commit": "61f22c57f231fe22baafd8a807df45dd05dbe05f",
+  "original_mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "candidate_mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "files": {
+    "Audit.lean": {
+      "original_sha256": "4bb1a21fdf176100ab122d49f25177dd967c2572f925de56f0468d10f249aea2",
+      "port_sha256": "a56d125e1e828f419a9be561dd3951433c8d93e6ca6c35e0767b4b2826fa201c"
+    },
+    "PoincareResults.lean": {
+      "original_sha256": "b5db3a880845e525790ae8ffa0dab66f8a78cca947a4b0902f76ae1d35b8fa5b",
+      "port_sha256": "a754841a7de6709f6f5ba9930beb7a717bb310d71adf8fb0b1e0444fe3e00dcf"
+    },
+    "RieszPoincare/Defs/TorusLiteralModulatedLaw.lean": {
+      "original_sha256": "f8e863950531687dc80ac2d300422aab0685e49645fa73baf0c4fa5fbf0dae0a",
+      "port_sha256": "07342b1a1c036eb91a24e182b05f21874e51709448568ad5f640056a515dcfb6"
+    },
+    "RieszPoincare/Defs/TorusModulatedEnergy.lean": {
+      "original_sha256": "f1a42bd8aee50056d0df54427f08cf1ed51f1cb9042c9d370e1a20f9a9d198ad",
+      "port_sha256": "ef785484d776ac5e1adebfdcc560460612a2b39899c3a4ec359d5a1f563d5c7a"
+    },
+    "RieszPoincare/Defs/TorusModulatedLaw.lean": {
+      "original_sha256": "3149d58c28b310dfda2d4368a9fddf10c8dd08b13648d8d03d939dcb6d639abc",
+      "port_sha256": "59ce8ee4b849b11205913f35a55c954f2fea93373aecd374df924b14bdfa178c"
+    },
+    "RieszPoincare/Defs/torusEmpirical.lean": {
+      "original_sha256": "c34f0f416a47b67cd1bf3056044233c391fa55c5958b86e49c8be168bc4a3c0c",
+      "port_sha256": "19aa81dac2590e6c9232fb5bdcc41f6c93027128b102ddd3fa7158af9bcefe03"
+    },
+    "RieszPoincare/Defs/torusOffDiagPairing.lean": {
+      "original_sha256": "a33cf8c1c2849bd00e116f994e5c9e56d998b83e1349b6e63c3a19ccced85ea6",
+      "port_sha256": "7bf328d37ef8a46004cbd2a51ba11eb53478eedb57a11d9cc0adeec7d9ce3523"
+    },
+    "RieszPoincare/Defs/torusProj.lean": {
+      "original_sha256": "fb0260a9deb65685f948ac78a3811a401699c30520dd07cf7be70337708c4e47",
+      "port_sha256": "ef983ac92d08a08d55c2971f70380bef5dc6692c70367be3a28361b33f38350d"
+    },
+    "RieszPoincare/Defs/torusRep.lean": {
+      "original_sha256": "204431118fd65aa4a31d9eb1adf48ccc3323f0e76ce1bc914fd6fa752b897f95",
+      "port_sha256": "a9513a831a9d02a960adaadd317ab1217d4ac2d7b03f5d1b5fafc5730748a359"
+    },
+    "RieszPoincare/Providers/Ann/Coeff.lean": {
+      "original_sha256": "55e102d7e6de7c40cb2b6f634e5f8f05cf276766f796c980e8c2076ae5f55375",
+      "port_sha256": "6ba4bc7906ea6a472195bfc16d17a42f59a1460ba692a219cc332939f7616972"
+    },
+    "RieszPoincare/Providers/Ann/FourierT.lean": {
+      "original_sha256": "62961394b21adf986f2805052325017fa963aa6daaa0b923b06216e0546c5683",
+      "port_sha256": "5350f8a5874628ea5449c1ea48dee6b7a2fb7d8886254bd11bc98bf1f57ee2f6"
+    },
+    "RieszPoincare/Providers/Ann/GHat.lean": {
+      "original_sha256": "f125e445c358c874c280a09470923ec6da6329a1a4479256f53121518c5e71e9",
+      "port_sha256": "06797993995acd058b7d0d60888ad689e28721006a5b49b936bc5e8d6ba2cad2"
+    },
+    "RieszPoincare/Providers/Ann/IBP.lean": {
+      "original_sha256": "c5a02f1d041e7bd2c14b20df379f3127c38ad8c429c1e59bf0ac7909aeed442c",
+      "port_sha256": "32116a938f04be13025d47d57da8096257d6e104c477ddc4b134fc2f61fbaac6"
+    },
+    "RieszPoincare/Providers/Ann/Low.lean": {
+      "original_sha256": "a0416c98c07bf45e82b5d1cb98ce18f3c341394f57251b5249fa673f7c823cee",
+      "port_sha256": "14b8da353044625991307129b81c779a4d3b0f9613792437b62d95142f2d7c32"
+    },
+    "RieszPoincare/Providers/Ann/Pointwise.lean": {
+      "original_sha256": "387c4b4056dd9f88da205bc8784101734c6f0a400fd653e89ae7aecf6eac5f24",
+      "port_sha256": "1bfcbd1139b0951433010d96be91a9a82bac489d4cc15cdfd0ed9644cc47186b"
+    },
+    "RieszPoincare/Providers/Ann/Reduction.lean": {
+      "original_sha256": "db0b804436d6d57f045c749e4975adc26b1e30935a34422c1931ad082bf08c6d",
+      "port_sha256": "51e7642e806b6a2fd2a6cd80f47db776cd722b0a623de39ba7ae34d669a00c99"
+    },
+    "RieszPoincare/Providers/Ann/Statement.lean": {
+      "original_sha256": "c337f3828317758ddd56608d6bc58868788822ee74646ad4cb3271ff216073ce",
+      "port_sha256": "2cd633ca9a65d505f24fab36739950dc8f2a7758fd70d7e435add8931b46baea"
+    },
+    "RieszPoincare/Providers/Ann/Trig.lean": {
+      "original_sha256": "d227f84ce47c084196711fc96e7d808937c8281de589afb25b924bfd52484063",
+      "port_sha256": "884bb8399815b6fe17ae49d92121c6156d0f942dc324d78a5f269246fdb3d59b"
+    },
+    "RieszPoincare/Providers/AnnContinuum/Reduction.lean": {
+      "original_sha256": "82011c3a1f1ad31a5a80935fbbb658ca0906e5d36f920e9fcca4aa79142d1b75",
+      "port_sha256": "98c3de04cf80fe6eaea7b28988789cfebcffc377ac8a3de5a1cbb1701467bf47"
+    },
+    "RieszPoincare/Providers/AnnContinuum/Sign.lean": {
+      "original_sha256": "c6ca08e473a3049154e66f6aff273b6672132437a9e34fffa2696b1036007bd4",
+      "port_sha256": "9b4ef6b2cd05ef0038ecc25aaa004606351c33a014a94cdec341e340b08c79ed"
+    },
+    "RieszPoincare/Providers/AnnContinuum/Upstream/Darboux.lean": {
+      "original_sha256": "f91fc059a07cbc363531beafcd4c3553db577407cf03e53e537376c393659f43",
+      "port_sha256": "bee1e39f55d329bfc8a024ec76ca323d1e1ac7749c63e80fc3950978ad5a8c18"
+    },
+    "RieszPoincare/Providers/AnnContinuum/Upstream/Polar.lean": {
+      "original_sha256": "3cc7bb8ba6a775860b9a1d780c4020f5cbd8f143e613d03c9b92f163bac8b3b6",
+      "port_sha256": "47269fe368cedf894b0b3c453dd6b5754ded15dc6baa48661ebdd2a7a784a610"
+    },
+    "RieszPoincare/Providers/AnnContinuum/Upstream/Rotation.lean": {
+      "original_sha256": "8e20b81efb87eec7b3c429ad6909c8fe4508393b5320e78ad11fa1356e206ea4",
+      "port_sha256": "e533ebfa735e0dca74ea1e79d65f5a5d721fa5969451e9109c726ed9037087e2"
+    },
+    "RieszPoincare/Providers/AnnLattice/Common.lean": {
+      "original_sha256": "3b1789a4dfa5542b6c554b812f37de0de7a669626a524daab9be410e38339bf3",
+      "port_sha256": "7eb80c418bd21d4cca1a3831736d2040d47dfa4002a5cd307485b1151ab97c28"
+    },
+    "RieszPoincare/Providers/AnnLattice/Far.lean": {
+      "original_sha256": "82a44f121a0385d9efd300698752e93f2043f1ba90483d20952206ce6719933c",
+      "port_sha256": "a6be24ccbc144f0b98ac01e3656291a6b04cda57e780535981652bc5ab877fb3"
+    },
+    "RieszPoincare/Providers/AnnLattice/High.lean": {
+      "original_sha256": "42fbe04d73445e1bbab94d3149da4f89ffbfc2811458782f495e192bedccf66e",
+      "port_sha256": "858a76a451011a47211ce2f34a585199a908f8431c9c5b035a51cc46fe43709e"
+    },
+    "RieszPoincare/Providers/AnnLattice/Mid.lean": {
+      "original_sha256": "e1c37c7a3c170b437d72e544167cab53bbe9e7908efc53483ab055a51e9252e9",
+      "port_sha256": "5d1f4ff8385a305ec2b8fd8f4373bed808da676a87f1c392f33166475d22c081"
+    },
+    "RieszPoincare/Providers/AnnLattice/Moments.lean": {
+      "original_sha256": "783125ef2d890d491147ff0c1cb46b495842f5dcff7736f2b32818a7475db21d",
+      "port_sha256": "e89deb8cde836362f10a9991145e4ba7804f1b6930dee808fd58f659c8162d0b"
+    },
+    "RieszPoincare/Providers/AnnLattice/Riemann.lean": {
+      "original_sha256": "fd74759ea9e209850ca3277cd1a007a86a67ffa958b81654f8b5d6d82f5198a6",
+      "port_sha256": "af265ecad41925e68492692af9fb3e086ce908d3c82a0c0aeb0725347f311328"
+    },
+    "RieszPoincare/Providers/AnnLattice/Taylor.lean": {
+      "original_sha256": "b660a0c8c9e0e4bd972364d1bc57aad17d272656294dfc895d3379c5639826ac",
+      "port_sha256": "b748b9dc0eace7bf8be4aa126e4452e2b016d79d74733b97439bcb93dcf8bd67"
+    },
+    "RieszPoincare/Providers/BulkCube/Chain.lean": {
+      "original_sha256": "2e79daf9cf05fdde44fe4fa7d270be683457b96fa9268a4b2d032d4793c1e155",
+      "port_sha256": "6a0a6a14290e799d3893fd57ef09a6f08559c237da824571b82b3e8100b948f6"
+    },
+    "RieszPoincare/Providers/BulkCube/Core.lean": {
+      "original_sha256": "72930da0f1670ad0b730e9d414676ccd957e5312fef3b87ddb5a98f814d416d8",
+      "port_sha256": "0927d41506d59be3e262d82b3b87e625d7dd2cab0d9a460eb26ebed7e7e7d527"
+    },
+    "RieszPoincare/Providers/BulkCube/Defs.lean": {
+      "original_sha256": "a3d64ad8a94601fec95e862ecd3390131bed77cae56e4f9373078c7115bc4f8d",
+      "port_sha256": "0374f8c981e87b1c58ad6c8b5f76dcc7fc6d3a3482b1886bc94e87cd91b81c07"
+    },
+    "RieszPoincare/Providers/BulkCube/Kernel.lean": {
+      "original_sha256": "9c132fc7af0562b88f04142dbc022f4e2c63fb4b04fa17c203425db9a1dd46f9",
+      "port_sha256": "1128ba02b36fd987681c2d732cda7ada152175ae27fd0fff3d906e950f56fe03"
+    },
+    "RieszPoincare/Providers/BulkCube/Main.lean": {
+      "original_sha256": "fe9d9fe9f8231fb69e3da0905325fc522d0ccf3baa3238295e0e2b0b30738c2f",
+      "port_sha256": "2e51dcdf36e646e6ec45a7851569dcbcb137e9f905afc2a6e8453c6779d7e762"
+    },
+    "RieszPoincare/Providers/BulkCube/Scaling.lean": {
+      "original_sha256": "62f47f2ff2926082153839080ffd7b6998128b3d1890793b48dc0f6ad5714134",
+      "port_sha256": "5207f73ccc18e80fd02e50407dc799a48bedc7033b6466b57da42a1737ff071b"
+    },
+    "RieszPoincare/Providers/BulkCube/Segment.lean": {
+      "original_sha256": "a7918dc9bbc705c4afd05efbca652a4a6504a4dec3b13f63055ef034d028a9b0",
+      "port_sha256": "1938ded9be0b4f61d65bf4736e3d6cf1f53e2a2a06946f9aee338231c7d54470"
+    },
+    "RieszPoincare/Providers/Chamber/Law.lean": {
+      "original_sha256": "fef13022a0d25793ba7575c2e55287448422602bd9abc1c10255b9459863ea19",
+      "port_sha256": "4b219cf9e2813486678c51cc5617142a50ce80f20dbf8b222ceabda900fe5041"
+    },
+    "RieszPoincare/Providers/Chamber/Line.lean": {
+      "original_sha256": "44cbb239097e6a68810ec53eb193eb9f410b16d52f561f22663b8f2aa3916e26",
+      "port_sha256": "d28669d7ad39d0cddfcd321fd0142a9a397a122cc6ecef19323a1804ca65eb3b"
+    },
+    "RieszPoincare/Providers/Chamber/Poincare.lean": {
+      "original_sha256": "aacf58f2828340f15789c5b47d3f3262bd3c9c22a477c9608fb4c5ac56a6de5f",
+      "port_sha256": "e986023f921a222b72695c7678d270c2ce4b01e3f62c3b26db4890040164210b"
+    },
+    "RieszPoincare/Providers/Chamber/Sort.lean": {
+      "original_sha256": "95f81c1056b2497b9637f01d817cb100588d02415a3810f51206a0abffd6337f",
+      "port_sha256": "e914dd4707d52cdb85ef340aa2e83ee1eb64adaec99529a7c14fc5b6825d29ab"
+    },
+    "RieszPoincare/Providers/Convex/Agree.lean": {
+      "original_sha256": "cbc7d4c22c6de875e4133c420b0ae1097431fe004fcfe350d2ec8a67fc131586",
+      "port_sha256": "129eb2c7620ff8351fee295f8aa8bb2bc80681e345de8787cf9a1c863e839fa4"
+    },
+    "RieszPoincare/Providers/Convex/BackgroundBounds.lean": {
+      "original_sha256": "ec2bd0208e8b3434243b34269315278061531521ddaa786897f321a4c7e8a0aa",
+      "port_sha256": "3aec7ae7f8f9417df7161bc426ae19093ec679f13a42e2a04f30b18984c4cd65"
+    },
+    "RieszPoincare/Providers/Convex/LiftEquivalence.lean": {
+      "original_sha256": "a18447e5c994a0cf923cb2f108fa765084b7aa93a9dbf47b691ac07b08bd9cef",
+      "port_sha256": "7cc8bafd3a7abf064bbb6aa088d6bbe36ff22d8f2328a868d1905af2798b9951"
+    },
+    "RieszPoincare/Providers/Convex/SecondDifference.lean": {
+      "original_sha256": "c85c7622c3323e725db0bb5ea4bbb2837171836864f0e563008401667ed49dd3",
+      "port_sha256": "429679eec713304aa3567de24fea2f1250f4d20575267a3abf9673347d7d9d03"
+    },
+    "RieszPoincare/Providers/Convex/TorusMeasure.lean": {
+      "original_sha256": "183e64468e1b2c6519e780bfae010855303305a3b3f3c6e127f6d8e50dd3ef8d",
+      "port_sha256": "7cd172728eedf5a2bafd644ed7122e5a1502aafa931a5ce4ac2802ae28905e87"
+    },
+    "RieszPoincare/Providers/Convex/TorusPairing.lean": {
+      "original_sha256": "88c3a21b2877d9d6a42bfcc27260d2b563f10ecfdaaa2626b4840d840b5e5a67",
+      "port_sha256": "bb3c829e33336d5a912b2df473df734b2649f955b464561406b27476300dbad4"
+    },
+    "RieszPoincare/Providers/Misc/BallPoincare/Convex.lean": {
+      "original_sha256": "f8d5168acbfd403c40d26e276a07ba76d8bef6f0fee2b04d6ca784146a4fa977",
+      "port_sha256": "209a55a8ff479369fdbbd331ec2f034a274c4285f84285e22be9e077a1041ad1"
+    },
+    "RieszPoincare/Providers/Misc/BallPoincare/Cube.lean": {
+      "original_sha256": "00fb5d7ba162a893051ebc62081fb0b84bcac0fe201bc6b88063f5b712155d55",
+      "port_sha256": "19b91097404c7a97a02b1e1d734faea9dede6a22e24bc2442ea3fa458f361831"
+    },
+    "RieszPoincare/Providers/Misc/BallPoincare/EfronStein.lean": {
+      "original_sha256": "b41389452a37969223f92ba77008f3106f7f09a7882cd71263bc591f15d0db0d",
+      "port_sha256": "eab6a172daaa3427991f5c5600b3d525cf8efc271a19e103f14ff47ed29dd8a7"
+    },
+    "RieszPoincare/Providers/Misc/BallPoincare/Euclidean.lean": {
+      "original_sha256": "9ea23163090cd1a5bd0bde81416afbcd4f0bee0506ed0edea3e8efe05c1ea7e9",
+      "port_sha256": "f98ea34a90b72cce8cb64d1eac831a45aaa90358d7c2e464a3acc14d5c277098"
+    },
+    "RieszPoincare/Providers/Misc/CanonicalLawProb.lean": {
+      "original_sha256": "d8b3dd185fd2236bda15bee184d3c8d4db380daff255e4c60bec02f66389f964",
+      "port_sha256": "38363241ef16eeeda7d52590634f58dacd950f16e62a1de01a6d789357196737"
+    },
+    "RieszPoincare/Providers/Misc/CommonDeformation.lean": {
+      "original_sha256": "05b8d63ad07f3933139ca0b3ef79c99a4e5525d8783c684bf72d876445358f8f",
+      "port_sha256": "67bd943a7dd3c2c596b8e5a31357de729a931d9c93cb9084e5b79871cb5758e1"
+    },
+    "RieszPoincare/Providers/Misc/Rearrangement.lean": {
+      "original_sha256": "32923c3b3a1e337d0cecfabfb19119a08267d888aa6076131b65b6382651fe6f",
+      "port_sha256": "a27aa053c358dbd4fcd04c2c2807d490ad83d717e79817d1b68b08efc2593036"
+    },
+    "RieszPoincare/Providers/Misc/TraceLaplacian.lean": {
+      "original_sha256": "d2503b838bc1745ba6bd2976b43f85a578e3ff82a4974f375b9d580c7ed4d110",
+      "port_sha256": "c761a0f73a44a7eef6034b3cdd99225754744cac6b8a0d078767a919d1638f17"
+    },
+    "RieszPoincare/Providers/Mollify/Kernel.lean": {
+      "original_sha256": "6dc4b47436edfb8a6774bd09a1a0b0fe378bc17a6fd27fc2524da0b10e8a4a95",
+      "port_sha256": "abf74885660b00245974c1501f1ccb71869236af2c73ea8e0cc7a6a4c43af0a5"
+    },
+    "RieszPoincare/Providers/Mollify/Main.lean": {
+      "original_sha256": "f7ee61145573dbe062dbbd636daf90686e527dd5da8ab1c327be4fee1f6f8cb6",
+      "port_sha256": "720bc5d91133414a1cbac0f979ab564a2074cef32128a499e7725dda3e86e59c"
+    },
+    "RieszPoincare/Providers/Mollify/Torus.lean": {
+      "original_sha256": "3406165f78fa978dc5f3577985d9f252661b5452a684269e4a9deab1c896e3df",
+      "port_sha256": "ed139e3c3bf2eb1c35e9a5fc565678abbd944fcce495a821133e94964129a0d0"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/AbstractGapAssembly.lean": {
+      "original_sha256": "5bf1a1e68f4ee4014ff11e80b325c013124de809f0ee6961d4418fbf5759fc17",
+      "port_sha256": "1dcd5beeb457da5ead5397866456caffe4f9a900df689e7649c462135c17acf5"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/AbstractGapFinal.lean": {
+      "original_sha256": "f2d237a92e7899f6731858369ccb6383ec33d1236f6420e0484eeb8cd92dae9f",
+      "port_sha256": "110ba1d07ab1164fede1bf7bb0bea558f4e726c99797d71b8d295a244b94736b"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/AbstractGapMain.lean": {
+      "original_sha256": "686037b8b7081353c01cd2b74e51bd052e03104ca1da29ff8c15a219ba48b4a8",
+      "port_sha256": "eaa6f02570634efffc8bf5675bdd2fc4a2542c611bad6b055c938baf81f93c11"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/AdjointFormula.lean": {
+      "original_sha256": "6f590917bc6e6e740fb01837dada55d169f67a83b668745fa76338184fb366d4",
+      "port_sha256": "e282f0fb772e8a4bd1bdf810cb17f4a697d2375941dc77ee47945b3ac9f0964b"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly/CoverPoincare.lean": {
+      "original_sha256": "c54c30506580858083ed41e81f03daa5ab0c0f1cbc386e205cfb24fe534234d8",
+      "port_sha256": "862f4d99b6470f07164c0a1f18a4ef5171279ed5906a324b91538ada9a61377e"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly/FixedN.lean": {
+      "original_sha256": "6549e4d1c82033f056de07e944a34685d78798af4f761609115a919375ae37f2",
+      "port_sha256": "03fb2286fa21b8c944442763cd528df00d526db6b2e3a24761139be5a7a197d0"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly/FixedNGeom.lean": {
+      "original_sha256": "789443b03fe433d751a5a52775b537c534390ffc89b3451bb108ceb456f5cc15",
+      "port_sha256": "ffcc7f029e7d714c7f315a82076fda8d026d540005f4c4568c22ccc15b4c21e2"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly/KernelBridge.lean": {
+      "original_sha256": "afa49f3c01e1d584fd3f84d16dd7165bd943747bf701a626651d97b90a06b598",
+      "port_sha256": "2a2ad02c6d08f591679febbf9f8e59ecedcb9d501291372d5befdbc538878b9f"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly/Transport.lean": {
+      "original_sha256": "ca9b67ff02b3ab84ca5b78540be25c3a7001315c4382e63984ba3f10e16e76cd",
+      "port_sha256": "d0022f61635c8edf1031968228e7833b661e29ac78810fbf614be117809c2612"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly2/Field.lean": {
+      "original_sha256": "219978c994fa2be91c8725f13ebf373f7ab8d138d3bde63b7444eaf52faf908c",
+      "port_sha256": "4b06e6a10f1c4a066b757f76bf66e4d321991440485ed305c75108101d6c5108"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly2/OccTail.lean": {
+      "original_sha256": "99c5e16d011ed2cf71c34a59724ae2ff69c426c79502eccb0b03b1d9b290ebba",
+      "port_sha256": "73786112bf7ba31ab66f5c563238329c7449847f3bf258701edb4a3a086c8d6a"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly2/OccTailGlobal.lean": {
+      "original_sha256": "f98048ff9d33694401c29e23f23e746c09e690ac896a068160b0c92ed8dadd42",
+      "port_sha256": "1e0a99cb878198778152e5ae57a20bfc7b3da0653afdcc04b3a349665f2ed9ef"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly2/OneTag.lean": {
+      "original_sha256": "54e4da57ffc462bbafc8ac9ff9c58e8fcdbfd6792807b4847b1947c86489addc",
+      "port_sha256": "19c79951cbb8affe485c178215eda7740f474c731e6e3d60d5fef70d35bfe925"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly2/OneTagBounds.lean": {
+      "original_sha256": "09b141514295043ea1e45f4d7c9d7da1ad71723b4f6533aaa47ea3a93d1eb476",
+      "port_sha256": "63b053ab8f02505ceb328ce6ac405cf25e309a1a0f2f644232646cb85fda75ae"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly3/BlockDisint.lean": {
+      "original_sha256": "65cc47c38eb67b95d7d621ee5a787477595306cf45f5c8cb88f01bc89e24df21",
+      "port_sha256": "500a40fb7e9b85be11ad2a8af6f34b85f283b80d08e9f550a144bfcd999fac81"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly3/BlockLift.lean": {
+      "original_sha256": "5b5ed3db2af4cbf73f929e4199c7c3ea74a8ff538c8b281231d53fbe92a32e62",
+      "port_sha256": "990ee730f08f217eadfc5042e3d8f0f5766b53c0dfbbce2609a268e6e9090ff2"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly3/BlockMult.lean": {
+      "original_sha256": "40698b2164a9c2620ad670ef0fcc0429ae4d265bb4dd52f9ddf2705b59d792b2",
+      "port_sha256": "c9ee319f68251b3f719799c07bf3b0426ea1de8c0a6ae3d1e5e9ebfd0b7234d3"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly3/BlockPoincare.lean": {
+      "original_sha256": "32488d035424bd3d5df900b24f5920463f4e6c803e247b5723e75a3be0ae1cef",
+      "port_sha256": "ab9a5fe23ce462ec7881e7192d695b4a1cf288eaf3b76cea86664381ab65d04e"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly3/BlockTransport.lean": {
+      "original_sha256": "9588ae21527d42dea2292e834d46b48539c4fe1069583a10f4bc3e823f1dfb0a",
+      "port_sha256": "d7fad7821aaa6cc9aa5a21c282171bd62792f73084d81f5f294aaa6bb6451fd7"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly3/CellMass.lean": {
+      "original_sha256": "3e4d7bfaa7f3a5a60c13560bf2b4d09b7583a1203e43d359a5d2efad3f3f1db1",
+      "port_sha256": "cc14cb02ba98e47a97a0199e9db8523bb57017ba687eeccf8f5d294555ffefd9"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly3/KernelSup.lean": {
+      "original_sha256": "a54691c15ac1a181c2a87bdf5494cca1011be29ec1a2467401afcb3db939f34f",
+      "port_sha256": "c5ed0fdcc9649523e1016c711cec50b6bc60f0ccc4c3cd8cdf480d460d0429af"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly3/Pigeonhole.lean": {
+      "original_sha256": "a35b7bcd75ce536080e6accacf2aabc09eca58fa4baf93f2a9201b61fd36fe98",
+      "port_sha256": "06a88b95027e1976cec776676c1a78a4a7f7121c0bd1fb22a4a286575920844e"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly4/BlockPieces.lean": {
+      "original_sha256": "b10ccc1b3a9a1d6d2d1ca0b5edd3701f8c1263805be2eb2f22a18bc09bcdecfe",
+      "port_sha256": "aabcad9c18b5a6b26a74aca377cf0323a160d9aed26aa653493cf7187a2ecaa3"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly4/CellLower.lean": {
+      "original_sha256": "4211b64f2d847b22242c81ddde5e985e901a0b25ee85e164d8cb4bb6091f9d33",
+      "port_sha256": "27f34138b37e856233b00d68826220945511fde7c2bde71bbd62855ee31ae2ae"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly4/GridAlgebra.lean": {
+      "original_sha256": "479dcdb29aefa3157c760c19ad5ad4026f3f224fe28eba510b547c76d95acb5c",
+      "port_sha256": "0e62cd65e88f10ab4b6deae9da830415ae1319fdbed33b5ba3e1004a5992c305"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly4/GridDiscrete.lean": {
+      "original_sha256": "b85885798ee2ea76782b1808a09a11f63cd96a06213b4103f5c2e32a08f7a7da",
+      "port_sha256": "560bf7f010a55fdb94b3d20bd5d79c258024ab51ad1955b3b03e68b0d4884cb6"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly4/GridTag.lean": {
+      "original_sha256": "8062a4069c4422bad22360d713489273af5d67beac4460ce30a630002df1c24c",
+      "port_sha256": "60c786b36eba5cc8f65963381f5a404f220680b44ccd19e9edc943108788bbb2"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly4/GridVariance.lean": {
+      "original_sha256": "155b89eab28fe598a74fbac8b69f1e449d9c769b0f69f3ecc734f74870e13025",
+      "port_sha256": "6baafdc96ef584a72027e4bc9597b780bfc1841886f9bf0430c0535021180b85"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly5/BlockStep.lean": {
+      "original_sha256": "4ed073d0523bd80b7c84dd3fa4334ee3d23202bee3ff104ea1a09ac3c5d43dec",
+      "port_sha256": "e99cc8cc484b18f167d3a314de4707cbc8b5cad8f724444706cca1a30905ebcc"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly5/CubeStep.lean": {
+      "original_sha256": "0fa2aa4a959f9d73e9a66b81be146ec24ee8781810716f822ad5682ee63e596a",
+      "port_sha256": "c05613aee818e47858f1e121d37094f42e5606d49fb84dfb1b024ab1f720b969"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly5/Geometry.lean": {
+      "original_sha256": "ad0bf304da788b007aec4128cfea172f31071d41de1fc64a7838d6f279b52d9c",
+      "port_sha256": "beb0827289d8b6753c491d6a6a1fecb24437cadcd5e6da0fdebb2ddb7a9e8851"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly5/LocalBlock.lean": {
+      "original_sha256": "e54f4f01c82ab169d9a240ce66094e2175367f97eaf2d1e6cf8b94732c3765c4",
+      "port_sha256": "0c4330b7e23f68b7e12b0b84ec0ad17f089c976365934db5e0fca862f26cb21d"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly5/LocalCount.lean": {
+      "original_sha256": "d88ca59539c65e4b550af10711c523addc00bc8c5c4bb3bfd637cfa77c9008ed",
+      "port_sha256": "476ebf5ed05913c66695fe814973e933df807541a93c2dc007c52fff38879476"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly5/LocalTerm.lean": {
+      "original_sha256": "54ec387ea861ad1406ff9e680f89c719223c29a41d87b4d59f0d57a559e61a27",
+      "port_sha256": "9f7356ea0924ef9172c3b73eab01c35b3c2d00fdb4f43eb86eb743cbc19e5b67"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly5/Select.lean": {
+      "original_sha256": "7bab07dcce2b92f1e961ab7cc8a391725199c0c47662b26643b78f4be8ae7d80",
+      "port_sha256": "f89fa6f23e5dbc086bf0e01659435607c43b10e7537ceb5fe307f17e4e6c4715"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly5/Slot.lean": {
+      "original_sha256": "65b91b18db1d26e9bb94058b47122b71eb360478820641e6e8827f866645445a",
+      "port_sha256": "eda9c8281735df7976f96a8b52e8d2913c3a7b76c723fb04da49338ca7168792"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly5/SlotCell.lean": {
+      "original_sha256": "51fb049e9959a7a286f67d9267818e3beaeb33bdd0da51910923de2fd2c01df6",
+      "port_sha256": "6243e0bbafadd32cd43bf51c43b8725feae674e971470f925b4129acecd96ab6"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly6/Bridge.lean": {
+      "original_sha256": "dc6a4d80f6f35bfaf3df8ba2bf9ff68d62484584164942e59e28e5b34c3a93ef",
+      "port_sha256": "7d9df330a3edf768af4507df29c9028cde97d0d609e6ede49f78eacd6015d36a"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly6/Centered.lean": {
+      "original_sha256": "b6173744b9090b2fd1a60aa7b1de6399e73943dd24fa5ef73fba67f08bb8d0d5",
+      "port_sha256": "211658a99fda64482fef1d175277d4da72a7089d16f60c8edfd92448d525eaa1"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly6/JBound.lean": {
+      "original_sha256": "52a443395ed6c79aece8959b20a8053767001318355f4f45c37a35b4cfc9f3c6",
+      "port_sha256": "2e450b56cb5d715d01eacfbf67d7ea188c233a9dd2e4d385ee43eb7246231010"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Assembly6/Main.lean": {
+      "original_sha256": "4aad1848cd531b6542206d3594a971006cf2d97d00540aa61e1dc16e37e5737f",
+      "port_sha256": "bd0e7ee6159954eb64efa5434dc4646d5337aee251b06a94e869288ee38dd9e6"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/CommonProposals.lean": {
+      "original_sha256": "5191763d3286f7bd262ece6963a8b9b792f01093ea4e50de9d9df013184205fd",
+      "port_sha256": "8d02bf6f2a69425b98a41663d5a323772a023cae390e295ea3e65a9253d44d5f"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/ConditionalGap.lean": {
+      "original_sha256": "70773c5504dfac83825df01019126208b68b9f2ffa1b89ebef4ee3915898e3a6",
+      "port_sha256": "fea901bbf2e5101ec99e2ced185140219c3c8cbb9c2bf7b84239bda42ffbfe3e"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Diagonal.lean": {
+      "original_sha256": "1b37e7447682d4113214145d3cb2dd4bc66d2ad45e38565323791ea7d2b5acc2",
+      "port_sha256": "9cf49983516f45b459e34d05a201d9f96102b125d872065d060d8d3703388ba7"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Disintegration.lean": {
+      "original_sha256": "8a7b1211a40c3973dca0c3b749729f0a896f3d581d1d0f53e86418fdca98edd5",
+      "port_sha256": "4f1f88f2aec30ab7c7ce033e692973e0a2ee4e134c27961907ae97225994d52e"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Ergodicity.lean": {
+      "original_sha256": "58a43da74cebfe358c2a5892e9d2fd69dc5bc0228dbee12128cd6d7d86d91d65",
+      "port_sha256": "53cf6c1021a2666efd2d8ed7c563ac1b8f6f6c5032340e7d365cfec951edf24a"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Exchange.lean": {
+      "original_sha256": "3b95a66e3539fb4b59879e4f230ab04b9c6229a44db641c02b9a46cad59ed905",
+      "port_sha256": "aaa673a0143bb158fdec47a0c2ee069dbf108acf9a244b9bf54aaf03bd705cdb"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/GibbsJoint.lean": {
+      "original_sha256": "c9d1c66571db0e69782a5b89280068f0acd9f1cbd8bc2bc1fd44e4607665211b",
+      "port_sha256": "babd3d456e9d30bba7db3fc0f5c75e97bcb424de843829ffb449d6cecad0b7fc"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/HeatBounds.lean": {
+      "original_sha256": "5157a75f799064d6d6aa15f10babd5cbedda30c2140a89e42eef5c741f20804d",
+      "port_sha256": "0fda6b69901b4e1aa7f5d207ead636372b2a3e477183ca59c3f3795ef683d91f"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/HeatQuadratic.lean": {
+      "original_sha256": "1be95d97524e6618bc6fc6898c84caea7e0d3212ad7a25bb81f8aab5e2364b39",
+      "port_sha256": "e5fd4516031dbbbef725e8e62c639c8ea0490fdc160faea85e6f41b1cc9aac1f"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/KernelCross.lean": {
+      "original_sha256": "239d22d048423f3d6610fa331d3524fdd5b93dc137ec287220508eecd3596f2a",
+      "port_sha256": "f713bea170c9f5211980eeaf7523bc478c1260107f48e22bd6e658d336e6a76d"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/MixedIncrement.lean": {
+      "original_sha256": "12845cd9a95a6ee0bf5dd81767ca0b3c2775ffe2eb712eb72e7df30e8fa2765b",
+      "port_sha256": "6c17d9333eea62d62612d06941223557ab6411ab3e7cb3bfd3a6547e6b9d6f17"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/OccupationAdm.lean": {
+      "original_sha256": "0709ad76f4164f9e2b9766bd08fa16564a548115369c4c6c76d5d12c1b17cfa3",
+      "port_sha256": "cecb938535a2ca13a2ffc16394899429830b59ba5707cde7ffef176b7a385410"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/OccupationDiagonal.lean": {
+      "original_sha256": "493590e7e16576674258d4f4270d7a1fd23765c5cce9be23e0339c8d02b7f261",
+      "port_sha256": "6aec28e66b981b2440a6cfb4d128d2fe012a4504d735aed5b743acb0709b6595"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Operator.lean": {
+      "original_sha256": "0455be4146fc270b115ab0f73b1d4fca7f5f72681def4bd45ef4d401bbee3ca5",
+      "port_sha256": "b7a6bcb62fc24cf174b41a14d0593b30798964b39f146e7456ab63bbeaadb9ee"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/OperatorFormulas.lean": {
+      "original_sha256": "2b69ecfad9bf5591cf75388bd9f9accea4d0db2f895c7a8c888fd436dbe44880",
+      "port_sha256": "19ad63a252eead4aee8cde6f9c1ae51eac64287481702715f7319288c696c3b7"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/PairFailCells.lean": {
+      "original_sha256": "b00179f6154d2a3afa2551f7a295907ad0919c093c578879f6d71eb1adb059df",
+      "port_sha256": "1a329c3c4be75fa35b328000c73c3aa971b49ca72990aaad99709f7b30a1fff2"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Pullback.lean": {
+      "original_sha256": "60c71f90a3ff9b19cb8b97c1d9febc4116f4ef822567d5b8567842a639c6abab",
+      "port_sha256": "f8782f418f93c6f1ab32dbaee0eb056ec8904ed4d205407ccc459e708e064ad8"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/RemainderKernel.lean": {
+      "original_sha256": "9003e65a863c3a499f8f031fb8280497a9012854805c12a643ee45c08f56752f",
+      "port_sha256": "ece2cac493d4174a9504b2b9ba73c7474baabfc449e90f4c89300cf92d40774d"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/ReplacementGap.lean": {
+      "original_sha256": "7a91e1980001b32b0ee2e721afffce005b293e157e0ed9938d3cc63d4a3fe8e4",
+      "port_sha256": "12a6f4a169ef6d2b506cef0afef5cf569fa80bf2795967f98e91be31721faede"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/RieszKernelPSD.lean": {
+      "original_sha256": "b576b42673f6963a8a83b5fd09ec822cfcce09644a15b5c7f4f256dbb2c62048",
+      "port_sha256": "7551a496acc8614bee3bd30eadca84dca7cd84d05619489e4b649de370008b0c"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/RieszPSD.lean": {
+      "original_sha256": "74255acc661630757d223ae3b5d99ce0f750eb50b65dba72ae960c28726a8501",
+      "port_sha256": "c6690519923b7694544e3385ee4200fae6a85880adcac126ba3be2dc34cf7e1f"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/Thresholds.lean": {
+      "original_sha256": "dc3ee3232382acd5ae894cf7bec906bd86ba55e1c3a49667102b4306ebb2929a",
+      "port_sha256": "f3df8d483ce65a1d4f39daab61bae900c775d27f825fa3775473f35cece44df9"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/TiltedGap.lean": {
+      "original_sha256": "10061691a89d46e288bd25e1012c88e12c65e02d4aa06717e7aea7a831b59127",
+      "port_sha256": "afa2b7920c5040e7476e5281d26ed2c51ba90c25aef6b808fda43e1c985edcd8"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/TorusCellGeom.lean": {
+      "original_sha256": "cf3c7f2041b7a7e080c465c1b5daa64c1cf4d5f073fbe2e13e1fdf6de5ba3e14",
+      "port_sha256": "23ca2593ffe8dc1256f41f44b0c1948fb9756d1eaa3da499fb82a008b796a71b"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/TorusCells.lean": {
+      "original_sha256": "9dc3246f67eec9f020ab28204a54cb3264bb18a32a8052fcda42321485e54205",
+      "port_sha256": "0e146a2fa6eddad3cbbe4858cc29b384f77e1c8783b5b88d4cf99a3706c26939"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/TorusDiagonal.lean": {
+      "original_sha256": "d06535dca5db0d1dcb99a0430d85a61175d120a03248d5ed27b1e403a3402527",
+      "port_sha256": "19694d05d47c77ba5573fd0ff44f75f9cfa2910465b3b0ba47770e5d00e883f0"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/TorusDiagonalUniform.lean": {
+      "original_sha256": "0d90ab961c4c83c9b664ae3a6d1990755c7a408720954b85a9f336a636c0273f",
+      "port_sha256": "8a9f4645cf0bebe9c2657b0666b255a6afc3c7c77c6abacd8051bf977f82e601"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/TorusNormalization.lean": {
+      "original_sha256": "ad1ad389fc01d7d521498e88698e03279c8d311af8c56bb7740732c4d9b96d81",
+      "port_sha256": "c344bf7f5efa7c075a0d97f6fc3633a20028d75fdc52196ab95b02c00df77f70"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/TorusRemainder.lean": {
+      "original_sha256": "ae0732c0a043839b7793ac7ef1f60676c5dd6f9b442efb5e2122889f539d2f48",
+      "port_sha256": "1c6403f5551b1076b588a7b6b93a048e2226f1b621c4c54716db61b6d84453f4"
+    },
+    "RieszPoincare/Providers/PeriodicBulk/TorusReplacement.lean": {
+      "original_sha256": "92f2c04f70fd742795ae0a58d83a8455db8078cdb05cb80c39590a8b0be2b590",
+      "port_sha256": "3540a134d5640a43d2399ce2e25ce7db5165f6adc38efe9ff2bed0818afde486"
+    },
+    "RieszPoincare/Providers/PeriodicBulkFull/Centered.lean": {
+      "original_sha256": "c935d66f422c28e76bc91529a1cab93a321abda15fc6d9b62b08a537d7a7e4f1",
+      "port_sha256": "17c0964643d5bdc076d7b4a652348d5eef71891291addad370085e8579a77cdd"
+    },
+    "RieszPoincare/Providers/PeriodicBulkFull/KernelFacts.lean": {
+      "original_sha256": "69db0133846e7ddcff14c71f3ec02c73f0320bc2cb12f82a6718b1e1c97bd541",
+      "port_sha256": "335c94742d844ea8f95a663fadb452c27efdda27fd5620d6767d3cf4efd879fe"
+    },
+    "RieszPoincare/Providers/PeriodicBulkFull/Main.lean": {
+      "original_sha256": "8fd99f38369a1a04de5dee3b03592d91df0c8e1c1b221f0952f42016f594ca5a",
+      "port_sha256": "cb336f57977fe2b538b3f2da13a8692ff28be4f66a69aac7439ce9d32107cc82"
+    },
+    "RieszPoincare/Providers/PeriodicBulkFull/RieszKernelPSD.lean": {
+      "original_sha256": "f1421be20c2cbecd00893f2b87ddc4adbe9d40d69a1a1a71f4f9350b513b662e",
+      "port_sha256": "306e164b44de3d7909b44df1bb0fca1b0161bba980d98d832d3f88b10f56263b"
+    },
+    "RieszPoincare/Providers/PeriodicBulkFull/TorusDiagonal.lean": {
+      "original_sha256": "6ddac54c6f70610eef3919dfb73339110048249871fcc53e7504b852304c8ff3",
+      "port_sha256": "a99a675fb56b208974fb4d1829d5fd40854288e5d7640c5fe0dd00f1d1977bc0"
+    },
+    "RieszPoincare/Providers/PeriodicBulkFull/TorusDiagonalUniform.lean": {
+      "original_sha256": "5e29ce9b4d4454674bfb7b11c8f4e412b45a10a778563afc33f65d43e2733114",
+      "port_sha256": "55cf995e5d9695925b7c6f382b0ab7c1d96675347eeb4e5ac643e5eeedc0832e"
+    },
+    "RieszPoincare/Providers/PeriodicBulkFull/TorusNormalization.lean": {
+      "original_sha256": "502e2dc810cf516dba1be328e27b05f0bffe0f0ba1949df1431816b99e65cd41",
+      "port_sha256": "a1c80b34e2291bf00b706b8ecd6a85a3dbb5c2867607e0fcdae9b953b3c8f522"
+    },
+    "RieszPoincare/Providers/PeriodicBulkFull/TorusRemainder.lean": {
+      "original_sha256": "12c15db0881b419da360125b72551d61b328f3474b916a48f12ed4c755644477",
+      "port_sha256": "1e87dc158edeb3eb36bec419c705041b2e114de7b42f54b1635d59233a0414cb"
+    },
+    "RieszPoincare/Providers/PeriodicBulkFull/TorusReplacement.lean": {
+      "original_sha256": "8e8fc6d3fb75bd982a517600b7b2c59fb49e54bc62c347064d427448b6a8859b",
+      "port_sha256": "22b864b47335dc9e237aa0248f7150de218132149a7e2d4e4405424a4c3b492b"
+    },
+    "RieszPoincare/Providers/Planar/Absorption.lean": {
+      "original_sha256": "6a63a6db8d42efdc965bbfca113959b0b00ad62f16549aa251511078796ed1ab",
+      "port_sha256": "cabcf188d07a27d865b7b2914f0e3b40d656ed40212c4858fbc805b17bd99ecc"
+    },
+    "RieszPoincare/Providers/Planar/AbstractGap.lean": {
+      "original_sha256": "2e8a6ad8230c2ef383d4796bcff86256d3f082bb784ef6ac9a94b25e11021d46",
+      "port_sha256": "c6eec26d13af067ad57c7cb76c4fcc387511b040be85265a3016cde1255615e8"
+    },
+    "RieszPoincare/Providers/Planar/OccupationTail.lean": {
+      "original_sha256": "211117a23ec48e8d2a61eb2c9b70acb1fcd3886b2259c8a5a384dda25b53af4f",
+      "port_sha256": "55b098a0ed7bc3fbd26303821c3149947a650012b03ef92ddd17bef944e7a230"
+    },
+    "RieszPoincare/Providers/Planar/OrderedDisplacement.lean": {
+      "original_sha256": "bb433e938269ae986d2a4b8941edd38c8b88484462de134802fcbc98a01a3e84",
+      "port_sha256": "2efca0803b0a4c16bcdb2f5bae7c20eddb0b7b9c2b00e021c0c6189bbd4d05c9"
+    },
+    "RieszPoincare/Providers/PlanarCount/Common.lean": {
+      "original_sha256": "f5d1e6adc193387b9e1619a033d392d1e610a1da33d02c5a805081f5e4d5e1ad",
+      "port_sha256": "5c30846ae2dcc2bbf016b07a5dce08594be835d8c4e2afc77bf37354ba077fca"
+    },
+    "RieszPoincare/Providers/PlanarCount/DirAux.lean": {
+      "original_sha256": "389d6e842c6064e9265b9fe14e62e42efc45a354a5e850c272c147f909dbe546",
+      "port_sha256": "0b3104042cbbf8cf0e34c18d837ad27ccfd57d0179a7d6a6598afac749ad7801"
+    },
+    "RieszPoincare/Providers/PlanarCount/DirBins.lean": {
+      "original_sha256": "0b1e018648ae292dc28493963bfddb9d911875767dcf47137a6cca7779cb4aa9",
+      "port_sha256": "95534499c14b1b230c696a18447a515518bfc92028d34a17b3cf512b6d1a4937"
+    },
+    "RieszPoincare/Providers/PlanarCount/DirIntegrand.lean": {
+      "original_sha256": "3ac3ee52602597bc7729475da49fc90b1fc0826d5408868654447ecf2c1bb56b",
+      "port_sha256": "db921a6334c2d227fbcdd64b97388fcb53f882800e2fd54ba9d7d49e7c402d4a"
+    },
+    "RieszPoincare/Providers/PlanarCount/DirLine.lean": {
+      "original_sha256": "2a841faeed86b6b03be45b2db86bdd6cd1e35a23210de52273329af57d661446",
+      "port_sha256": "748dcd4e54abce904404222fcd02352778248ca4bca949591c2d3721fe1440b6"
+    },
+    "RieszPoincare/Providers/PlanarCount/DirMain.lean": {
+      "original_sha256": "b787448262af750d78ee7a399ac8e406964507f67709d862e9f4363662734d55",
+      "port_sha256": "9fe72cfc8ba7659b836122116aaba29d4b671b38edc593d7ebc5abbf1e910e45"
+    },
+    "RieszPoincare/Providers/PlanarCount/DirPair.lean": {
+      "original_sha256": "0a9c133defff5fd07e81eb87b86d50c052a4b422cfaa88bd6bd85919332df39c",
+      "port_sha256": "e19d1d8b86f0806b97f7d6267222c13a5aa64012ff908cfc29cc3d801fc26c92"
+    },
+    "RieszPoincare/Providers/PlanarCount/DirVelocity.lean": {
+      "original_sha256": "245eaba30657b37a917a697be1e29c0c6ad5b616162e5ce4e116a1f0dc7ed301",
+      "port_sha256": "8e6cd6b830fe3671449e0c88031f8326178de275b499c4a06341024bc660e937"
+    },
+    "RieszPoincare/Providers/PlanarCount/KernelBounds.lean": {
+      "original_sha256": "e3c071ddbf8ebb5284127741cdf5d6bb35e5973ce054c10b1f95b8c2b04d332d",
+      "port_sha256": "49a91a754513207bbf19cdd05070d8ab44c317e0c1e84f0f891bd1f3f433e654"
+    },
+    "RieszPoincare/Providers/PlanarCount/LineCalc.lean": {
+      "original_sha256": "0dc0dcdffb1b1f48cc4e20c51442492f166c84b89eb834db454dff890fffac8a",
+      "port_sha256": "0062c38866ab2f4f4dd27b5b40b97526b6995b144dfce200819d17eb190f1c51"
+    },
+    "RieszPoincare/Providers/PlanarCount/LineDeriv.lean": {
+      "original_sha256": "f407fbf49b6d1fd27e151d17cd4015ece8600e2d7bf2d546601b35d2a88a4fa9",
+      "port_sha256": "749fa758b0ae024dff92ebfff0f4258ba555920332544c7118fbc0e0bb08cf28"
+    },
+    "RieszPoincare/Providers/PlanarCount/ModIBPStmt.lean": {
+      "original_sha256": "f6d363393bab1c383f05e6d34a4c32047c0ce8e644d291ba0ff0d861edc8b9c7",
+      "port_sha256": "cc248b149dcb67b440f90bde80f3a3cdbb15d642869a21fe36be7c46718559d6"
+    },
+    "RieszPoincare/Providers/PlanarCount/ModulusIBP.lean": {
+      "original_sha256": "1e77b1f200ddbb82e0265e0f8afffee142ba6055484feef17a3b149b3bff74a9",
+      "port_sha256": "f240a839bea687bdbc54ae0f8fb346631259fdbe147132ed0f62bf98c8291dee"
+    },
+    "RieszPoincare/Providers/PlanarCount/Top.lean": {
+      "original_sha256": "97038f0a095ab48878e364826f733db6edd0cc2a7fb002f684d68b43f2e33305",
+      "port_sha256": "64959574e0b0530eba08a619febc5849dd70e588f2a55bce71bce0e34b8958e2"
+    },
+    "RieszPoincare/Providers/PlanarMain/Bins.lean": {
+      "original_sha256": "b3d1502767a9d95cdecba5bbc4182f222bb562b5d912bf5f0d6932311fbe3a86",
+      "port_sha256": "9998a5b2cf1ab8503163f577c416a55b209e22a13a54d0d86c9dfa1d7a5d60e6"
+    },
+    "RieszPoincare/Providers/PlanarMain/Count/ABounds.lean": {
+      "original_sha256": "3e2b0bd449eb0da6f0496812dda934e9902a718de220108369e6e904cafaf7c2",
+      "port_sha256": "55ef0b46a6e369aa976ca126f13fa09d87d2d69eb4adf5a2ec92a7afcc400d48"
+    },
+    "RieszPoincare/Providers/PlanarMain/Count/ARank.lean": {
+      "original_sha256": "da3002c5b2a56ad946e7773dd55d5d86cd86c15eaa09143b90dce4cb68ec7646",
+      "port_sha256": "570f2c351af5f32c59a05abbb98758da8009822c6ca035542eee95337c67b262"
+    },
+    "RieszPoincare/Providers/PlanarMain/Count/JumpIBP.lean": {
+      "original_sha256": "8f04e9265391f779059129e58ff37e986dec9816ce859a7f6a945115c8f6e807",
+      "port_sha256": "c41396b08d5e65408c0822d5c03d8ab530240d73c5613d146b1850eaabdd6a2e"
+    },
+    "RieszPoincare/Providers/PlanarMain/Count/RankEnum.lean": {
+      "original_sha256": "c6499c9316b607e4b5218c0063b23505736cfda171b200fa678294486fc4eda2",
+      "port_sha256": "8f09cd5bb6cb2c32ec106029065103c24ca74dca48d3032f020f5467700adc40"
+    },
+    "RieszPoincare/Providers/PlanarMain/Count/RankSum.lean": {
+      "original_sha256": "e85eac335051d1437a8404ce5115e9fdb90906c105e1909b7b3c4df65fce65b0",
+      "port_sha256": "b67c5ff22afd72c1726fb35db886a7be8ce61de438497bd74785ee0f1bd10c9a"
+    },
+    "RieszPoincare/Providers/PlanarMain/Count/SoftMax.lean": {
+      "original_sha256": "bd7cc235a6ed8d6bf639b435fa86fb64c0e285a67dbb51137550365e4210c14b",
+      "port_sha256": "87f1dcf022f48fa9eba23bbab3f4d421c4eabbc2b7796780a7497a4ea0087808"
+    },
+    "RieszPoincare/Providers/PlanarMain/Count/Velocity.lean": {
+      "original_sha256": "5ecbe7f6c64f9cbbc1fc4d849352d04117d15a50589f94e2be5dfa7fdb4dd28d",
+      "port_sha256": "e51512ef359d98e550d03839cc1398e80508080e4409fa611ce830cb1b916f8b"
+    },
+    "RieszPoincare/Providers/PlanarMain/Defs.lean": {
+      "original_sha256": "38b26035ffc4f5305bc6fa7d960fb77e3e657de3c860cb14bf42e906dbbc80c5",
+      "port_sha256": "513522fb621f0477e06b1c8889b836182de54b73f0d7ca49289622d1689c8956"
+    },
+    "RieszPoincare/Providers/PlanarMain/Directional.lean": {
+      "original_sha256": "fe88ab023821906bfdbda1188d751f1a9f8900dfeed3ae2bcd210ab0f4eeab92",
+      "port_sha256": "2e61ac01bd78373cb224a4c895da3b089bc44fbcb41bd0258f951d0faa871959"
+    },
+    "RieszPoincare/Providers/PlanarMain/Escape.lean": {
+      "original_sha256": "e723af8c7907efd422a0eefec75fd3b00e78030572bd0d00f55247bc01a49722",
+      "port_sha256": "517cb5fadb39b48813e05d7cbc13acd32a5c43af9509747743f1ecd335143f6b"
+    },
+    "RieszPoincare/Providers/PlanarMain/Interfaces.lean": {
+      "original_sha256": "e73a9bce4accecb3e8b67307cf11117c29427bd25cd66bb6bdb2fa41333cbabe",
+      "port_sha256": "bfc262d98462aeef2ef89807fbcee4856071d809dcc8f2365f6a3ab2f17ac9fe"
+    },
+    "RieszPoincare/Providers/PlanarMain/Main.lean": {
+      "original_sha256": "af3f97e32362034fbfb4313c6ca1e61ad36a65ce21b43f1ee6891cf32e04791b",
+      "port_sha256": "ab27535243cf987d739f1fc756251909bdd80655750e06ca036789a99972d55c"
+    },
+    "RieszPoincare/Providers/PlanarMain/Smoothing/Bump.lean": {
+      "original_sha256": "fc2026b7b319b7a2a78ed704eb164583f238fdc52a5f7c9062a597c1f99824ad",
+      "port_sha256": "7d0352df9710aadf7523d8d30c9dc177dcc593dbb07e754f1abf4e504a966b94"
+    },
+    "RieszPoincare/Providers/PlanarMain/Smoothing/Construct.lean": {
+      "original_sha256": "f1c99d36e91522d7fdd5e84944821bfa8de021d4ffd2ba6791daa780d2af860b",
+      "port_sha256": "f416bc27b7732b3a936c38031d4ea554fca4c805ab3457f41e1f40ebe808739c"
+    },
+    "RieszPoincare/Providers/PlanarMain/Smoothing/Limit.lean": {
+      "original_sha256": "9ad31bc22e8d12b660067202d50eeb616fc6be7cd65a93750b3302775723272d",
+      "port_sha256": "4b031c25ba0ed806ef1a04211923d9dbe9e11f373a0fd2a5b2ba7fa36d46778e"
+    },
+    "RieszPoincare/Providers/PlanarMain/Smoothing/Line.lean": {
+      "original_sha256": "9ae62830b54397bfeebd77b1f4e3650bf19b7ac117ed0cc60f6af526d3381c3e",
+      "port_sha256": "cad1982092f717527ac277e5c6e9bf6d57f749ef2f2912b0fb33f22b20e13492"
+    },
+    "RieszPoincare/Providers/PlanarMain/Top.lean": {
+      "original_sha256": "980a374dd0111857cbd32bc020434c90cb6d8bda020e242af8161e1020e4071a",
+      "port_sha256": "35df232b881f2a98cb89a8c15082fa7a5d507615e300d8fb873e4670e61b1dd4"
+    },
+    "RieszPoincare/Providers/PlanarModulus/Count.lean": {
+      "original_sha256": "c6054e2e6be8c8544588b0185caed860912cffdac70f504498f1197041c9e4b4",
+      "port_sha256": "3fec76b0eed508e7da1329cd76dee0f1ce75cdaac25ac166d864f079577b3273"
+    },
+    "RieszPoincare/Providers/PlanarModulus/Divergence.lean": {
+      "original_sha256": "589c755d0554891ac2d0af3864a1714b46b9fe8256d495eaa8e400cad86815c8",
+      "port_sha256": "e0975e76c8ba74942974634f1325478da7c06ce624b26253272d3fd13162683b"
+    },
+    "RieszPoincare/Providers/PlanarModulus/HSmall.lean": {
+      "original_sha256": "540d9ef41a4699e050e4e81fd5826a11700854cb08dc8642cf54600acc64904d",
+      "port_sha256": "63c5926fce1527e1118c0f1041914b3f53a997d25c3f71dff7b8493fb1e3c33a"
+    },
+    "RieszPoincare/Providers/PlanarModulus/Interaction.lean": {
+      "original_sha256": "d8e110639c5fe57e51d3df05c411e27ad9f58a7afdafde34eb818732b0fe4982",
+      "port_sha256": "4de0bc0393fe307e739f9d009e046e14b5bf1622517007b45c1eee9565462e74"
+    },
+    "RieszPoincare/Providers/PlanarModulus/Kernel.lean": {
+      "original_sha256": "4f177f008ee1838796e9cc0c00072a2d9aa549bde961e0376a5478366c738135",
+      "port_sha256": "c7d706d13a1e301f6ce7995b2c30fa1e8cacda7cb37da4999c1c092245b1bf01"
+    },
+    "RieszPoincare/Providers/PlanarModulus/Majorant.lean": {
+      "original_sha256": "03ac8172217ba876813ea2728afeae5d03835d930f16acdad5e2a8ebdf54df56",
+      "port_sha256": "51942ab423edfaafdc43351be8e867900cd0d5c33bede8458134f6cf3ffd2543"
+    },
+    "RieszPoincare/Providers/PlanarModulus/Phi.lean": {
+      "original_sha256": "aa535f457b4c98010709831a6ab52cf9c7cca0b3e9a5997e28e832b83851b129",
+      "port_sha256": "c274f5bc30dfe341baa371c3d3fa34220a8b65a4d652a8a7ebc19bca85948ed9"
+    },
+    "RieszPoincare/Providers/PlanarModulus/Pointwise.lean": {
+      "original_sha256": "805b040ee5fbb3d5e10cd9f41887f4593b047c4187e1ce8f123342f2d493692f",
+      "port_sha256": "7e7864200db4bd3606870d8c62ac112f4128e36933129dad73774ffcc11a2dd0"
+    },
+    "RieszPoincare/Providers/PlanarModulus/Regularity.lean": {
+      "original_sha256": "0985c975ad0e4b7f7ac38df7fb0ea1f7393e1a615e96c054c720562af3889e9d",
+      "port_sha256": "286e5f120c4d5bc58845146bf12ba7148741fc10a07adbf002571961837fc8c6"
+    },
+    "RieszPoincare/Providers/PlanarModulus/Velocity.lean": {
+      "original_sha256": "037fab6c2c8c7e1c1f020819514945cfc994edf715a7f2f883ff328bd4a62bf0",
+      "port_sha256": "2e843abc5dcba56d2df8e3f2fb5e0b58a999d235e9e21b88e243f65232bbef4e"
+    },
+    "RieszPoincare/Providers/PlanarSeal/Main.lean": {
+      "original_sha256": "7e7abc12462d4d28b31f0315fbbcb0f34f252eda40c384648ec346cf2e3e6ce4",
+      "port_sha256": "11679ab594eda1bb44e853c9d7dc959dafddb0e43425b9c3b1564aea6ab70f51"
+    },
+    "RieszPoincare/Providers/SealCor/Main.lean": {
+      "original_sha256": "b8408754c2aa8fbdd1b040d20e785729de98f859ab6423361fc18f3586dd7948",
+      "port_sha256": "7bcd559cad6e06256eb88a0e7d5f71ab16025e463ae1a58bfe0ead15a861d2d8"
+    },
+    "RieszPoincare/Providers/SealPi/Main.lean": {
+      "original_sha256": "c7a7a11e39ff31272f5ba7f747998a07b64b3157d3783b70a50ac5f70d431d87",
+      "port_sha256": "0aac876d806e0ec1965ef38ef0bf1348c071867a12b085df992fb85fbd04bc5c"
+    },
+    "RieszPoincare/Providers/SealScore/Main.lean": {
+      "original_sha256": "651e9dac5459dc209a1b016132b6e71ef1c2e3c37b9448478e8778a63d2375a8",
+      "port_sha256": "017c6d59cb88c4fff4b5b4eb877448a3732731c6dd0ef3b586213e4381468e5a"
+    },
+    "RieszPoincare/Providers/SmoothCase/Bad.lean": {
+      "original_sha256": "6630276b7a4a6e2eba1f6f85d38006970d6f36e50fee97bf176845774f7aa701",
+      "port_sha256": "b06d391e9747a91055821e6d98c93f2b751e55335be4a5ec1915592162a1e930"
+    },
+    "RieszPoincare/Providers/SmoothCase/BadMain.lean": {
+      "original_sha256": "7d6e87e5b8a7fbf96ca29e0ec7d863a4420cbad5a6e12d935fa9d1eeb1395a50",
+      "port_sha256": "5bbf722cec8df3a9361c1af48f5e8c6cde33a0fa8200533cd40d14f75f4f9209"
+    },
+    "RieszPoincare/Providers/SmoothCase/Centering.lean": {
+      "original_sha256": "b5ade98057c3a1b58b374f7c4da5751b055151aea9738b50debb2c3617925ad7",
+      "port_sha256": "69b0b3302bbaf9aa893f42621752610e63678888ebd41fd37e3089d5d0b9dbd9"
+    },
+    "RieszPoincare/Providers/SmoothCase/Defs.lean": {
+      "original_sha256": "ed47a77e9d18c0fc86bde7601374f69d32596b7c82cd6e0dbe40821f9cc8f422",
+      "port_sha256": "087e0bd1330560a0563e3adc46643a578671681452a2e8a96134408c28553d6d"
+    },
+    "RieszPoincare/Providers/SmoothCase/DensityBounds.lean": {
+      "original_sha256": "c45a0f5d701c19f9af784587b29fedd7ce0477db790e2e7bf2acb0f0eed28e81",
+      "port_sha256": "5b6a6d5a19ba51d65d470d91e4334427907e3ccb51b22ff7bbbd593a0be86452"
+    },
+    "RieszPoincare/Providers/SmoothCase/Interfaces.lean": {
+      "original_sha256": "3bbe99505144ea7d826b4160bf6d27cbaad8f9d64b6a556c706e48da07dc8729",
+      "port_sha256": "2bcab45c804092c32ad5004fda0d4321cd4658308572d2dc23cfdbcb248c6bdd"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBFourier/AnnBridge.lean": {
+      "original_sha256": "c117d48f3a5d9bbfff16bd6b1ea08ef37cb40c1017e6f5e3f899586e5645d61f",
+      "port_sha256": "12bc7fd9c1c2e65412919c28ff834478c0e30fbf3deba95ce7e6d1a89cbe8421"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBFourier/AnnTFacts.lean": {
+      "original_sha256": "4ac92f2ae724eec5e8931d9b8faaa461b70f68378e299eee24bbb25b661c238f",
+      "port_sha256": "ab79287f9000154a50000c3579d093ea8dd70af8d5b6bc0b0b25b3d980646707"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBFourier/FourierSobolev.lean": {
+      "original_sha256": "17898222d6b4ac4b9156816f375239fdc21c2bd36e01c2c88520888d66327acc",
+      "port_sha256": "cd3156dd5697ccd700c5975e701b5906c69dd871bce4af836e4bc9379ef42e63"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBFourier/LimitTR.lean": {
+      "original_sha256": "0627e2482cc24eb0a383d8d7d2589f1eb4801c45b977f409c79501555957dbb5",
+      "port_sha256": "7611bdd004f5f4470c025580638d3cab03e5f916717662a887f4fa5e8deef900"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBFourier/MollifiedMolT.lean": {
+      "original_sha256": "4ada1a7c5d431d61a92f2a195807510dcd43d2b27ba463b20a9a2f68c1a3f365",
+      "port_sha256": "e601b6addc651c9ac95295a0a38c50f67f44051dd69d7824bffac1b57d958004"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBFourier/Parseval.lean": {
+      "original_sha256": "a41475c159fcff68f4f22c190595839904a21edc5cdbfae7c3064288bd29d212",
+      "port_sha256": "9d6be089eb4afdb7e00891aa1e40870da7163d08f1682276988174826ae8a9fa"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBFourier/TorusMollifier.lean": {
+      "original_sha256": "e645fb5a38066a5cbe4c83b306f2960a731beab286a92165fbdf0552de66997e",
+      "port_sha256": "934f0f134edfaf1e9cc2306a64e36682ca9b2214e8e17059083cd69ac7bb38c5"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBFourier/TorusVolume.lean": {
+      "original_sha256": "9876b3fe560e2259ac2b581ba2b45468e538718261e8bdb5cd6c1e810a00cd39",
+      "port_sha256": "e594512686214b92f3fe7b48d478ef0e7f60a3ce527677da6405bf1157a2383a"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBLogJensen/ChainRule.lean": {
+      "original_sha256": "c230a53fb3ef9ddeedacafc89930620d1da41b146d457aa03ab68085d568806f",
+      "port_sha256": "f1330002f7d634facdcc483ada867dee992208205bc0e9f6bbab28ac0e08bcae"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBLogJensen/Jensen.lean": {
+      "original_sha256": "0cfc1225e1c3edd597d6b327dda5740563cf388ad881dac35d4262a57529b3c5",
+      "port_sha256": "b38685d894561df444eef3365b1b2a7685211dca318abef46fe6ef85a094f9bb"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBLogJensen/LipRep.lean": {
+      "original_sha256": "eceef046f97fc457a4947a439b587e71f8a88a116bd72a35259e490ff58de329",
+      "port_sha256": "0af8aa7e849106fbb7c2c7d8e1501e8985c6cb0c092a67130a27929db3e8b8bc"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBLogJensen/LogDensity.lean": {
+      "original_sha256": "12628fe60cb116dd1fad2148bf3444d35a91716a4e0aa995ee3e1f0a1cebfa68",
+      "port_sha256": "5d7d01f8d99b831b60f946204572c06667b3107fedae0393688630bfb3968bae"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBLogJensen/MollTorus.lean": {
+      "original_sha256": "eadc576bb3e3956478d563ad8cc786f5da0e9f9f82d4349c5578e7d7c9c3bf29",
+      "port_sha256": "6e1fba0a7c7a880315590a9c6b361153ec576012cf6d868eb77f7e4ee2e97cbf"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBLogJensen/Poincare.lean": {
+      "original_sha256": "1b284d7ab09f088dd375d4fb80e00e23684c7fdbb8ee112ea0eeb23bb1469c3f",
+      "port_sha256": "c0566a35bf899ffce9b950a58547ff254bab8fee60b33a29f4cece0ec32c6758"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBLogJensen/SmoothIBP.lean": {
+      "original_sha256": "48f6115dd3f629e24a188729a5e43e25f5866a684678a35a2bb702e0e786f45c",
+      "port_sha256": "2f55f6cb6d6eb6bb878e68014787dfa35060f256018a2ad4d641e856a85389a5"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBLogJensen/Unfold.lean": {
+      "original_sha256": "dba71898b1f086c4a7a9f5bbafc474757638f7ed3266f9a064faf445525cfa41",
+      "port_sha256": "fd62a176a2e02278332e88f3db7c01d00233e70502cf31adddc9a675a854e936"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBPairDist/Approx.lean": {
+      "original_sha256": "69ded20da1d92bb3051c988dd42ac0ceb3b10ee09375246233fb5adc1b64ee61",
+      "port_sha256": "08791bacc4cf3ef374d4eb3bec714771ecff82a46370f0223531ff178edfed1a"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBPairDist/Basic.lean": {
+      "original_sha256": "f76ed19aa7d4a7ee721b57e1b91f51ab904b366058b0721e2b3d25f8b2b60758",
+      "port_sha256": "a57896c1878ae38b3f08c05fb47f6ea06bf3bb802cb21d9f00a7c06c805aec4c"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBPairDist/Bump.lean": {
+      "original_sha256": "e2d743fd17bc09071f1562cbcebf447866761a8c1653761f676421ad7e17524b",
+      "port_sha256": "8fcb61c320e6a589f59a5d0314f5a179ce1a09615fcbcf88cba9ac92e11ec2b3"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBPairDist/Conv.lean": {
+      "original_sha256": "bc584d5d95b2da3dc39f9ff7e459560333539172ad65b95a12393ee9b5f3b903",
+      "port_sha256": "eb19990952acec72a0ba5225a91b605edb410f828b5fc31c32dbed9bfa6d9d3f"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBPairDist/ConvLarge.lean": {
+      "original_sha256": "70205ff00bb270ee4fc961370c8318157785c4381cdfe7a638c24e31f00eaa25",
+      "port_sha256": "9515c53e7208e896673445511d31dd6e3bbf629f344998d9320195c217f86deb"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBPairDist/DistEq.lean": {
+      "original_sha256": "790a9795d51f534a6b65ec43410bef66cd1afa21bb0670cc709c1965c02ae64c",
+      "port_sha256": "50de7d8b4a039633195a7f0fdcaa108c4941b2969059cf501906cbd1f572616d"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBPairDist/Kernel.lean": {
+      "original_sha256": "d6cc02be71e238ec77d2c6a9fc3ba6262abc124a42c18c51f66a4444caafc194",
+      "port_sha256": "7131b9e38070a89489f4e8cf61786ec7bfe8c5a0fe4078f6f8a3fea7f8ff1088"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBPairDist/OneBody.lean": {
+      "original_sha256": "a7a68e6dbfc26e48422d8925f8f662a72527334f7c1d403f8ea4ec5c1fa1c616",
+      "port_sha256": "050d393214f3e7564964bedc012c87f0341067157d84b152c409e6487f23083c"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBPairDist/PairTerm.lean": {
+      "original_sha256": "fe8eb0befe2354b0ede87697f66c0eabd57a2e66dfb6413102d77638102deb95",
+      "port_sha256": "ec787572865373648b372c31a9bd231cc381f344209add97b8d41de32e96c1b2"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBWeak/Assembly.lean": {
+      "original_sha256": "dddffbcfccb61a17eb925cf9072f37ffe5c81c11245a3d069fa9c00255574c6f",
+      "port_sha256": "dbb68766d6d4f36809f51a573b0b8d65faea57a71324ce9515ab9d64bd341f61"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBWeak/CylinderIbp.lean": {
+      "original_sha256": "24e331bb3208352307ea9b20aadf5a43ef89c9af893418ef2731ccb0eed202df",
+      "port_sha256": "23b23c4d336dcceed629f3c5a9095fd0a54a14ee2f420914c2eca8abe4b918b2"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBWeak/DiagonalCutoff2.lean": {
+      "original_sha256": "5de7689d36a0282fc7ed8033e97a715032b945628520b24503fff553a0aa2ef7",
+      "port_sha256": "bada95e103eb810fa3e70cf5066fffc8e3f7abfd97c97780fb4f6dfe893e4410"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBWeak/Localization.lean": {
+      "original_sha256": "d39a847efd296815a79143f47903a2450682e1bc2206ea804b354ce564d152d8",
+      "port_sha256": "a2f233d998390c4761c206befdce12749989807145fae3a906d1fb26410d392a"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBWeak/Main.lean": {
+      "original_sha256": "dd23b0eb7466ba3b57240ad0946d0cf55d83f86a206d36258ae56a5a113a5f80",
+      "port_sha256": "3868b277c81d6e73088f2afc642cbc4f4dd27d907eac43dd90a598f8976f1662"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBWeak/Separation.lean": {
+      "original_sha256": "6b8de67695b3c4478df06f61eda82e5fa4ef275493dccfa2effb8ec4d7e52e79",
+      "port_sha256": "0f4f5477d5aa320f4ea0eb8366dfee558fd536de344589e37c6c2457a29fbb25"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBWeak/TorusField.lean": {
+      "original_sha256": "89d91b7de0905af65310025292bebec770582ce87489109a3887dd337cc2dfef",
+      "port_sha256": "b268dc8a7f82cdcb4188c598d25162375c87333b418189b2ac4e4905076232e1"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBZeroDens/DensityBasics.lean": {
+      "original_sha256": "1178b202de2517420225ae3e8d59dae70c1d32eff7d642e8ffa7d63c792a33f2",
+      "port_sha256": "f02ae19dc6fd86649460be8c3b6329ed637c3032b7b355d9edb67eee795e69d6"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBZeroDens/DensityReg.lean": {
+      "original_sha256": "222a584ce3b170556b3717e5d47b419b1d1c4b1c5c2026cd213ed610c70d0b23",
+      "port_sha256": "245f6e116a83a40a8e2049ae3bc121075f76f13178ecb7b3b49aa3350ac44a16"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBZeroDens/FourierTools.lean": {
+      "original_sha256": "6e33fdaae8bdb7eab7643d4e84c766b90435da69c1c0d0f41e3a6d05b20e47ca",
+      "port_sha256": "316fa6936c2613e75d16f92a54c3535aa174012bd0b75c488bb577407ca38335"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBZeroDens/Main.lean": {
+      "original_sha256": "20701096b3039d2877075d480a587636dbeb399f9e3bf388f41fbbaa72bb4827",
+      "port_sha256": "d64594e3eb7f7d418f8aec3fd9ecdae98b0cdc42430f9607117ca9f47682e47c"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBZeroDens/WeakGrad.lean": {
+      "original_sha256": "2eaf027d88a14bc1d2fd0855cbfc748b714c488692bb524883093d4f0cc86adf",
+      "port_sha256": "04e37b93be6bb5b107eed519ef81d0dd15313621c4904f2186a622d82966b98c"
+    },
+    "RieszPoincare/Providers/SmoothCase/MBZeroDens/ZeroBeta.lean": {
+      "original_sha256": "b20ce7613634fe42287eb2fe2ab976e2318044e637990de47df1b13201361159",
+      "port_sha256": "e79b041d01a4d74f321e40aacfb3fe0a0ccd312a42ad0c4c2a7d6a205128d8d4"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBandFar/Band.lean": {
+      "original_sha256": "a4385eedbf6a2813fc3b27d0baad5a961c6012dbbbe501b49f9c87c7f7f56965",
+      "port_sha256": "150e4f5fa0043aea68e20b4f8c78e048c85674b24e1facc49879dbf9023a90b6"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBandFar/Far.lean": {
+      "original_sha256": "21a27748d2357cc48ad91ec1a4550d718a72444f06fdccc862a9fcaa1d1d4fff",
+      "port_sha256": "c947deb17d3be5c2bafa72cefeeb43f1d27e1e1440b2e8073981e090e6520e37"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBandFar/PairBound.lean": {
+      "original_sha256": "c1c01fcdbbf3e2707aa2887be5fe724cba8a8c3667c5e5a9d4efd41bc7529248",
+      "port_sha256": "6b61931cee1e18193140f64333276ced497150a04776937bf6cdfac952e2412e"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBandFar/Pairs.lean": {
+      "original_sha256": "010eef92c74e0af6b5bea792250ca79722298eaea051c93aa67a90bad939b9aa",
+      "port_sha256": "8ddb274aa615b1c35c9691f5cbc3f4aa425ce39eba4c14cf5c4de7293655c190"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBandFar/Profile.lean": {
+      "original_sha256": "41114cd1fb34d6ef395509a576b6a7b29c9d6f65bfe62fe05e5ed60bc7fa08bc",
+      "port_sha256": "32f1eebb35b4afe18a81803e265223609ad4c3bc512a9444afa1faea3aefb780"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBandFar/Shell.lean": {
+      "original_sha256": "b54574d1fcf9abbc8817e182deb98c8c8f90b699e46cd3285b8031d5793dca06",
+      "port_sha256": "f9201c23a9034605c713d57d2f43d3134aee9e052f6a62b7c255064e9e24c65a"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/Consts.lean": {
+      "original_sha256": "f22de71c0fb837a96331634a540f5f9a577d646ef6727d6ca2f7c0cf58878009",
+      "port_sha256": "b09b010a05844ef22867c4259e5c37ba49150cf1483d0e42d2e0326d2a133a27"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/Core.lean": {
+      "original_sha256": "14e1a2f5765d92b647dddbcb17fbccfe4949a4920f2b13963b4e23d32fbd94f2",
+      "port_sha256": "7198d36ec6daed5cbb838b23c37fd30d5c157a30c5cbb542c963a6e37ce5054d"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/Field.lean": {
+      "original_sha256": "8aea6202707497b0daf50f544458ce79228c980624d7ca4eb634a4923bd65275",
+      "port_sha256": "eda605e0027a6c4926472dec9c34693bfe0706f60072b5fb577b77c941ed3a44"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/IBP.lean": {
+      "original_sha256": "cb7548f9670c6dada506375ee46a27501c4c4b3561b4b1b6cced433aa60b2b48",
+      "port_sha256": "55679636b780b4e955af043ec037168ba9e7e3535a8783770d9f2a999603b499"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/Main.lean": {
+      "original_sha256": "728e310018220a829dbcb192739f4a4e78a6519450175dd1b2a280b8cbe6476f",
+      "port_sha256": "2c533c1d347f1235aa544cba05f99cf6491f56cddd2a32b1b0f65b4e0fa0a292"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/Pair.lean": {
+      "original_sha256": "10ea7a274e44d9d3ea8fa5c568735f6e42814a58d6212b6bec2e059b1f8a81dd",
+      "port_sha256": "7c3e4c7343800cfe3c75450177e5fa409994ea692e0ff09664d250965750146a"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/Phi.lean": {
+      "original_sha256": "9cca45ce2dd0cc97e5ae61916e2eb72a2b524a9fc921a8427d6df2c62cdc606f",
+      "port_sha256": "92ae1e5943ca0432a4874bae5327e2fcc151a797f7c68666e3a9663961dcc4e2"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/PhiSum.lean": {
+      "original_sha256": "2dc0405c56c2573d29572876bab57cb0e00c9e2bb2945faca1ccceb280934395",
+      "port_sha256": "f35b7e51e7c483c88511779f316d45be42804892108609246b8a49f07ab621a4"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/Shell.lean": {
+      "original_sha256": "b123dd63930205dd9624ee5b31e21bfb1d5730141d3ea727837b21778be092c4",
+      "port_sha256": "99f8751d8a24d053c1a9edb772f62f29cb552dfffa40ed78a1ef50b244b10adc"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/Step.lean": {
+      "original_sha256": "55cbc3f49297734cfe35550a3f400ef954d54250edbff694ae27cf08747511ac",
+      "port_sha256": "d2978cbc52e6c0556b18717d683bafd59a8e21fab8e88998a1d36495c0b7a1cc"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/TestDeriv.lean": {
+      "original_sha256": "af9a9be5b1578877872b4ec4b83941d023e8982003dcc443551c15829a9112c8",
+      "port_sha256": "985e933f9b814f22739ce828cdfdfa2fdec67fab9ab42e4be0d31206431d2968"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPBgIbp/TestSum.lean": {
+      "original_sha256": "c9ad79c98c720d21d20786ba9901b2bf3ec2e3bcbeb00908468fa205d05213e3",
+      "port_sha256": "d4d4fc0cf8932cbf7fb305d4e1d48cf20a3d0528d36157d3ede8347af204c00d"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPCloseCut/Close.lean": {
+      "original_sha256": "7342e6618d54a74a3c989f8f093f6004ce13173e98795c5453d633ac5f6ef72d",
+      "port_sha256": "77ff49c1eded1d1a5b605ae9de1bcd17786f9fb0c48753d6da045cee1bbe3ccd"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPCloseCut/Family.lean": {
+      "original_sha256": "3ca34164ede04441bb371d71e4e2337f284350c90c1c7b417e6f868c49f777bf",
+      "port_sha256": "9d64df6e0374e3d48be5ef1758e234ebc48066c1174406e3ef6111776a617264"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPCloseCut/Profile.lean": {
+      "original_sha256": "1c356828174ba2f8fbfbdb2ae695a30ef2008ad070e56d0847037372dd68b3c5",
+      "port_sha256": "48f78acae532ec58e3f4620ed35a84cfa4142f9ef4061267ed3791196e2a782b"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPCloseCut/Quad.lean": {
+      "original_sha256": "7d7c0d5b4c9ea12b28ed71a048f7586533a37abbc6925fd8c00da0810bebbe85",
+      "port_sha256": "f079ae80143527e2eed2b097fed7a2be0078c086f44c98fc43035c924ee9f65b"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPRewrite/Family.lean": {
+      "original_sha256": "f9f9537d769fe2dab7a258e4b900760c4d130d9ce64e74246a5beff71b3a36e6",
+      "port_sha256": "5bbe17401ac018ab5576436634ee9ccb7a206dc60e828afd4644702648bdc3c6"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPRewrite/Moments.lean": {
+      "original_sha256": "582409907d4f60931c4015e0fb37a7c1cbb3534d7daf176fb51f5680ba012574",
+      "port_sha256": "91c72d5bc9766a6fcccca022ad18ae53fee2aa7d54197de591c338cee40794dc"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPRewrite/PlainCov.lean": {
+      "original_sha256": "9220f73463fd7ff1ef22e51ae6789490f4f813b7f7f3a9db645da27a10ab19a8",
+      "port_sha256": "aa4831e796a474cc57b8bbaa7edc876feb37da77d4a09c4683acd58138a3c071"
+    },
+    "RieszPoincare/Providers/SmoothCase/MPRewrite/Rewrite.lean": {
+      "original_sha256": "1b6b015933ab8aafecdca5171cf692f4f6205c0e98fdc12a8c1b0ef21689f17a",
+      "port_sha256": "00b383481fe88a2d3ef012a53040debe0ad0c01e9d28830b339f9cf03e2c36e3"
+    },
+    "RieszPoincare/Providers/SmoothCase/Macro/Cells.lean": {
+      "original_sha256": "f6ac6da3ae7cb2c752f8bc980c406aad82a869eee5af438d87fee7b1f88b4f6e",
+      "port_sha256": "ba3d93fda4760c05af317688f43b71c62a41043967f5a5450dccd845d35cbac1"
+    },
+    "RieszPoincare/Providers/SmoothCase/Macro/Empirical.lean": {
+      "original_sha256": "05543fc7301a2dfaee86e4cf5ecc9a02e614d0b0eafc689eb1057e828d9bf76f",
+      "port_sha256": "fdf6cedaf8158cb0afe365815875be7a6e24254174407cdb17402e3f9948290d"
+    },
+    "RieszPoincare/Providers/SmoothCase/Macro/Law.lean": {
+      "original_sha256": "24b2b06b882c19fef15c4e99e53483e00868ff8d3886faa33e60238cd484f9a9",
+      "port_sha256": "e047cf85bf9a3055d36129324f460b923270977b6b8df8fe210b1ad719e24a87"
+    },
+    "RieszPoincare/Providers/SmoothCase/Macro/Main.lean": {
+      "original_sha256": "ad4fc30a25ca95d09906ea88c9ae216db4f76309b51f573fb62cd6054eab9791",
+      "port_sha256": "9df24117b008f4d8e8123eb1ccf9a78b1e44dcf07c2aeb617a4988e35f3adc25"
+    },
+    "RieszPoincare/Providers/SmoothCase/MacroBnd/Assembly.lean": {
+      "original_sha256": "7bc25ad4c52c18cbe1a573cc6ab8d1214ebc575244a0f228b4279671a75bb8f3",
+      "port_sha256": "9dff8352d968e04158edf32e7da8dc37d3779f6f8b3ac85af188acf5215689b0"
+    },
+    "RieszPoincare/Providers/SmoothCase/MacroBnd/CutoffKernel.lean": {
+      "original_sha256": "98daa6cf80a8bfabe8a1ed9317c594003b12696c2eb7186c9963b916df70dee9",
+      "port_sha256": "af4feee65a6075ac31176177fae3e7598d8eb7ebdc46ccb021ad749b22ab5cf9"
+    },
+    "RieszPoincare/Providers/SmoothCase/MacroBnd/DiagonalCutoff.lean": {
+      "original_sha256": "b799e50da35815abdc0e38436217e8a2148a067a0125466e634029c53fda794e",
+      "port_sha256": "fedb36ef14817286ba5bd14b47ed20204a3bb6176e47b0105fae6e0fe8a11d3d"
+    },
+    "RieszPoincare/Providers/SmoothCase/MacroBnd/Interfaces.lean": {
+      "original_sha256": "f0c713d0cd81674f03f3adf2f148097dea93002d47a8c9093cebddc753ab1740",
+      "port_sha256": "89c0c106c05cd1af4c07e1b5a43c1f606f528a787b1a1e5a114753a47f7c97df"
+    },
+    "RieszPoincare/Providers/SmoothCase/MacroBnd/Moment.lean": {
+      "original_sha256": "e4d442de26af97c76764c5f770111398bf9b4a8d0057bf709b0923d3d36afc20",
+      "port_sha256": "58df85dc90cab912ede486c8c6abc9cb6d35b89fe4ea89abd1ac443338ec21ea"
+    },
+    "RieszPoincare/Providers/SmoothCase/MacroBnd/UEnergy.lean": {
+      "original_sha256": "73c91bdc226d084f39e5a15a43104e0154a506992de35474c4fcd512fd704c50",
+      "port_sha256": "e6c3a3ab491279727fb679674f9d99515ea412e64c4c3e075c6c501d8cd78583"
+    },
+    "RieszPoincare/Providers/SmoothCase/Main.lean": {
+      "original_sha256": "d3272dca7c13cb20a33efbf29596d66825b118ee02a024300a6be47a59d01ef7",
+      "port_sha256": "e603e69460ffefb5ea8d766319ac15fdaa6ff2441c3f46bdb5c4c64e63b1fe05"
+    },
+    "RieszPoincare/Providers/SmoothCase/Micro/DiluteChamber.lean": {
+      "original_sha256": "4b23f904903e379b71bbd3071ab50240e1fb06d745920ed561cf8ae754860cbb",
+      "port_sha256": "8e425b9119a0bb7f9b089169facee735de084517cda239ddba414adf0a7e31a7"
+    },
+    "RieszPoincare/Providers/SmoothCase/Micro/DiluteEnergy.lean": {
+      "original_sha256": "b91159f33576dd6020ed5a219bccbdeb2d56ccbd25ef7180a49263dc02ece527",
+      "port_sha256": "bf35dc835217da242b0d337092f7a10586ee2dd80d644398389ba7cfe9bd86cf"
+    },
+    "RieszPoincare/Providers/SmoothCase/Micro/DiluteFlow.lean": {
+      "original_sha256": "8237e375195b7f00430201577c5bd3de31ccb6c4db69f26270b1fb7629053bd5",
+      "port_sha256": "a0d84747d5f77d7268181ee3fd993031c95b747f08e8156d927b9ab369cd3a2a"
+    },
+    "RieszPoincare/Providers/SmoothCase/Micro/DiluteMain.lean": {
+      "original_sha256": "153a40248fded7809cfcd94ec11b3538c2a5bd5403d0e6b495cbc2d7b456530d",
+      "port_sha256": "f77a79e266dc84b89a911fa770649d257aaa2bc9efbf42cee1f85866ee17fe32"
+    },
+    "RieszPoincare/Providers/SmoothCase/Micro/DiluteMult.lean": {
+      "original_sha256": "3b1b3976f0f21bf0c9cbf1405bbef4bc46adeb9f639b57b1127a36d90ab00460",
+      "port_sha256": "eb3dfa08e85a368c7c496d0851879a219d358075bc716174cb0165f1f61c9b9d"
+    },
+    "RieszPoincare/Providers/SmoothCase/Micro/DilutePath.lean": {
+      "original_sha256": "f2c9055df6199474f56c4bd671297239d2d72ae13d73fba01076f582a07e6cfd",
+      "port_sha256": "81edb2694b76efa06030d91758b630d492e4db849164d9cd05e27c5adb426972"
+    },
+    "RieszPoincare/Providers/SmoothCase/Micro/LevelSum.lean": {
+      "original_sha256": "0bcde9a283076361b36293897b67156228266aa29ccd2cca95bc19a633dad1ae",
+      "port_sha256": "ad16e405a197e5a816162323e9119d9f027c19261588bf3a69e4b0400131ae82"
+    },
+    "RieszPoincare/Providers/SmoothCase/Micro/Steps.lean": {
+      "original_sha256": "bea75b2f2b475834f3ab4ebd0a6ea4f69114428129fb18da45fe660a57aa1be8",
+      "port_sha256": "1ba76a68f7cfdcf118bb3428cf71381d3f1e0b9ff8025d01dad02663476c2135"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroDilute/Core.lean": {
+      "original_sha256": "c6b269849099e9767bbe072600dd5df8b8b7f935fb479abf1c1a21baf0b1a8c8",
+      "port_sha256": "a55542c7e29fce271cbda5be3714dba539bdc32a52f9dba3492370fc61cf7257"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroDilute/Euclid.lean": {
+      "original_sha256": "04de169331176955e03be97e3c92ce7949e6cde1d6a158aa0937a16e0fcb57b9",
+      "port_sha256": "8f76fd086754c4f6327f3753737ff1601eb520b3a162d94ca74f429ed938871f"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroDilute/Field.lean": {
+      "original_sha256": "30b3b4d247286e76f2d8ca0e0753c9abadacece708a250b831897cb299736c9e",
+      "port_sha256": "3423c64d9b6b4b6bad8390a453c93b2e8c25b1eeae328fd8bff390dd03d7e88e"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroDilute/FieldMain.lean": {
+      "original_sha256": "8c61a829d4479bdda43655d5e0305298e276808e50eda9da191471448aa4914d",
+      "port_sha256": "b7678dcea6a81b9ae7ce612755ef7371430e3fbd6590d0d13726ae8bf2dff6ac"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroDilute/Kernel.lean": {
+      "original_sha256": "16129a2c66e5503c5e1d4f199363cfb788342e96d1f861af6aaaa22fb4486a43",
+      "port_sha256": "8a670b36a7d7097317a9950f86dd04f00c8e7b7e874db1f5ac5de24552a58079"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroDilute/Main.lean": {
+      "original_sha256": "e9398569d54fc725fbd9e421d582c0e8580c5184c9ea0fc012419db2514699d7",
+      "port_sha256": "205c9fd7645a6b535bb62d7da0fd168ceb4d6791adfbb0c4e5cd2cdd204484a5"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroDilute/Osc.lean": {
+      "original_sha256": "b6b8e84a8c68e917fe1077fb06e7a1e34cde879c866b793ddd2fe2c560fd9e8a",
+      "port_sha256": "3e85cfa9a79f305f48e1848790764b1698c072ef306a7c0d3a2aca24b672b5ba"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroDilute/Scale.lean": {
+      "original_sha256": "1e937dbecf7ab42e21a5ddcc0f067c2d8d8ad32b1daa84698a50e25cabec692e",
+      "port_sha256": "bd3a7260be911fa54c941cd40a5180e1a2d35aff188fdfda38a2aa7455c403d7"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroDilute/Transport.lean": {
+      "original_sha256": "c93d455e0cd6cea71c1c176d491a167c4da5e95dcc36d0516ce3c4d10fe5951f",
+      "port_sha256": "43c6c9ba38e024fe27b15a8e48e240a83d2810a9a89552f9a6ea3e147dee032f"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/Assembly.lean": {
+      "original_sha256": "5becad4a0952afc404f549a839420a519d04d0fa33e651e405376da7b71d6b50",
+      "port_sha256": "e550161ea33a7e91b82b393d2e38e53cc9ebd9ca55d32e24bbd5293bb482b589"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/Fibre.lean": {
+      "original_sha256": "542f1428de63fe23b4e235aed027c91b3ae5278c788848f656dc6d4c514682ff",
+      "port_sha256": "020da0c49ba12cdef9c3b19ede5c880acb4c7dcb4753088bed65d250851b26be"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/FibreReal.lean": {
+      "original_sha256": "a254300e405714a4317f1c0c598318825922741954360db0648392bbaec5e742",
+      "port_sha256": "16b4a4b918c3af596166ae516c0acda5eef61e1e68440ae2d9635bb86e98b43c"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/Geometry.lean": {
+      "original_sha256": "76fca056ede311fb02b21cf293a89db33da2207f527544010a26f968b701277e",
+      "port_sha256": "5066252bcfa980730f7f4db75b73c62312c23ef4d8982157d2eba630033e9647"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/Interfaces.lean": {
+      "original_sha256": "3edb6811a9a9c8fc74207160eb1d7467a99cfadb2668ff567ebd52d388886626",
+      "port_sha256": "f2c498a1cbee1b294c4684cad5d16832d0efcc2b13ebe13981ad1761c45e8bbd"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/Level.lean": {
+      "original_sha256": "7bfbbbf4e0a7299d3eb28eca8f375933937e08ee7b7a41b022d4541afe220aaa",
+      "port_sha256": "fd02e95ae597eaddb3386d4e14d032b0508043489c38d35f22f5aae356b627e0"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/PerWidth.lean": {
+      "original_sha256": "bbab1db8d74229f7df5dfc87efa22e8928e29c736305dc782aa4b8f5d8e0ce4a",
+      "port_sha256": "9c597938600542deb45f246c6066072d9dc7e877b2be3f86664799ca50ddf256"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/Tile.lean": {
+      "original_sha256": "72d280c934850bec3f5e592dc24827b7a074c0a35ba9b4e5980e9da8b135e19a",
+      "port_sha256": "c66011810a2f9b66586dd13a0e3f37319e3b8a6af261e73f275fbdc12bb72649"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/ViolMain.lean": {
+      "original_sha256": "63fc0a0cf206a3a6ebad8ecf1a4a12a3d3e227d7184ab4a889c830763bfda2c2",
+      "port_sha256": "2e7fe1cb8dfa3500b2ba15e42ede5382c6b60dbb3505815a969e85407e50c77f"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/ViolProb.lean": {
+      "original_sha256": "83063a775fe0be019f59b1df1615d33785033395b0123353be6c6b8115e2b213",
+      "port_sha256": "e0d2a39e7a1a7ebd52692ef827d717dc4e242c53a8ddf814699cb58c21b4995c"
+    },
+    "RieszPoincare/Providers/SmoothCase/MicroLevel/ViolVolume.lean": {
+      "original_sha256": "3b3383fa9472967f71360dd34490d6926d124bc59839961a916ddc5e94ef6fe0",
+      "port_sha256": "8e4dd5ba59807ae4fced565803ef1bfeb31181001a87f0e6a5e5602b283ef5f1"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidEqV/Bounds.lean": {
+      "original_sha256": "f56ce9748d2fe6b5f25bf1b886f041e33f0770bf4fab108f52997fe9b2ad5bec",
+      "port_sha256": "b5b89e779ae0b6aaa44034247a9268efa5c60662d96acfb42f5421db719ef2fd"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidEqV/Field.lean": {
+      "original_sha256": "50bf919c338df684b7f744da33080111d52ca019b87d783f03c4afd7f46b48d2",
+      "port_sha256": "4b0adee3df4dd6223fee77f466bb01206c0d521f63c4f4dc3b09946ed94a5686"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidEqV/OneDim.lean": {
+      "original_sha256": "9fdbd912760271ce151cdf3479ff3c0205cf5d0ae499aaaa92fcc3382864d7e4",
+      "port_sha256": "18e3833b634682f0bee7199658a47f629835f427d91bd81ae53df3ce808f36a4"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidFreq/Bounds.lean": {
+      "original_sha256": "eafc1870e5ee3b9c34bf55eef8289ed942cd5b253c0cb45c17fda1ed3ba481d4",
+      "port_sha256": "ba804cdced3cea044f2ce3a416836079ad2d1a708fb55e46de02149cb5bad8e4"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidFreq/Damping.lean": {
+      "original_sha256": "f6a7dea3fb3a203ac5d51ff4787010bcdf028c39fe8ecd0a9a9586f9193f589d",
+      "port_sha256": "ab6b428179b708193b2ad66dc238c175b0adb6ff5a5eea2c608458abf530c9b6"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidFreq/Field.lean": {
+      "original_sha256": "d1803d3967445a1ec3696c6a6037b70e767898fcf5efa0f4a32ae6035ba7c462",
+      "port_sha256": "934b1137ad60e69ce466fba5b7edcf2c578c3d989a612ad80549872dfe0951e2"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidFreq/Main.lean": {
+      "original_sha256": "1a5320343183aab9caaf513c487992f31ccce3894f508e1a2b8093a1c44d63e0",
+      "port_sha256": "03934477ddd8e1abb28b8fcc7601336152e044407b18d91ae43121f2122e33e6"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidFreq/Potential.lean": {
+      "original_sha256": "cb3611835e2d03dd36310d34582dc9c30c55dc5ac74f6e95f2a97b7645350905",
+      "port_sha256": "5e8dc8fb9f330fc22ceef9113125b7d9e4fbf27b672c63e2407ab6f67f556d57"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidPoint/Assembly.lean": {
+      "original_sha256": "3634fdd3cac044c61b5ea083c32a6e378740933219a9991e97fde58007be4dee",
+      "port_sha256": "458657441b6ccc122a47d13c5a1506f3c61102c6b4393af5c8f9b815b415e764"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidPoint/Close.lean": {
+      "original_sha256": "c28abce8a54ad1cdbebb27e2a34e31ee0438fd92de88f8f2ed9d4a04847a26bf",
+      "port_sha256": "42d7358c37b77331918b34639f446b30216fda6c85f25875635bf777321a3404"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidPoint/OneBody.lean": {
+      "original_sha256": "2cc20f1dfa8d23a97a094a129a1e568a0d5bcd9712fb55acb4c7cc3cbedb3cbb",
+      "port_sha256": "cfe5b15e3cf7f4884b35a93ebe6edf2a119ce5acdbc4613587a2c64df05344ba"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidPoint/Steps.lean": {
+      "original_sha256": "6539738e077041127d01da29335ff8204c320d28b0cbfd9a5f7d48e0d0d4312f",
+      "port_sha256": "17faf8f6b5e59f4f2fab91b2d403aedbc633861a3da24dbb7d9d889549e2e50b"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidTestCost/All.lean": {
+      "original_sha256": "15b0b30e920e4e2ec405f254eb3bd684c4b2aa00bedd922ec82ca6f82c1fa3c0",
+      "port_sha256": "edb804ad7d64ae45b1b0661d4c16919cf5efd6a84cd35222365897a233402edb"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidTestCost/Bump.lean": {
+      "original_sha256": "f715b08af26201a4d47238c1c3825b62d751cdd119e07786fb2c2c6946820037",
+      "port_sha256": "c63e56c9eb8ac1f28ebb5ad6982dc25e85a97a028aa72047ababcfe14699247b"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidTestCost/Pointwise.lean": {
+      "original_sha256": "ecfe9a6edebc13d4cd73aae93997e7e394e20a54d10c62f8bc87e56faa6cf5bd",
+      "port_sha256": "314bb028e04966050d966092bfe6a71b7c51d7843734426b14a7eb86fcbeec9d"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidTestCost/TestCost.lean": {
+      "original_sha256": "9373160c1a2a29e9547839ba0b1454f9b2ad97a478569634ef4ec3c90149b50a",
+      "port_sha256": "ec56b678a4b33855813f912db5ff57d11f85bbff100a077e5d48bf78456a5d11"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidTestCost/Trace.lean": {
+      "original_sha256": "0625e690c9ebd082d2646184376f8ba94dfb9ecd530c71c36f92fe87632e97f5",
+      "port_sha256": "29f49c959598c867f6192e3dc87da1411b1bae746ecbe932f61519fbd5eb2f90"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidTestCost/Weight.lean": {
+      "original_sha256": "33eba2e2d2a4eaa9ec8641c567855a191ac9fc005e6549f25b70b8d089384231",
+      "port_sha256": "30a979c156a96d34612e622d93c1b4235bd586301650693988c4d543ae995b03"
+    },
+    "RieszPoincare/Providers/SmoothCase/MidTestCost/WeightNode.lean": {
+      "original_sha256": "616631af48af74e4cd2e1c8927a1a13e35474a750efa66beeb1f2f0059db9471",
+      "port_sha256": "873bb8a0ddb49e2ca2a13357d4483e5103d484e169a97a949cdd8e11c180b04a"
+    },
+    "RieszPoincare/Providers/SmoothCase/Middle/Assembly.lean": {
+      "original_sha256": "5bb5ddd05e74fea4e53d2cce5ecfc4c8755e64ff13f0b3a5d8c7deab816db8a5",
+      "port_sha256": "4eb4052024bd6f25f0f438df6b68f74ed0caf5c2523517d6090ec5c90072a895"
+    },
+    "RieszPoincare/Providers/SmoothCase/Middle/Cells.lean": {
+      "original_sha256": "abff972709d25cc380fabf1faae00630b24f02b2d5e17658f0f9e065c3e7ea58",
+      "port_sha256": "d669282a7cce2d16a09e34126d1c132dc5a953ac20975ff275cf7dc050256dfa"
+    },
+    "RieszPoincare/Providers/SmoothCase/Middle/Population.lean": {
+      "original_sha256": "e6de8cbcb2d7dcf96410bd585dda852ad65034315bfae65580a7b87044acbdef",
+      "port_sha256": "74348b56a36591e800ee97f0e4cbf1177e5f617741a93ab987a1484d2e093128"
+    },
+    "RieszPoincare/Providers/SmoothCase/Middle/Reduction.lean": {
+      "original_sha256": "edca3e923ac1ae3d97f085496a7d58cc36a2e014f6211370327f61bb07dd48ed",
+      "port_sha256": "9b114a587bdbde8e273804d3063a9795b0872a0b9f186cf7a9aa69d748e617d5"
+    },
+    "RieszPoincare/Providers/SmoothCase/Middle/Select.lean": {
+      "original_sha256": "a00c512746cad812f42ee67abbc7bf1cd7160ed5c05e5e1588cac299bcd5f5ef",
+      "port_sha256": "3cf3f74f8681bf3c5872bdcb2d15c6926b24428c3fb9aeb67097b9ca03295b81"
+    },
+    "RieszPoincare/Providers/SmoothCase/Middle/Smooth.lean": {
+      "original_sha256": "0d1a2aa0711e04468c2b8dde70c81ac5a379b0b71aef49d0888fff5912104dc1",
+      "port_sha256": "03302246e294757cc52f3b9a180498f98e2e49a9d96f6e99c2787625b31ad1c9"
+    },
+    "RieszPoincare/Providers/SmoothCase/Middle/Softmax.lean": {
+      "original_sha256": "13fe4a933cc68682c7467bc1cc8c89568f30d17a69902ae4a1c234cac40e34db",
+      "port_sha256": "24dba6004ba12ca5e44f400834c81646346b9aa940953e52727d9f60cfbe8081"
+    },
+    "RieszPoincare/Providers/SmoothCase/MiddleCore/Assembly.lean": {
+      "original_sha256": "e992dd198dc82d1fac298cac52ebf2b8eaa664edc4fdad438d6a88cdbe8030e1",
+      "port_sha256": "ca94b2eeb687dc3da1243d74e61d850570a1c1441a4721400a28b95c660cad98"
+    },
+    "RieszPoincare/Providers/SmoothCase/MiddleCore/Defs.lean": {
+      "original_sha256": "b1f91a7cd421677511f608db4a476006fc916a3a07cacf88e5f23836773a3cec",
+      "port_sha256": "d6ebc86218067b7ca929ebb72c86b6800fe3c0bf6d8fff0a0339c7727eecfe5e"
+    },
+    "RieszPoincare/Providers/SmoothCase/MiddleCore/Interfaces.lean": {
+      "original_sha256": "8293a7f2975a6f55f3fdda269ae10bfe672944fc6afe6ab226021cf8a518fae8",
+      "port_sha256": "68a695eebbbc64c77689dfd731f549c1f3ace116a4780662c9e9a8ee1d797d65"
+    },
+    "RieszPoincare/Providers/SmoothCase/MiddleCore/Profile.lean": {
+      "original_sha256": "0ba1aea1cb58e63eab7aabfdc994c92c85d56beb69f63424521e22ba500acd29",
+      "port_sha256": "8c91f02db5e4f875620ed8990e2db3ffe0c951e0322f759056ef2a728a4fdb2d"
+    },
+    "RieszPoincare/Providers/SmoothCase/MiddleCore/ShellSum.lean": {
+      "original_sha256": "3911d6f94b57f633f2b24e66f6fe959bc5fafe5691587aabc1d4718996aa2ce2",
+      "port_sha256": "9708e296f4e8d9706b7e32d7f99c3b269373de4947e53603a5490b6062ab66f1"
+    },
+    "RieszPoincare/Providers/SmoothCase/MiddleCore/Weights.lean": {
+      "original_sha256": "26b94ddfe0dcb174fe24b1a833f7740d3da366783fe17ad001a1642606c764ca",
+      "port_sha256": "8a0739ef656899c862a7c1cb81232003577edaed1c8f92e79f15e94bb53dd5a9"
+    },
+    "RieszPoincare/Providers/SmoothCase/MiddleWire/Main.lean": {
+      "original_sha256": "47e1c7812f3576df8e0d26b8a95ed80eab5374ac2200258b85d926e7fd311752",
+      "port_sha256": "6883e1b27f69eebce71aec31b435db90809b2fdc07430cf77ebc277798673107"
+    },
+    "RieszPoincare/Providers/SmoothCase/Partition.lean": {
+      "original_sha256": "26e0c51ce33b1aa56761a1f9b84e757670c491d99892a5f279934f44563f78f5",
+      "port_sha256": "1df838bea017508f63aad51daac28b1de87a77f4e035741939e510308ea8f3d1"
+    },
+    "RieszPoincare/Providers/SmoothCase/Relabel.lean": {
+      "original_sha256": "0b6de00c2400646acd70fe76509fc965bd97fd53c45a351211c414a92f849af3",
+      "port_sha256": "362eb4e8e67507e431984979fa3ad42dc7c7598bb0b75a8a0b12d6e67ad732d3"
+    },
+    "RieszPoincare/Providers/SmoothCase/ScoreWire/Main.lean": {
+      "original_sha256": "6f1d5bbae0eccc11641d90a687454342df1643accec982c7361e84d22d6aed05",
+      "port_sha256": "b773a843b04b214381dccd2f836fb40252c46a96bb6e5f63901815f2177666e1"
+    },
+    "RieszPoincare/Providers/SmoothCase/ShrinkInterfaces.lean": {
+      "original_sha256": "75bb3cba0216ef24db24af7595a8c7cc23593d58790e30645b5005881f53b0c0",
+      "port_sha256": "b20f866443a2d8d17d6d1e35552645419414136fd32b3ebec9bce00a187ca75e"
+    },
+    "RieszPoincare/Providers/SmoothCase/Shrinking.lean": {
+      "original_sha256": "4d4a5564309a74a714f7ea4be32eff07b433abd6153870178c5076382dd24bdb",
+      "port_sha256": "eda7c9399b08283773ed89f348fe7a37870d532b572772a15e3a081876da9f09"
+    },
+    "RieszPoincare/Providers/SmoothCase/ShrinkingMain.lean": {
+      "original_sha256": "dda7fb36009380a42399745309d2df6a2820bf70ffd91557ec23452a3db20f76",
+      "port_sha256": "84593ad29c6cb532609e0eb7df570c21858b061c1ac606f4c41925e2017b9566"
+    },
+    "RieszPoincare/Providers/SmoothCase/Symmetrize.lean": {
+      "original_sha256": "99b6be908f2224007ae28edad73cbff7c627213d3966654013cb4e6a90cd64bc",
+      "port_sha256": "83d853379766783fdd6ff5100d29a70d3bd9d522bd9f22f7bb773309aaf3fc8f"
+    },
+    "RieszPoincare/Providers/SmoothCase/Top.lean": {
+      "original_sha256": "8cd80daa0ec80b50025e6452d0df3ab36874c48d893cbf527991b659144ef9eb",
+      "port_sha256": "82d8ef8f52835a1d0ae532dfbc0e65f434abf63c69694d7848a126636b52630c"
+    },
+    "RieszPoincare/Providers/SmoothCase/Wiring.lean": {
+      "original_sha256": "409c379c99254110a8ffc8333b67cf6f019c2cbde9c1285400fa3a644cd8af2f",
+      "port_sha256": "31b44c6e070441a5190544f4ba3c19ba63f0455a60e29cbfbcb89b72b27a9ce7"
+    },
+    "RieszPoincare/Providers/TorusCrs/FarImages.lean": {
+      "original_sha256": "5099d800a6580338e2d6b7643afdcf8f1d80364f8ff0c444de4aa0b5b0ae5600",
+      "port_sha256": "7064e9d87409af57676117844ce34e47a2dd7b2ec44430c420214a382b8695c0"
+    },
+    "RieszPoincare/Providers/TorusCrs/HeatLemmas.lean": {
+      "original_sha256": "46cd769e3074d6f1532b7713eb0bcb51875b7e9f4be7b40db1548c7e4e4f3aa5",
+      "port_sha256": "5679f7b3af79b2009c3c6fbde3696e2ef14b2ddb3a7c1b5c1518b0217f18d64f"
+    },
+    "RieszPoincare/Providers/TorusCrs/LocalExpansion.lean": {
+      "original_sha256": "3eb14de366c1546f898af1e26a6d4fd439e6fdc911514b37ee4a3b441b2230ae",
+      "port_sha256": "a7b3a84ff9afa55e99c760a144a5603b6b6af893abfafa0030a1bc7e63f70cbe"
+    },
+    "RieszPoincare/Providers/TorusCrs/PeriodicRieszLocalExpansion.lean": {
+      "original_sha256": "01983202dc2fbba788a1728a9d14da77a1532d3a0bad7457738a3c140e4d1809",
+      "port_sha256": "2fc225baf10cf79f7dd92dd515859953d03fb76a6fb5655b268810928d32bef5"
+    },
+    "RieszPoincare/Providers/TorusIBP/Corollaries.lean": {
+      "original_sha256": "3054e4d3ed2107bbc374390e8164b3ed4be6df0ef0a5a998fe1ed97ddd11240d",
+      "port_sha256": "8e189391d3e8e97d7b451d24ae3a7faca51c07c7d1ee49b349db3d6719c82e55"
+    },
+    "RieszPoincare/Providers/TorusIBP/FirstOrder.lean": {
+      "original_sha256": "611b90333cfebc19eb9ab3af1dab36c078e1de469d0e1d7c493778876c134886",
+      "port_sha256": "97bc9c7edeeef6eb6842a45aac1053e685b95dbf30af86817f59c5e411ba6e71"
+    },
+    "RieszPoincare/Providers/TorusIBP/Flat.lean": {
+      "original_sha256": "45002651306312506db60695ae7a8807431713dd922b17854e60906d0f3e76a6",
+      "port_sha256": "8b9dfe300627ef66eb110de0e1dc0e0c2bf24dab89e9ca94cb5a6a9b976f4f86"
+    },
+    "RieszPoincare/Providers/TorusIBP/Periodic.lean": {
+      "original_sha256": "b3b2fa474102eda4b24953ae604eeac057764a081fe3576bd1a160d49ded5b73",
+      "port_sha256": "e9ab540b3e6b82dfe1ea144e11cf2b6d894667354ca2a2d98715d17f9b6df06a"
+    },
+    "RieszPoincare/Providers/TorusIBP/SecondOrder.lean": {
+      "original_sha256": "1bbb67ead79894d069d3bb6f57079a6ff1d81db4722e92bf373fdb766f559b28",
+      "port_sha256": "f28f80071972de5fdbe45a85a6beb90781899fc9d1da32aeae482e6f59bec5c9"
+    },
+    "RieszPoincare/Providers/TorusIBP/Weight.lean": {
+      "original_sha256": "2155933a728ead5fcaf25f077e178e0a9da988dc88fca4a415f1447542c5924d",
+      "port_sha256": "52671461dcba491b585267eaae2b2a25d1a372ab78d8fbd255b4a6ba805ab64c"
+    },
+    "RieszPoincare/Providers/TorusKernel/Insertion.lean": {
+      "original_sha256": "e63f25f3a3c4e3d24c7ced150bd6177e86f38c6bd2f5cac2f886a501316db786",
+      "port_sha256": "47a48e4801717cdc1a46c9105662ab8a24495f5efb2ab2b35bcd8f35f29200e8"
+    },
+    "RieszPoincare/Providers/TorusKernel/KernelRegularity.lean": {
+      "original_sha256": "0d282e57e9f16178a3deddd112bd1dac44a605e78e22a73db3c4e7a0e8e8709c",
+      "port_sha256": "6d609bfd83ffb0995e76917324f92a8cd0ce6f01b517b19d23d0acb1ff3a065b"
+    },
+    "RieszPoincare/Providers/TorusKernel/Marginal.lean": {
+      "original_sha256": "665c253adad78b5cfc522773a8ea20c6c36f5d3e353897a8808f0583f5301740",
+      "port_sha256": "41b892ca12ba394454d860ac4cda0886c53b57e3d62ada6de763dcc03af4ec44"
+    },
+    "RieszPoincare/Providers/TorusKernel/TaggedParticle.lean": {
+      "original_sha256": "9f05c8e82618482ebbba1fe4740f2e3bca10fe468fb5eeee171aac1dd269af1f",
+      "port_sha256": "3cb3a7f5953929605038fd0519c5eefc7a9079a67b69f132ceeb05f20284d83f"
+    },
+    "RieszPoincare/Providers/TorusKernel/TorusTools.lean": {
+      "original_sha256": "a2a8c40e6a3db600cd9005235ee7282dd1935ed2b4d2fcf338b97b72b2d5b069",
+      "port_sha256": "d564a21f9d42a721ae46cfa4473f575eb816b392f6d2620b396f2cd5c5504d7c"
+    },
+    "RieszPoincare/Providers/TorusPI/Prescribed.lean": {
+      "original_sha256": "7982b669ca092623d7f15142de5d4d9eb415fc326585b3559acb7989ca0ed1ee",
+      "port_sha256": "cdf00d1652b8a492b24ed5640ac19917313761a357989f07979fa416dfb09ec7"
+    },
+    "RieszPoincare/Providers/TorusPI/ThPi.lean": {
+      "original_sha256": "80588fb532ba508c8cce1485676115297a0c12a69e49b1fc0663bbba8a2f8bbc",
+      "port_sha256": "dd29c0643556bb81d3a1b6cdfbab176a98378d6060cb6e5ebe51d7aef56b20a3"
+    },
+    "RieszPoincare/Providers/TorusPair/CommonDeformation.lean": {
+      "original_sha256": "0d7920ed8bd7472cf6f990ed20196d83fd60c197c35179a3f46361e962f37f27",
+      "port_sha256": "76ddce1a7e0cfc47a4046d16ca54d2ad7ae5d6d62831bde71475fbcb80b69724"
+    },
+    "RieszPoincare/Providers/TorusPair/CommonIBP.lean": {
+      "original_sha256": "0ec6097f7148c91b09624ed63ecd3f13827eb68460dedd04eeafc656ce779447",
+      "port_sha256": "62476dd15d7c6745baaf57e1d1ceb549e7f03e82b4015b7c6cb9587bc175bf13"
+    },
+    "RieszPoincare/Providers/TorusPair/Continuum/IncrementScalar.lean": {
+      "original_sha256": "ee6cb57e3d90c55e877f5b5f90b1d600e4094a91e414167f31a49c6da06260f9",
+      "port_sha256": "081557c2cb9700941f7aa606904aed2124e03bb66299ab9e2df3f73e5e31d2ea"
+    },
+    "RieszPoincare/Providers/TorusPair/Continuum/IncrementTensorForm.lean": {
+      "original_sha256": "4a52374b30bc9505ebc904f521e0f473cae77baad33e3a64b8a50b89c94dcada",
+      "port_sha256": "626f9499ee0b84f3495e2f7ad72af9d14d87118a0f62cca7d3124537aa0837e7"
+    },
+    "RieszPoincare/Providers/TorusPair/Continuum/KraichnanRieszContraction.lean": {
+      "original_sha256": "be62991377ee44e53bb6be07e50ce133c3585d416c02dcc40f79e6366278f9f2",
+      "port_sha256": "73455e682ea10a72e4597c7c46173b1cfab8dab574dbb8718f6d3dea2ee9895f"
+    },
+    "RieszPoincare/Providers/TorusPair/Continuum/Moments.lean": {
+      "original_sha256": "2d9444ec88366991a783e8927ff705d3288595ae96cffd46d9cc34d5cc8e7289",
+      "port_sha256": "61dd8599f3c422d4c06a63c9e98cb5b74602bb36722d50e21e79d1426b34d376"
+    },
+    "RieszPoincare/Providers/TorusPair/Continuum/RadialRatio.lean": {
+      "original_sha256": "581fa12e5e63924d6520fbd02809b21e9f284701fc2794ddaced386e4128b307",
+      "port_sha256": "1ba11f3ea3216290c63f4a9fd2c6ebd6db5edce9eec8a88b6efadeb7a440de36"
+    },
+    "RieszPoincare/Providers/TorusPair/Continuum/RieszPowHessian.lean": {
+      "original_sha256": "311e016bb786a6d6c579fd18dfa3627f1a403a8fe6082daff4304e9de56a6c67",
+      "port_sha256": "4bbc2898e4e231198fc2930fba7dfc63483e3b587205d59720b9fae2093686e8"
+    },
+    "RieszPoincare/Providers/TorusPair/Continuum/SliceFubini.lean": {
+      "original_sha256": "2f71b0e9087a2b642172ae1658f27fa497cb5b6752c9f8c55ebabf292952e07f",
+      "port_sha256": "0aec08bc9704dbf84b35cd558fd4aee9e9bfc9615372ab8e51198677e4a04393"
+    },
+    "RieszPoincare/Providers/TorusPair/Continuum/SliceIntegral.lean": {
+      "original_sha256": "ef06981dfdc71c426b4755b602ad2b44503f335ae242f23a226cad3be1af7c31",
+      "port_sha256": "6deea444aade4ab55f05df78caab78e7429f12caa383f7c09bc27b83ac274f3e"
+    },
+    "RieszPoincare/Providers/TorusPair/Continuum/TensorE0.lean": {
+      "original_sha256": "5189c4ccd0f13059b7056cfe18131844c83374982d30d56096d5467b0104c0ea",
+      "port_sha256": "8dca8c93b6ec978b1912e53a8440d2f152b8d6e7d4744b07655d3b67b4c64ed2"
+    },
+    "RieszPoincare/Providers/TorusPair/CovarianceNorm.lean": {
+      "original_sha256": "abea7e9f420e648200258c81fd8528a307aa6e7f0852209ed10adddf07d9c653",
+      "port_sha256": "1a0ad015705c71bb8e03f8299855ba92224b98942a9caa3c5c4feb5c86bb6513"
+    },
+    "RieszPoincare/Providers/TorusPair/CovarianceScalar.lean": {
+      "original_sha256": "d3b44abea9e006ebc952933304fa1eb4b81bf2fa9f917a2ab1ea9883958b54d9",
+      "port_sha256": "826e50b3bb3b7eab970087f787a20a9dbbb5f89b2d3231dc870787bf4755d7ed"
+    },
+    "RieszPoincare/Providers/TorusPair/ExponentT.lean": {
+      "original_sha256": "720879c98fdda1122410c56df796699ef93e6c61cb320631804e5f22cb2fc6f9",
+      "port_sha256": "8c770e79e7c8745e258c0991ec0a2393af325a9b5503aff1bac478817e1c104c"
+    },
+    "RieszPoincare/Providers/TorusPair/LatticeLimit.lean": {
+      "original_sha256": "ed7c32fc8e9e4d2aa37ffbe7874dd4b7535926f7128decf8c2f748e71df1b545",
+      "port_sha256": "c48668c58f8232b1c22dc1f34a3bb7616834f05d3cd707a5f06494857009b374"
+    },
+    "RieszPoincare/Providers/TorusPair/LatticeLimitPrep.lean": {
+      "original_sha256": "b99301a49f71d09d359bea0ee21bbd22d5d18d605b3d1dff2c79f70110bb5b83",
+      "port_sha256": "d3d7efadf508c93caaac66fd66415708d7274984ab6ba3aeeb9be49331f2dad0"
+    },
+    "RieszPoincare/Providers/TorusPair/LatticeTools.lean": {
+      "original_sha256": "552638c33da64275e45bf8738f068c6be9a06a88e868796738ffb64f0e83eaf5",
+      "port_sha256": "cc097ccb13f8784025d7b085bb71906052aae8ab6b35545ae44a389e20e060a9"
+    },
+    "RieszPoincare/Providers/TorusPair/PairIncrement.lean": {
+      "original_sha256": "28e5453a3ec3d282e373cd39975b31929376b6ec5e7b1bdcf3ce226b45917043",
+      "port_sha256": "268e4f4b37c6f1efcdcaf3a1b6f237b5d6bb3f29d50630cb9fda3c6fdb03a94d"
+    },
+    "RieszPoincare/Providers/TorusPair/PowerSums.lean": {
+      "original_sha256": "c4c335aa594ab347bd1ace17c48fdd945faa4dee1c19b793724830f15fd9ebcd",
+      "port_sha256": "23b620bd756e3f27d5685be15bad166c4c9e5470d6471b615108ce2bfc1ad5e1"
+    },
+    "RieszPoincare/Providers/TorusPair/QStructure.lean": {
+      "original_sha256": "27b56a66a32cae6fe7e0577d27e06bd0f8c1f566f3ba28c065523e51fb793acf",
+      "port_sha256": "ac2c9b24b8c0c31e7a3867cddd512cda6d2235f1fd8822aa28fd1cd4a9acbd6a"
+    },
+    "RieszPoincare/Providers/TorusPair/RegBackground.lean": {
+      "original_sha256": "cb02edce6be7686554715906d004950cb2684102e48e47f6887b9922c503af92",
+      "port_sha256": "41de6fe4f2a683119574a352ffcdbcb3ecb995f7aa17b887e36eb47ede7c326d"
+    },
+    "RieszPoincare/Providers/TorusPair/RegBounds.lean": {
+      "original_sha256": "dd8d4fd5b2c6ce1cf2694273408aeefd280b6409e387aa67d7db585b886c3462",
+      "port_sha256": "96381b64e0178667de4f5e58031f739c4fef9f43cba22b767b7965d87bae4a77"
+    },
+    "RieszPoincare/Providers/TorusPair/RegCommon.lean": {
+      "original_sha256": "7b9a5446c8a63f5a43f22fd0039416736ff397a85d088638d6c4b2dec361db12",
+      "port_sha256": "c59e78ddaeba892a04adcf1436089261521d136c257f28c90d2ca3ea1773b4dd"
+    },
+    "RieszPoincare/Providers/TorusPair/RegFamilySum.lean": {
+      "original_sha256": "d88a00989211dd4d1ef3bd813e2bb090fdce892183dc3d2a6b109d43651376fd",
+      "port_sha256": "3e8fafe2a01afc519918d36be78b4990acf6a6c01c71e31903ba7c285c9e6c17"
+    },
+    "RieszPoincare/Providers/TorusPair/RegMoment.lean": {
+      "original_sha256": "ff9f4dd0a610e4f78c33e01fafc203d24769d9dfc7fa95ea27acfe63352ff153",
+      "port_sha256": "3aa4e01a88176288f276e7894f221dc9385b7a50cb10f54ab3e8f8d97f8e2cae"
+    },
+    "RieszPoincare/Providers/TorusPair/RegMomentMain.lean": {
+      "original_sha256": "0738675bb23f6cbe0d3efaae062550774b2b6b86cfdde96c619b6284f423b092",
+      "port_sha256": "fbd909501605118e5733f7ab0f66c7d35edd494e9e8a44aa5eae0c3af8f78bf0"
+    },
+    "RieszPoincare/Providers/TorusPair/RegPairHessian.lean": {
+      "original_sha256": "73e1b31664912fcd898b177aed8b149b6582d671540e7ca94899ec36bcf98f9e",
+      "port_sha256": "752d8528d5b342a5ff8e63f4976f600a85e1319aead0cac5e8928f6aaca2c15d"
+    },
+    "RieszPoincare/Providers/TorusPair/RegScoreIBP.lean": {
+      "original_sha256": "9aa5d78acbd888010f5f4f83c9d2bd547a2a0fc4bbb20f45790b02c5135205bb",
+      "port_sha256": "b8d9c9fdf6b2edbddbadccd0d2a305ad5483d4d63540008dcf4c6ecff13a05a6"
+    },
+    "RieszPoincare/Providers/TorusPair/RegSecond.lean": {
+      "original_sha256": "0e04a4301ec30d7a4aebe12ca6a1e14933206c3031380eb49749b1018592c737",
+      "port_sha256": "13de3640adfe7a6d01ebb9736f5697695ffabb0039c694ffc00e5d3bbb958e58"
+    },
+    "RieszPoincare/Providers/TorusPair/RegTorusDist.lean": {
+      "original_sha256": "b947a4cae88ee341a11a1e5ad449a528511572c75e6c07c21d1cccaff31f45ae",
+      "port_sha256": "422d053ab3d91466ed3ce8dff08dbbbc852d4dd5d00762998b93ee74bb7efc74"
+    },
+    "RieszPoincare/Providers/TorusPair/Riemann.lean": {
+      "original_sha256": "7ac7792a470bc5bb242d344067dd58699cb0480da97faa797caeca2756af88de",
+      "port_sha256": "54c0d3d5e7976cd506dc4b27aa96995b6f5817e18f58e5bcf12e4c754080b259"
+    },
+    "RieszPoincare/Providers/TorusPair/ShearEnergy.lean": {
+      "original_sha256": "30aa1848653cb7700d286ea3b4206d8d42d1363bbea7f0cd81997118c4d54a83",
+      "port_sha256": "f76878f00c7421646a0cd950704c4142a4540e0713027181c611b755d613596f"
+    },
+    "RieszPoincare/Providers/TorusPair/ShearFamily.lean": {
+      "original_sha256": "5ed9b024189ab9d598e22b2ae59e41b5e899d650b989df2fa0050c9a15f5fb6b",
+      "port_sha256": "feadbe1cc56cd52b0b4b36e6177d8123f182b85f8da4d2de4cfca60efcd2390c"
+    },
+    "RieszPoincare/Providers/TorusPair/TContraction.lean": {
+      "original_sha256": "bd3090b76bf9bd6258f6f5abeac28bb301855bb6d9859ef2d558e26a27ffeb00",
+      "port_sha256": "c6f462c83287c0c80cd4b727f1711de58e1763365e014d297bb6e8accb00f686"
+    },
+    "RieszPoincare/Statements/cor_prescribed_torus_DRAFT.lean": {
+      "original_sha256": "fe86d34569d2f78e211ea1ae470154f1f2733c695221f1c772c4785ffc4ccd94",
+      "port_sha256": "d7bb86dc1e978269a639ab3c7fe6c16a6bc6c5a235d1ad9127b6230e98c152f4"
+    },
+    "RieszPoincare/Statements/pr_tag_torus_DRAFT.lean": {
+      "original_sha256": "646d847cbc405665ba25538b938c28b23f950478318a53fb68e4ccd6a61ae654",
+      "port_sha256": "13c527bf600ce8f148f8843ac381b81d5d5fe891fe024dd33e2fb50cf2ecbff2"
+    },
+    "RieszPoincare/Statements/th_pi_DRAFT.lean": {
+      "original_sha256": "116e147f70c5e56f43e6df096eb0f0c5dd4c23b13b8d97d3f08f9d79cf8176c9",
+      "port_sha256": "1ef9a678e89fd8b4e533dc05fb6174c505c238d4027c8080eb4a61f766e0f76a"
+    },
+    "RieszPoincare/Statements/th_planar_DRAFT.lean": {
+      "original_sha256": "ce1a84d08f0711f5a66e6d05b64cb353b60c689eb7aad4e67d506d969996600c",
+      "port_sha256": "86f0406a34ce91eed3fea594d0aadd0bf2da4b44715c074ba60f9cc6de3ef100"
+    },
+    "RieszPoincare/Statements/thm_scoreextension_DRAFT.lean": {
+      "original_sha256": "7866c315b254fcb3f27f2473ce9f4c9a3eae17a165d5c362b3329c661d2d95d1",
+      "port_sha256": "197e1feb9d43f1b6bb4c7f5396b7bf8f9d1140b343d12c0796503194aee5cdf1"
+    },
+    "RieszPoincare/Statements/torusModulatedLaw_agree_DRAFT.lean": {
+      "original_sha256": "7e665fdcb1b8e30d17d342bca8543bd68a727d49647aa2334c69c33a636b214b",
+      "port_sha256": "576aa1cba7fb49a46599d1e5d7dd07a3c1ac756440291f0a54d6ac00a42aa5ea"
+    },
+    "Tablet/BackgroundPairMean.lean": {
+      "original_sha256": "97216ff9f886662bcb2f3ace20c9fb48bf3da05897b8cb63c923c7243620755b",
+      "port_sha256": "81d9a6ed24f4b10a8fc24d7d1d98da8cd04911d5017e815ad6f2fc062bc725b8"
+    },
+    "Tablet/BackgroundPotential.lean": {
+      "original_sha256": "9035af17863f6793b5784aad83cc5fa6ea94fa6a6c7e2276c045a18216003d11",
+      "port_sha256": "d08a6c580da6d92ab85771823ce34781c251b8cb097caa19ec04540c25d9199d"
+    },
+    "Tablet/BoundedBackground.lean": {
+      "original_sha256": "535d3e16b7c3959139cf5310393cb8cd5836b71d842c0092f377fdcc3ce52a0c",
+      "port_sha256": "a180d1b4cec7baecb271732b07db01752158ee41c3c4829c59cee926a209af34"
+    },
+    "Tablet/CanonicalLaw.lean": {
+      "original_sha256": "b80275d61fbcf97fe1463416d947f518b7105d45322e5a9cbe7416008582ab1f",
+      "port_sha256": "fe4c4a9b903f6b29a7bf3429c079d44a1aff6140f58ef6da22c71641187036d9"
+    },
+    "Tablet/ClosedGradientEnergy.lean": {
+      "original_sha256": "36f50adba522726775f1bd16f4cfcc7e103868f12878dd2b153c99c69810993e",
+      "port_sha256": "43d07d59aa7adeab9470b002010b9b941246eba1cd1f11861a9f96a84d0d441e"
+    },
+    "Tablet/CollisionFreeCore.lean": {
+      "original_sha256": "4d7aed63889c54617bc7e1cf2ce212426a2d06f1d934632791344831753d1e49",
+      "port_sha256": "b629386a26309730c11270f257e422b7c9e2c7e12438695b9efc929a469fae8f"
+    },
+    "Tablet/CollisionSet.lean": {
+      "original_sha256": "e07dd035bfb079ab7ea4d4381fc58e2387d07bc8aad3dd7dafb423101f5aad41",
+      "port_sha256": "95a21201cb83bbfb849fd1395ebd45b1faf1eca3a22c2096e7251fd8854dc205"
+    },
+    "Tablet/Configuration.lean": {
+      "original_sha256": "a85badd27620e4406bca268d9039e224c3b7564a0439eb9872755d592efb25a2",
+      "port_sha256": "e306c6aa06ecd40ac5e83e5817604cd1fc88db96662d02aefd209f472e483204"
+    },
+    "Tablet/ConfigurationLift.lean": {
+      "original_sha256": "ea8e3c52ad16c357fa00d2aa6c835b08635489676465e2b6c6b410ca157d7d6c",
+      "port_sha256": "405be1d30871596acf5bbfd22e6b59888d827c6cf3e4e0eb527bb45e26952e67"
+    },
+    "Tablet/CoordinateGradient.lean": {
+      "original_sha256": "cd633ba2c429d6613c9e9357be42a6161def24cde91e449eed902ca828cf1b33",
+      "port_sha256": "8023d8926e2508d4a953b437d097afcbdc0e3902b56977ca13e198073a431dd2"
+    },
+    "Tablet/DominatedSmoothIntegral.lean": {
+      "original_sha256": "25540eed93adcd52846684204d83e4d98dd4c838cf5d1490d3692212b0e68fc5",
+      "port_sha256": "9322d30a3f8e54a8bc11c92b9cc80e50ed13c68294311084566c73e557a95814"
+    },
+    "Tablet/GibbsWeight.lean": {
+      "original_sha256": "d33f45870fd13de171ce22b6653986c1890d7ac0b7e8d7f9232f28c7ec39d21e",
+      "port_sha256": "8d2ee9c1b70e5aa4db598ea80f5a5e89dabf69d3fee40f8e671fb2b12001dd6f"
+    },
+    "Tablet/GradientGraphClosure.lean": {
+      "original_sha256": "bea4eff3b79792a6c8f5a2d8d8d8b52975307369b5f1a1434c54735ea261f053",
+      "port_sha256": "3bfe5215b03f2adc7e5b8823013f0236fa808b4e15364b23e65feef01128e623"
+    },
+    "Tablet/HeatKernel.lean": {
+      "original_sha256": "e5c96bade5242469400ddec24c60800b2c605d106f77191b0aa634cb0f5a018c",
+      "port_sha256": "2a1028eeb5562c91e5ab3ebbff84a4f247bf53e7d3fb5ce23e4a68a8e0c1a587"
+    },
+    "Tablet/HeatKernelFacts.lean": {
+      "original_sha256": "71cb43ac6241f60cbcd8d10dfa1570e7142bd2425d344b2ddb517ca40f48c1e4",
+      "port_sha256": "e79b4eed46acc3e0c500b12c2244ab4418644076004e15aa9fb327c9b8deccb0"
+    },
+    "Tablet/HeatOperatorBounds.lean": {
+      "original_sha256": "06537c901d8f1d6aeb253991d21eada41b396236c271bc177c49aa7e61258653",
+      "port_sha256": "2d70f226cf6d26eedf61f4332dca2c5f5b4850ba694f784e475ef20a1965fc23"
+    },
+    "Tablet/HeatSemigroup.lean": {
+      "original_sha256": "da4c4a09231a6b017919877dfcd657b318cb99ab93ea28cda79b2fea50c9cc48",
+      "port_sha256": "923b8bfa16eb0df382f8fec7116d8c1f0e8390a9d4cd110bf356758deb7667a3"
+    },
+    "Tablet/NormalizedTilt.lean": {
+      "original_sha256": "302b13f5855b917a1c6a4e4fde70bb2f3c5dba4370d49f4f10764dd376c41c9f",
+      "port_sha256": "fd3611747af4938548ff9addcc6c22d0819d8a1283b36d7916d583f9f9d3a9fb"
+    },
+    "Tablet/PairEnergy.lean": {
+      "original_sha256": "b141aeb945a8c266c9136830c09e34a2c542af44b487d69c38037a4570144016",
+      "port_sha256": "65e324cabc883ae767700f4c362deafdb847610fbde0a9fe40b5ffb1c1653cc7"
+    },
+    "Tablet/Preamble.lean": {
+      "original_sha256": "0b72d51742086b1edf32352abe2492f6669fca54b2e712efb95cd0a14d1d1469",
+      "port_sha256": "5731c9c6a552f3ca97f6d1a2da79d6fd786968c05130119773de8e407beb9161"
+    },
+    "Tablet/ProductDensity.lean": {
+      "original_sha256": "896cfb2a43cd9c07dd6cf01d478dc6acf249b2d09777aea39e34daac7c86bfd5",
+      "port_sha256": "68077195bec9d876e584d8738afb180d6913d1636e9c1474b6a8ff512372beaa"
+    },
+    "Tablet/RieszGaussianImageRemainder.lean": {
+      "original_sha256": "7f3a7b0dbf11175cddbd1420ffa14b86dd153feb81830ee9f1bb25ea47539952",
+      "port_sha256": "e0a6310003988eb4822616e62672a5d01fb91e98af4133d58867a049ab23e44d"
+    },
+    "Tablet/RieszHeatTail.lean": {
+      "original_sha256": "0e4503cfd7e55951fb45f2a205cb732ed027b61b0abf7bf3ccf0d262ad1ec1ad",
+      "port_sha256": "78a7b5fe329cc1cd70e0d524bcffc9d0501107b1c8c37035468cbbba0fc16add"
+    },
+    "Tablet/RieszKernel.lean": {
+      "original_sha256": "e01b99fe6cb4320279b9da1127426441c194f7294c95fd84731cc275113737e8",
+      "port_sha256": "564a0c3e138ece211cdafa48d22d14dd76892d4929eb20cc5bcc5338ade22042"
+    },
+    "Tablet/RieszL1Foundation.lean": {
+      "original_sha256": "c3035f0aa39cbf41a62bd7c7fedc96c00b2b5b52f696c9a058c9b6f8bed0105a",
+      "port_sha256": "f3e990709b48a7e1c9887f52920e4d4f218d9df21c7d45fadd991b04a408c4d7"
+    },
+    "Tablet/RieszZeroCutoffSmooth.lean": {
+      "original_sha256": "17ba8b4b3509fcc87d414b86f2882555f3649fe282b06a3ea6fb0cff9955c2ab",
+      "port_sha256": "ee376c37b146c2b697d8bc6d39a72dd80b4b76ca9275ddebe4d71c65a2d9d125"
+    },
+    "Tablet/SmoothCore.lean": {
+      "original_sha256": "63a4b65e2381c4436ebb0af86a0c93f45dd32ed9dc05ded79d0df20deefb719d",
+      "port_sha256": "5cba1c5c3e5501246ff1e1a51e5cdd9ff8ed262eddf2ddaaa1bba8a735a5c459"
+    },
+    "Tablet/TorusLift.lean": {
+      "original_sha256": "50e818bbb481a596d3799da2aa26b80ad4fbae23996b394f7cca667f7c411d78",
+      "port_sha256": "2697c50b4e049263bb300f7ce762e655744638b568eb8c3a622877acf7ed55b6"
+    },
+    "Tablet/TorusSmooth.lean": {
+      "original_sha256": "959462c2a88e63f29a7131f7621a95500be47ec145e3f7180229077efd646c49",
+      "port_sha256": "f152b810233190b3268c1ddebbc991290cb45ad872749a50888b25ed3e0c13c5"
+    }
+  },
+  "statement_closure": [
+    "Tablet/Preamble.lean",
+    "Tablet/Configuration.lean",
+    "Tablet/PairEnergy.lean",
+    "Tablet/ProductDensity.lean",
+    "Tablet/HeatKernel.lean",
+    "Tablet/RieszKernel.lean",
+    "Tablet/GibbsWeight.lean",
+    "Tablet/NormalizedTilt.lean",
+    "Tablet/CanonicalLaw.lean",
+    "Tablet/ConfigurationLift.lean",
+    "Tablet/SmoothCore.lean",
+    "Tablet/CoordinateGradient.lean",
+    "Tablet/BackgroundPotential.lean",
+    "Tablet/BackgroundPairMean.lean",
+    "RieszPoincare/Defs/torusProj.lean",
+    "RieszPoincare/Defs/TorusModulatedLaw.lean",
+    "RieszPoincare/Statements/cor_prescribed_torus_DRAFT.lean",
+    "RieszPoincare/Defs/torusRep.lean",
+    "RieszPoincare/Statements/pr_tag_torus_DRAFT.lean",
+    "RieszPoincare/Statements/th_pi_DRAFT.lean",
+    "RieszPoincare/Statements/th_planar_DRAFT.lean",
+    "RieszPoincare/Statements/thm_scoreextension_DRAFT.lean",
+    "RieszPoincare/Defs/torusEmpirical.lean",
+    "RieszPoincare/Defs/torusOffDiagPairing.lean",
+    "RieszPoincare/Defs/TorusModulatedEnergy.lean",
+    "RieszPoincare/Defs/TorusLiteralModulatedLaw.lean",
+    "RieszPoincare/Statements/torusModulatedLaw_agree_DRAFT.lean"
+  ],
+  "comparator_names": [
+    "RieszPoincareDraft.cor_prescribed_torus_DRAFT",
+    "RieszPoincareDraft.pr_tag_torus_DRAFT",
+    "RieszPoincareDraft.th_pi_DRAFT",
+    "RieszPoincareDraft.th_planar_DRAFT",
+    "RieszPoincareDraft.thm_scoreextension_DRAFT",
+    "RieszPoincareDraft.torusModulatedLaw_agree_DRAFT"
+  ],
+  "challenge_sha256": "637cdf06b84c1a22709ebff770ae7378215e6bd8875937f38d3412ab10542710"
+}

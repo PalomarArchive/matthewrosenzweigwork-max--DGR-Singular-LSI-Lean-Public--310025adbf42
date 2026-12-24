@@ -1,0 +1,110 @@
+version: v0.4
+project:
+  name: Uniform Poincaré inequalities for Riesz gases — periodic diffusive extension
+  description: This formalization establishes uniform Poincaré inequalities for labeled interacting Riesz particles
+    on the unit torus, with constants independent of the number of particles N≥2 and inverse temperature β in a
+    prescribed bounded nonnegative range. The principal estimates cover d≥2 and d−2<s<d, with positive kernel coefficient.
+    The separate bounded-profile result uses 0<s<1, with either a directional distributional bound or an integrable
+    modulus assumption. Other declarations treat the decomposition of the log density, tagged-particle transfer,
+    and agreement of the two definitions of the modulated Gibbs law.
+  authors:
+  - Matias Delgadino
+  - Rishabh Gvalani
+  - Matthew Rosenzweig
+  responsible_maintainers:
+  - Matthew Rosenzweig
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.PR
+  - math-ph
+  msc2020:
+  - 60K35
+  - 82B21
+  - 46E35
+sources:
+- title: 'Uniform Poincaré inequalities for Riesz gases: diffusive extension in Lean'
+  authors:
+  - Matias Delgadino
+  - Rishabh Gvalani
+  - Matthew Rosenzweig
+  id: https://github.com/matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public/tree/61f22c57f231fe22baafd8a807df45dd05dbe05f/Poincare/Diffusive/torus
+  type: other
+  relationship: adapts
+  note: This is the previously released proof development, whose exact statements and mathematical definitions are
+    reproduced in the standalone Challenge. The manuscript itself is not included in that release; manuscript correspondence
+    is not newly asserted.
+  license: Apache-2.0
+related_formalizations:
+- id: https://github.com/matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public/tree/933ab9a859aaa54a26246a4aeac1d92972c20c2d
+  relationship: builds-on
+  note: The copied Tablet modules carry forward definitions and proofs from the singular-Riesz functional inequalities
+    development. Exact copied-file origins and hashes are recorded in docs/TABLET-PROVENANCE.tsv.
+status:
+  scope: Exactly the six sealed periodic declarations in the December release, not the Euclidean model or an LSI
+    theorem. Core tests, exact dimension/exponent ranges, background regularity, quantifier order, temperature cap,
+    normalizations and the two law definitions are reproduced verbatim.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    prompting_notes: AI-assisted prior formalization and verification; exact model identities not recorded in the
+      public release.
+  - method: agent
+    framework: ChatGPT
+    prompting_notes: Prepared the standalone mathematical statement surface and packaging port of the released proofs;
+      no new mathematical proof supplied.
+  notes: The original theorem and definition source text is preserved; compatibility adjustments for the new required
+    Lean version are recorded separately. Actual proof replay remains a condition of this candidate release.
+fidelity:
+  divergences: The original statement headers and primitive definitions are copied without mathematical changes.
+    The prior release contains no manuscript. The historical DRAFT suffixes are retained as part of the proved identifiers.
+    No weakening, claim of improved exponent range, or new manuscript comparison is made. See docs/release/ERRATA-AND-DEVIATIONS.md.
+review:
+  status: agent-reviewed
+  notes: Original archived release checked all 936 module replays across the two packages, all 14 target statement/axiom/ABI
+    checks and native Lake Comparator against approved statements. Portable builds and standard-axiom probes passed.
+    Those receipts are for Lean 4.33.0, not this toolchain migration; new official verification is pending.
+alignment:
+  namespace: RieszPoincareDraft
+  statements:
+  - source: 'Prescribed-temperature periodic modulated Gibbs law: uniform Poincaré inequality'
+    lean: RieszPoincareDraft.cor_prescribed_torus_DRAFT
+    module: RieszPoincare.Statements.cor_prescribed_torus_DRAFT
+    status: proved
+    note: Exact source statement from the sealed original release; current candidate replay pending.
+  - source: Tagged-particle marginal comparison and transfer of the many-particle inequality to the reference law
+    lean: RieszPoincareDraft.pr_tag_torus_DRAFT
+    module: RieszPoincare.Statements.pr_tag_torus_DRAFT
+    status: proved
+    note: Exact source statement from the sealed original release; current candidate replay pending.
+  - source: Periodic uniform Poincaré inequality for the canonical Gibbs law under the semiconvex logarithmic background
+      hypothesis
+    lean: RieszPoincareDraft.th_pi_DRAFT
+    module: RieszPoincare.Statements.th_pi_DRAFT
+    status: proved
+    note: Exact source statement from the sealed original release; current candidate replay pending.
+  - source: Two sufficient directional or continuity hypotheses for bounded periodic profiles in the range 0 < s
+      < 1
+    lean: RieszPoincareDraft.th_planar_DRAFT
+    module: RieszPoincare.Statements.th_planar_DRAFT
+    status: proved
+    note: Exact source statement from the sealed original release; current candidate replay pending.
+  - source: Periodic uniform inequality with a three-term logarithmic background decomposition and distributional
+      or Hölder regularity
+    lean: RieszPoincareDraft.thm_scoreextension_DRAFT
+    module: RieszPoincare.Statements.thm_scoreextension_DRAFT
+    status: proved
+    note: Exact source statement from the sealed original release; current candidate replay pending.
+  - source: Agreement of the expanded and literal periodic modulated laws under Corollary 3.2(1)
+    lean: RieszPoincareDraft.torusModulatedLaw_agree_DRAFT
+    module: RieszPoincare.Statements.torusModulatedLaw_agree_DRAFT
+    status: proved
+    note: Exact source statement from the sealed original release; current candidate replay pending.
+acknowledgements: Lean and Mathlib contributors; Delgadino, Gvalani and Rosenzweig’s original singular-Riesz functional
+  inequalities development. See docs/release/SOURCE-ATTRIBUTION.md and docs/TABLET-PROVENANCE.tsv.
