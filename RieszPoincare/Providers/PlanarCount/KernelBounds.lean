@@ -49,7 +49,7 @@ theorem riesz_differentiableAt (d : ℕ) (s a : ℝ) (hsd : s < (d : ℝ)) :
 lemma abs_clm_single_le (L : (E d) →L[ℝ] ℝ) (k : Fin d) :
     |L (EuclideanSpace.single k (1 : ℝ))| ≤ ‖L‖ := by
   have := L.le_opNorm (EuclideanSpace.single k (1 : ℝ))
-  rw [EuclideanSpace.norm_single, norm_one, mul_one, Real.norm_eq_abs] at this
+  rw [PiLp.norm_single, norm_one, mul_one, Real.norm_eq_abs] at this
   exact this
 
 /-- Far from the origin (`|x̃| ≥ 1/2`) the kernel gradient is bounded. -/

@@ -43,7 +43,7 @@ lemma freqVec_high_ne_zero {R : ℝ} (hR : 1 ≤ R) (k : HighFreq d R) : freqVec
 lemma norm_projPerp_single_le (k : E d) (a : Fin d) :
     ‖projPerp k (EuclideanSpace.single a (1 : ℝ))‖ ≤ 1 := by
   refine ((projPerp k).le_opNorm _).trans ?_
-  rw [EuclideanSpace.norm_single, norm_one, mul_one]
+  rw [PiLp.norm_single, norm_one, mul_one]
   exact norm_projPerp_le _
 
 lemma abs_bilin_projPerp_le (B : (E d) →L[ℝ] (E d) →L[ℝ] ℝ) {M : ℝ}

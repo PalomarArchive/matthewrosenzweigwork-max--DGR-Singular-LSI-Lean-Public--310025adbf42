@@ -303,7 +303,7 @@ theorem t_contraction (hd : 2 ≤ d) {s t a : ℝ} (hs : (d : ℝ) - 2 < s) (hsd
       rw [← e2, ← Real.norm_eq_abs]
       refine ((iteratedFDeriv ℝ 2 R' z).le_opNorm _).trans ?_
       simp only [Fin.prod_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one,
-        EuclideanSpace.norm_single, norm_one, mul_one]
+        PiLp.norm_single, norm_one, mul_one]
       exact hK3
     -- main term
     set e : E d := r⁻¹ • z

@@ -645,7 +645,9 @@
     },
     "RieszPoincare/Providers/PlanarCount/KernelBounds.lean": {
       "original_sha256": "e3c071ddbf8ebb5284127741cdf5d6bb35e5973ce054c10b1f95b8c2b04d332d",
-      "port_sha256": "49a91a754513207bbf19cdd05070d8ab44c317e0c1e84f0f891bd1f3f433e654"
+      "port_sha256": "fecf63aa6b18f5f0328ab4d8814d779aef0c8c9f12adb61fed3f9bfac89804a4",
+      "before_preflight_r4_sha256": "49a91a754513207bbf19cdd05070d8ab44c317e0c1e84f0f891bd1f3f433e654",
+      "preflight_r4_compatibility_repair": true
     },
     "RieszPoincare/Providers/PlanarCount/LineCalc.lean": {
       "original_sha256": "0dc0dcdffb1b1f48cc4e20c51442492f166c84b89eb834db454dff890fffac8a",
@@ -1073,7 +1075,9 @@
     },
     "RieszPoincare/Providers/SmoothCase/MPCloseCut/Quad.lean": {
       "original_sha256": "7d7c0d5b4c9ea12b28ed71a048f7586533a37abbc6925fd8c00da0810bebbe85",
-      "port_sha256": "f079ae80143527e2eed2b097fed7a2be0078c086f44c98fc43035c924ee9f65b"
+      "port_sha256": "ea3fc098fae4571280edeeb8b8f59c300fbcadce8e4702d7c28bfba4be334d06",
+      "before_preflight_r4_sha256": "f079ae80143527e2eed2b097fed7a2be0078c086f44c98fc43035c924ee9f65b",
+      "preflight_r4_compatibility_repair": true
     },
     "RieszPoincare/Providers/SmoothCase/MPRewrite/Family.lean": {
       "original_sha256": "f9f9537d769fe2dab7a258e4b900760c4d130d9ce64e74246a5beff71b3a36e6",
@@ -1279,7 +1283,9 @@
     },
     "RieszPoincare/Providers/SmoothCase/MidFreq/Field.lean": {
       "original_sha256": "d1803d3967445a1ec3696c6a6037b70e767898fcf5efa0f4a32ae6035ba7c462",
-      "port_sha256": "934b1137ad60e69ce466fba5b7edcf2c578c3d989a612ad80549872dfe0951e2"
+      "port_sha256": "55a1485154026c24c9b7aac8aa28a397d49aa86291e92e6ad2cbf83744daa98a",
+      "before_preflight_r4_sha256": "934b1137ad60e69ce466fba5b7edcf2c578c3d989a612ad80549872dfe0951e2",
+      "preflight_r4_compatibility_repair": true
     },
     "RieszPoincare/Providers/SmoothCase/MidFreq/Main.lean": {
       "original_sha256": "1a5320343183aab9caaf513c487992f31ccce3894f508e1a2b8093a1c44d63e0",
@@ -1287,7 +1293,9 @@
     },
     "RieszPoincare/Providers/SmoothCase/MidFreq/Potential.lean": {
       "original_sha256": "cb3611835e2d03dd36310d34582dc9c30c55dc5ac74f6e95f2a97b7645350905",
-      "port_sha256": "5e8dc8fb9f330fc22ceef9113125b7d9e4fbf27b672c63e2407ab6f67f556d57"
+      "port_sha256": "d3042c32437eb2eee06bb53d32271b04ab6ab30a51dfd11b952265231142dc78",
+      "before_preflight_r4_sha256": "5e8dc8fb9f330fc22ceef9113125b7d9e4fbf27b672c63e2407ab6f67f556d57",
+      "preflight_r4_compatibility_repair": true
     },
     "RieszPoincare/Providers/SmoothCase/MidPoint/Assembly.lean": {
       "original_sha256": "3634fdd3cac044c61b5ea083c32a6e378740933219a9991e97fde58007be4dee",
@@ -1653,7 +1661,9 @@
     },
     "RieszPoincare/Providers/TorusPair/TContraction.lean": {
       "original_sha256": "bd3090b76bf9bd6258f6f5abeac28bb301855bb6d9859ef2d558e26a27ffeb00",
-      "port_sha256": "c6f462c83287c0c80cd4b727f1711de58e1763365e014d297bb6e8accb00f686"
+      "port_sha256": "4d826809beeb75bdf51f64e148efbb53d1a1ef4add486336c4ca13ecd2a46ae7",
+      "before_preflight_r4_sha256": "c6f462c83287c0c80cd4b727f1711de58e1763365e014d297bb6e8accb00f686",
+      "preflight_r4_compatibility_repair": true
     },
     "RieszPoincare/Statements/cor_prescribed_torus_DRAFT.lean": {
       "original_sha256": "fe86d34569d2f78e211ea1ae470154f1f2733c695221f1c772c4785ffc4ccd94",
@@ -1907,6 +1917,18 @@
     "failed_run": "51634507358",
     "changed_files": [
       "RieszPoincare/Providers/TorusIBP/Flat.lean"
+    ],
+    "status": "compatibility repair pending exact-commit proof-bearing preflight",
+    "math_scope": "No target theorem statement or physical definition changed."
+  },
+  "preflight_r4": {
+    "failed_run": "51638129833",
+    "changed_files": [
+      "RieszPoincare/Providers/PlanarCount/KernelBounds.lean",
+      "RieszPoincare/Providers/SmoothCase/MPCloseCut/Quad.lean",
+      "RieszPoincare/Providers/SmoothCase/MidFreq/Field.lean",
+      "RieszPoincare/Providers/SmoothCase/MidFreq/Potential.lean",
+      "RieszPoincare/Providers/TorusPair/TContraction.lean"
     ],
     "status": "compatibility repair pending exact-commit proof-bearing preflight",
     "math_scope": "No target theorem statement or physical definition changed."

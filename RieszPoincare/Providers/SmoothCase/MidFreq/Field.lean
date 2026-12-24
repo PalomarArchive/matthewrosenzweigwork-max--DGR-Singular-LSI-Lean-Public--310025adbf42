@@ -116,7 +116,7 @@ lemma inner_freqVec_wv {R : ℝ} (hR : 1 ≤ R) (v : LocIdx d R) : ⟪freqVec v.
 lemma norm_wv_le {R : ℝ} (v : LocIdx d R) : ‖wv v‖ ≤ 1 := by
   unfold wv
   refine ((projPerp (freqVec v.1.1)).le_opNorm _).trans ?_
-  rw [EuclideanSpace.norm_single, norm_one, mul_one]
+  rw [PiLp.norm_single, norm_one, mul_one]
   exact norm_projPerp_le _
 
 lemma abs_phiL_le (j : ℕ) (c : UnitAddTorus (Fin d)) (ξ : ℝ) {R : ℝ} (v : LocIdx d R)

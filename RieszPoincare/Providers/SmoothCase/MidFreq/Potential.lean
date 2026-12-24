@@ -94,7 +94,7 @@ lemma abs_bilin_le_of_entries (B : (E d) →L[ℝ] (E d) →L[ℝ] ℝ) {M : ℝ
     |B u u| ≤ (d : ℝ) ^ 2 * M * ‖u‖ ^ 2 := by
   have hu : ∀ a : Fin d, |⟪EuclideanSpace.single a (1 : ℝ), u⟫| ≤ ‖u‖ := fun a => by
     refine (abs_real_inner_le_norm _ _).trans ?_
-    rw [EuclideanSpace.norm_single, norm_one, one_mul]
+    rw [PiLp.norm_single, norm_one, one_mul]
   rw [bilin_expand_left]
   have e : ∀ a : Fin d, B (EuclideanSpace.single a 1) u = ∑ b, ⟪EuclideanSpace.single b (1 : ℝ), u⟫ *
       B (EuclideanSpace.single a 1) (EuclideanSpace.single b 1) := fun a => bilin_expand_right B _ u
