@@ -21,8 +21,9 @@ classification:
   - math.PR
   - math.AP
   msc2020:
-  - 60E15
-  - 82B05
+  - "60E15"
+  - "82B05"
+  - "82B21"
 sources:
 - title: Uniform logarithmic Sobolev inequalities for periodic gases with measurable reference densities
   authors:
