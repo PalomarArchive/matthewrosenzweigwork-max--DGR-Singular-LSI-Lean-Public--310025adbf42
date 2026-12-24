@@ -43,8 +43,9 @@ After successful official preflight of an immutable public commit in an
 isolated repository, submit `comparator.json` at
 https://submit.palomar-registry.org with that commit. The repository's
 `formalization.yaml` describes the entire 11-export submission.
-The original proof code is unchanged; the candidate wrappers are
-separate.
+The original proof code is preserved except for the one Mathlib API
+compatibility adjustment described in [the port record](docs/LEAN-4.35-PORT.md).
+The candidate wrappers are separate.
 
 ## License
 

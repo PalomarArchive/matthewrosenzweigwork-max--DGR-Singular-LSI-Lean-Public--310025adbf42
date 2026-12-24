@@ -4,9 +4,22 @@ import re, json, csv, hashlib
 root=Path(__file__).resolve().parents[1]
 frozen=root/"UniformLSI/Frozen"
 ledger=list(csv.DictReader((root/"docs/MODULE-PROVENANCE.tsv").open(),delimiter="\t"))
+# The historical ledger records the exact 4.34.1 export. One explicit
+# Mathlib 4.35.0 API adaptation is recorded separately, with both hashes.
+port = {
+    "UniformLSI/Lib/Mobile/ChartQuadEx.lean": (
+        "5c427fe280efe822db1cd4ce6244bcf08f9dc2315e9a2c5c8ec267be649682db",
+        "80a2b47a87822fc591135af112065e2fe74dc18f83bc83a30b1cb22f2cd96406",
+    ),
+}
 for row in ledger:
     p=root/row["path"]
-    assert hashlib.sha256(p.read_bytes()).hexdigest()==row["export_sha256"],p
+    expected = row["export_sha256"]
+    if row["path"] in port:
+        original, repaired = port[row["path"]]
+        assert original == expected, p
+        expected = repaired
+    assert hashlib.sha256(p.read_bytes()).hexdigest() == expected, p
 assert len(ledger)==381
 rows=list(csv.DictReader((root/"docs/DECLARATION-PRESERVATION.tsv").open(),delimiter="\t"))
 defs={Path(r["module_file"]).stem for r in rows if r["kind"]=="definition"}
@@ -52,5 +65,5 @@ imports="".join("public import "+r["module_file"].replace("/",".").removesuffix(
 (root/"ULSISolution.lean").write_text(header+imports+context+definitions+"\n\n".join(solution)+end)
 names=[r["declaration"].replace("UniformLSI.","PalomarUniformLSI.",1) for r in theorem_rows]
 (root/"comparator.json").write_text(json.dumps(dict(challenge_module="ULSIChallenge",solution_module="ULSISolution",theorem_names=names,definition_names=[],permitted_axioms=["propext","Quot.sound","Classical.choice"]),indent=2)+"\n")
-print(f"Preserved {len(ledger)} source digests; emitted {len(defs)} definitions, {len(names)} theorems.")
+print(f"Verified {len(ledger)} source digests (one recorded 4.35 compatibility patch); emitted {len(defs)} definitions, {len(names)} theorems.")
 print("Challenge size:",len((root/"ULSIChallenge.lean").read_text().splitlines()),(root/"ULSIChallenge.lean").stat().st_size)

@@ -288,7 +288,7 @@ theorem exists_chartQuad (d : ℕ) : ∃ Cb : ℝ, 1 ≤ Cb ∧ ∃ b : Torus d 
     have : (bQ d ∘ liftTorus) = fun y : Fin d → ℝ => ∑ j, kprof (y j) := rfl
     unfold IsSmoothTorus
     rw [this]
-    exact ContDiff.sum fun j _ => contDiff_kprof.comp (contDiff_apply ℝ ℝ j)
+    exact ContDiff.sum fun j _ => contDiff_kprof.comp (contDiff_apply ℝ (fun _ : Fin d => ℝ) j)
   · -- comparable
     intro x
     have hsq : torusDist x ^ 2 = ∑ j, ‖x j‖ ^ 2 := by

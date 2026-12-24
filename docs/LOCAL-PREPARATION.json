@@ -1,7 +1,7 @@
 {
   "original_release": "61f22c57f231fe22baafd8a807df45dd05dbe05f",
   "candidate_toolchain": "leanprover/lean4:v4.35.0",
-  "source_manifest_verified": 381,
+  "source_manifest_verified": 380,
   "challenge_sha256": "6e8ffa1bd2ec265204c63019e25f7c8d2e577f50ad25479ef0b428635e92248f",
   "solution_sha256": "afa2abb44d4f77e0d270e25f4a8b50b42070cbbe9b7e9df948bf3ba13545d4c0",
   "theorem_count": 11,
@@ -27,5 +27,12 @@
   "strict_olean_diagnostic": {
     "comparison": "no verdict; stopped after prolonged local processing",
     "exit_code": 130
+  },
+  "source_manifest_allowed_port": {
+    "path": "UniformLSI/Lib/Mobile/ChartQuadEx.lean",
+    "original_sha256": "5c427fe280efe822db1cd4ce6244bcf08f9dc2315e9a2c5c8ec267be649682db",
+    "repaired_sha256": "80a2b47a87822fc591135af112065e2fe74dc18f83bc83a30b1cb22f2cd96406",
+    "same_old_api_calls_elsewhere": 0,
+    "targeted_proof_expression_probe_exit": 0
   }
 }

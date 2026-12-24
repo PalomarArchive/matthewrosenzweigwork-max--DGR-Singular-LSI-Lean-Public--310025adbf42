@@ -5,13 +5,14 @@ https://github.com/matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public/tree/6
 
 This standalone candidate isolates the newer complete periodic uniform LSI
 source, not the October snapshot or the separate whole-space Poincaré library.
-The original 381 library source files match the published export SHA-256
-ledger. All 20 public frozen definition bodies and 11 theorem signatures
+The original 381 library source files were initially matched to the
+published export SHA-256 ledger. One module now has the precisely recorded
+Lean 4.35 compatibility patch in [the port record](LEAN-4.35-PORT.md). All 20 public frozen definition bodies and 11 theorem signatures
 are reproduced in `PalomarUniformLSI`. Challenge imports only canonical Mathlib modules; its
 11 intentionally unproved theorem declarations have the exact statements.
 Solution imports the original frozen proofs, repeats the definition and
 statement surfaces, and applies the existing source declarations.
-No mathematical proof body is rewritten. There are no admitted proofs in
+The single API adjustment does not alter a statement or mathematical argument. There are no admitted proofs in
 the candidate Solution.
 
 The original version used Lean 4.34.1 and its pinned Mathlib, and the
