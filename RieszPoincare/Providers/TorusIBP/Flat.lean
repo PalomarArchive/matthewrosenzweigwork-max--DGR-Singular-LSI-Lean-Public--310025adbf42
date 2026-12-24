@@ -4,6 +4,7 @@ public import RieszPoincare.Providers.TorusCrs.PeriodicRieszLocalExpansion
 public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+public import Mathlib.Analysis.Calculus.FDeriv.Extend
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 
 @[expose] public section

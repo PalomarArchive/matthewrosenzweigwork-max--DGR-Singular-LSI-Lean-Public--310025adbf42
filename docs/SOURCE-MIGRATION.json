@@ -1459,7 +1459,9 @@
     },
     "RieszPoincare/Providers/TorusIBP/Flat.lean": {
       "original_sha256": "45002651306312506db60695ae7a8807431713dd922b17854e60906d0f3e76a6",
-      "port_sha256": "8b9dfe300627ef66eb110de0e1dc0e0c2bf24dab89e9ca94cb5a6a9b976f4f86"
+      "port_sha256": "cc911137a27a7215b2a53d25e1ea3f4a41c0cc2c941a5cb6d0cb82b09b534968",
+      "before_preflight_r3_sha256": "8b9dfe300627ef66eb110de0e1dc0e0c2bf24dab89e9ca94cb5a6a9b976f4f86",
+      "preflight_r3_compatibility_repair": true
     },
     "RieszPoincare/Providers/TorusIBP/Periodic.lean": {
       "original_sha256": "b3b2fa474102eda4b24953ae604eeac057764a081fe3576bd1a160d49ded5b73",
@@ -1897,6 +1899,14 @@
       "RieszPoincare/Providers/TorusCrs/FarImages.lean",
       "RieszPoincare/Providers/TorusPair/RegBounds.lean",
       "RieszPoincare/Providers/TorusPair/RegTorusDist.lean"
+    ],
+    "status": "compatibility repair pending exact-commit proof-bearing preflight",
+    "math_scope": "No target theorem statement or physical definition changed."
+  },
+  "preflight_r3": {
+    "failed_run": "51634507358",
+    "changed_files": [
+      "RieszPoincare/Providers/TorusIBP/Flat.lean"
     ],
     "status": "compatibility repair pending exact-commit proof-bearing preflight",
     "math_scope": "No target theorem statement or physical definition changed."
