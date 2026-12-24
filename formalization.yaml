@@ -19,9 +19,10 @@ classification:
   - math.PR
   - math-ph
   msc2020:
-  - 60K35
-  - 82B21
-  - 46E35
+  - "60E15"
+  - "82B21"
+  - "46E35"
+  - "60K35"
 sources:
 - title: 'Uniform Poincaré inequalities for Riesz gases: diffusive extension in Lean'
   authors:
