@@ -116,6 +116,8 @@ noncomputable def hessPairHom (B : (E d) →L[ℝ] (E d) →L[ℝ] ℝ) :
     simp only [hessPair, ContinuousLinearMap.add_apply, inner_add_right, add_mul,
       ← Finset.sum_add_distrib]
 
+set_option maxHeartbeats 1000000 in
+set_option synthInstance.maxHeartbeats 200000 in
 lemma hasSum_hessPair_covTerm (hd : 2 ≤ d) {ξ : ℝ} (hξ0 : 0 < ξ) (hξ2 : ξ < 2) (z : E d)
     (B : (E d) →L[ℝ] (E d) →L[ℝ] ℝ) :
     HasSum (fun k => hessPair (covTerm (rieszWeight d ξ) z k) B)

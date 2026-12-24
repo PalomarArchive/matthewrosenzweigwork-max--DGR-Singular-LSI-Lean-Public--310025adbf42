@@ -226,6 +226,8 @@ lemma continuous_hessPair (B : (E d) →L[ℝ] (E d) →L[ℝ] ℝ) :
     (EuclideanSpace.single j (1 : ℝ))).continuous)).mul continuous_const
 
 /-- **Frequency limit** (pointwise): `S^{K_n}_w(z) : B → S_w(z) : B`. -/
+set_option maxHeartbeats 1000000 in
+set_option synthInstance.maxHeartbeats 200000 in
 theorem tendsto_hessPair_freqCut (hd : 2 ≤ d) {ξ : ℝ} (hξ0 : 0 < ξ) (hξ2 : ξ < 2) (z : E d)
     (B : (E d) →L[ℝ] (E d) →L[ℝ] ℝ) :
     Tendsto (fun n => hessPair (covSK (rieszWeight d ξ) (freqCut d n) z) B) atTop

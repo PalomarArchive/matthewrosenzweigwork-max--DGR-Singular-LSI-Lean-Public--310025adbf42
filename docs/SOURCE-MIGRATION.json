@@ -1067,7 +1067,9 @@
     },
     "RieszPoincare/Providers/SmoothCase/MPCloseCut/Family.lean": {
       "original_sha256": "3ca34164ede04441bb371d71e4e2337f284350c90c1c7b417e6f868c49f777bf",
-      "port_sha256": "9d64df6e0374e3d48be5ef1758e234ebc48066c1174406e3ef6111776a617264"
+      "port_sha256": "39233522114d1eec28356eca398ce85e9fd4a0f522d1888c4287643d542b6d73",
+      "before_preflight_r5_sha256": "9d64df6e0374e3d48be5ef1758e234ebc48066c1174406e3ef6111776a617264",
+      "preflight_r5_compatibility_repair": true
     },
     "RieszPoincare/Providers/SmoothCase/MPCloseCut/Profile.lean": {
       "original_sha256": "1c356828174ba2f8fbfbdb2ae695a30ef2008ad070e56d0847037372dd68b3c5",
@@ -1605,11 +1607,13 @@
     },
     "RieszPoincare/Providers/TorusPair/RegBounds.lean": {
       "original_sha256": "dd8d4fd5b2c6ce1cf2694273408aeefd280b6409e387aa67d7db585b886c3462",
-      "port_sha256": "997623af1e28d88ef0d2c515a172a6eacd6175fe5804c6bb2ea989681908945a",
+      "port_sha256": "4e3eec0aa7fbda995a242fdc49b3aa4d17b68393a7bc45979f25ae9d412dcbf5",
       "before_preflight_r1_sha256": "96381b64e0178667de4f5e58031f739c4fef9f43cba22b767b7965d87bae4a77",
       "preflight_r1_compatibility_repair": true,
       "before_preflight_r2_sha256": "97e39472978b229811169830849adacf1a2ba56770d9614ec3783af724eb9e3d",
-      "preflight_r2_compatibility_repair": true
+      "preflight_r2_compatibility_repair": true,
+      "before_preflight_r5_sha256": "997623af1e28d88ef0d2c515a172a6eacd6175fe5804c6bb2ea989681908945a",
+      "preflight_r5_compatibility_repair": true
     },
     "RieszPoincare/Providers/TorusPair/RegCommon.lean": {
       "original_sha256": "7b9a5446c8a63f5a43f22fd0039416736ff397a85d088638d6c4b2dec361db12",
@@ -1929,6 +1933,15 @@
       "RieszPoincare/Providers/SmoothCase/MidFreq/Field.lean",
       "RieszPoincare/Providers/SmoothCase/MidFreq/Potential.lean",
       "RieszPoincare/Providers/TorusPair/TContraction.lean"
+    ],
+    "status": "compatibility repair pending exact-commit proof-bearing preflight",
+    "math_scope": "No target theorem statement or physical definition changed."
+  },
+  "preflight_r5": {
+    "failed_run": "51641216697",
+    "changed_files": [
+      "RieszPoincare/Providers/SmoothCase/MPCloseCut/Family.lean",
+      "RieszPoincare/Providers/TorusPair/RegBounds.lean"
     ],
     "status": "compatibility repair pending exact-commit proof-bearing preflight",
     "math_scope": "No target theorem statement or physical definition changed."
