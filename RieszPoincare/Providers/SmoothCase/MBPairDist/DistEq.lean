@@ -44,7 +44,7 @@ theorem integral_norm_le_L2 (w : Lp (E d) 2 m) : ∫ x, ‖w x‖ ∂m ≤ ‖w�
     simpa using this
   have hne : eLpNorm w 2 m ≠ (⊤ : ℝ≥0∞) := Lp.eLpNorm_ne_top w
   rw [Lp.norm_def, integral_norm_eq_lintegral_enorm (Lp.aestronglyMeasurable w),
-    ← eLpNorm_one_eq_lintegral_enorm]
+    ← eLpNorm_one_eq_lintegral_enorm (Lp.aestronglyMeasurable w)]
   exact ENNReal.toReal_mono hne h1
 
 theorem integrable_norm_L2 (w : Lp (E d) 2 m) : Integrable (fun x => ‖w x‖) m :=
@@ -267,7 +267,7 @@ theorem distributionalEq : DistributionalEqStmt := by
   obtain ⟨hρm, hρ0, hρe⟩ := id hρ
   have hρint : Integrable ρ := hρ2.integrable one_le_two
   have hP := fun (v : UnitAddTorus (Fin d) → E d) (hv : SmoothField v) =>
-    integrable_pairing_density hρm hρ0 hG2.1 hρG hv
+    integrable_pairing_density hρm hρ0 hG2.aestronglyMeasurable hρG hv
   let Λ : smoothFields d →ₗ[ℝ] ℝ :=
     { toFun := fun v => β * (∫ x, ⟪(v : _ → E d) x, G x⟫ * ρ x) -
         ∫ x, torusDiv (v : _ → E d) x ∂μ.toMeasure
@@ -307,7 +307,7 @@ theorem distributionalEq : DistributionalEqStmt := by
           exact mul_le_mul_of_nonneg_right (hFb x) (hρ0 x))
     have h2 : Integrable (fun x => ρ x • (β • G x)) :=
       Integrable.mono' (hρG.const_mul |β|) (hρm.aestronglyMeasurable.smul
-        (hG2.1.const_smul β)) (Eventually.of_forall fun x => by
+        (hG2.aestronglyMeasurable.const_smul β)) (Eventually.of_forall fun x => by
           rw [norm_smul, norm_smul, Real.norm_of_nonneg (hρ0 x), Real.norm_eq_abs]
           exact le_of_eq (by ring))
     refine (h1.sub h2).congr (Eventually.of_forall fun x => ?_)

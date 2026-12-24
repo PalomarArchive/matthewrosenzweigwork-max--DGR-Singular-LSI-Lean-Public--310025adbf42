@@ -68,10 +68,9 @@ lemma exists_subseq_ae {X : Type*} [NormedAddCommGroup X] {f : ℕ → UnitAddTo
     (h : Tendsto (fun n => ∫ t, ‖f n t - g t‖) atTop (𝓝 0)) :
     ∃ ns : ℕ → ℕ, StrictMono ns ∧ ∀ᵐ t, Tendsto (fun i => f (ns i) t) atTop (𝓝 (g t)) := by
   refine TendstoInMeasure.exists_seq_tendsto_ae ?_
-  refine tendstoInMeasure_of_tendsto_eLpNorm one_ne_zero (fun n => (hf n).aestronglyMeasurable)
-    hg.aestronglyMeasurable ?_
+  refine tendstoInMeasure_of_tendsto_eLpNorm one_ne_zero ?_
   have e : ∀ n, eLpNorm (f n - g) 1 volume = ENNReal.ofReal (∫ t, ‖f n t - g t‖) := fun n => by
-    rw [eLpNorm_one_eq_lintegral_enorm, ← ofReal_integral_norm_eq_lintegral_enorm
+    rw [eLpNorm_one_eq_lintegral_enorm ((hf n).sub hg).aestronglyMeasurable, ← ofReal_integral_norm_eq_lintegral_enorm
       ((hf n).sub hg)]
     rfl
   simp_rw [e]

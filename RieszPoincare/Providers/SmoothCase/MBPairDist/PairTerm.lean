@@ -286,9 +286,9 @@ theorem pairInt_eq_twice (hd : 2 ≤ d) (hs : (d : ℝ) - 2 < s) (hsd : s < (d :
 /-- **`eq:macrobnd#pair-term-identification`** (L789–L799). -/
 theorem pairTermId : PairTermIdStmt := by
   intro d hd s a hs hsd ha μ ρ G hρ hρ2 hU hG2 hW v hv
-  set G' := hG2.1.mk G
-  have hGe : G =ᵐ[volume] G' := hG2.1.ae_eq_mk
-  have hG'm : StronglyMeasurable G' := hG2.1.stronglyMeasurable_mk
+  set G' := hG2.aestronglyMeasurable.mk G
+  have hGe : G =ᵐ[volume] G' := hG2.aestronglyMeasurable.ae_eq_mk
+  have hG'm : StronglyMeasurable G' := hG2.aestronglyMeasurable.stronglyMeasurable_mk
   have hG'2 : MemLp G' 2 := hG2.ae_eq hGe
   have hW' : HasWeakGrad (BackgroundPotential (RieszKernel d s a 0) ρ) G' := by
     refine ⟨hW.1, hW.2.1.congr hGe, fun w hw => ?_⟩

@@ -51,7 +51,7 @@ theorem log_add_L2_bound {ρ : UnitAddTorus (Fin d) → ℝ} {b : UnitAddTorus (
   haveI := torus_volume_isProbability d
   have hρi : Integrable ρ := hρ2.integrable one_le_two
   have hbn2 : Integrable fun x => ‖b x‖ ^ 2 :=
-    (memLp_two_iff_integrable_sq hb2.norm.1).1 hb2.norm
+    (memLp_two_iff_integrable_sq hb2.norm.aestronglyMeasurable).1 hb2.norm
   set A := (4 * π ^ 2)⁻¹ * ∫ x, ‖b x‖ ^ 2 with hA
   have hA0 : 0 ≤ A := mul_nonneg (by positivity) (integral_nonneg fun _ => by positivity)
   set Eh : Set (UnitAddTorus (Fin d)) := {x | (1 / 2 : ℝ) ≤ ρ x} with hEh
@@ -104,9 +104,9 @@ theorem log_add_L2_bound {ρ : UnitAddTorus (Fin d) → ℝ} {b : UnitAddTorus (
       (ae_of_all _ fun x => pow_le_pow_left₀ (norm_nonneg _) (hwb x) 2)
   set m := ∫ y, u y with hm
   have hui : Integrable u := hu2.integrable one_le_two
-  have hu2i : Integrable fun x => u x ^ 2 := (memLp_two_iff_integrable_sq hu2.1).1 hu2
+  have hu2i : Integrable fun x => u x ^ 2 := (memLp_two_iff_integrable_sq hu2.aestronglyMeasurable).1 hu2
   have hd2 : MemLp (fun x => u x - m) 2 := hu2.sub (memLp_const m)
-  have hd2i : Integrable fun x => (u x - m) ^ 2 := (memLp_two_iff_integrable_sq hd2.1).1 hd2
+  have hd2i : Integrable fun x => (u x - m) ^ 2 := (memLp_two_iff_integrable_sq hd2.aestronglyMeasurable).1 hd2
   have hmup : m ≤ 1 := by
     refine (integral_mono hui hρi fun x => ?_).trans hρ1.le
     have := Real.log_le_sub_one_of_pos (show 0 < ρ x + δ by linarith [hρ0 x])
@@ -189,7 +189,7 @@ theorem logDensityH1 : LogDensityH1Stmt := by
           rw [this, zero_add, hδ, Real.log_exp, neg_sq]
         · rw [Set.indicator_of_notMem hx]; positivity
       have hle := integral_mono ((integrable_const _).indicator hZm)
-        ((memLp_two_iff_integrable_sq hm2.1).1 hm2) hind
+        ((memLp_two_iff_integrable_sq hm2.aestronglyMeasurable).1 hm2) hind
       rw [integral_indicator_const _ hZm, smul_eq_mul] at hle
       have h1 : K < volume.real Z * R := by
         rw [hR, mul_add, mul_one, mul_div_cancel₀ K hz.ne']; linarith
@@ -224,7 +224,7 @@ theorem logDensityH1 : LogDensityH1Stmt := by
       _ ≤ ENNReal.ofReal K := by
           refine Filter.liminf_le_of_frequently_le' (Frequently.of_forall fun n => ?_)
           obtain ⟨hm2, hKn⟩ := hK _ (hδn0 n) (hδn1 n)
-          rw [← ofReal_integral_eq_lintegral_ofReal ((memLp_two_iff_integrable_sq hm2.1).1 hm2)
+          rw [← ofReal_integral_eq_lintegral_ofReal ((memLp_two_iff_integrable_sq hm2.aestronglyMeasurable).1 hm2)
             (ae_of_all _ fun _ => sq_nonneg _)]
           exact ENNReal.ofReal_le_ofReal hKn
   have hlog2 : MemLp (fun x => Real.log (ρ x)) 2 := by

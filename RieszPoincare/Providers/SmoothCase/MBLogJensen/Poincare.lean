@@ -217,7 +217,7 @@ theorem poincare_torus {u : UnitAddTorus (Fin d) → ℝ} {w : UnitAddTorus (Fin
   rw [hnu] at hPu
   -- Parseval for `w_j`
   have hwj : ∀ j, MemLp (fun x => w x j) 2 := fun j =>
-    hw.of_le ((EuclideanSpace.proj j).continuous.comp_aestronglyMeasurable hw.1)
+    hw.of_le ((EuclideanSpace.proj j).continuous.comp_aestronglyMeasurable hw.aestronglyMeasurable)
       (ae_of_all _ fun x => by simpa using PiLp.norm_apply_le (w x) j)
   have hPw : ∀ j, HasSum (fun ℓ => ‖mFourierCoeff (fun x => (w x j : ℂ)) ℓ‖ ^ 2)
       (∫ t, w t j ^ 2) := fun j => by
@@ -269,10 +269,10 @@ theorem poincare_torus {u : UnitAddTorus (Fin d) → ℝ} {w : UnitAddTorus (Fin
     rw [ha0, h0, Complex.norm_real, Real.norm_eq_abs, sq_abs]
   have hw2 : ∑ j, ∫ t, w t j ^ 2 = ∫ t, ‖w t‖ ^ 2 := by
     rw [← integral_finset_sum _ fun j _ => (memLp_two_iff_integrable_sq
-      (hwj j).1).1 (hwj j)]
+      (hwj j).aestronglyMeasurable).1 (hwj j)]
     refine integral_congr_ae (ae_of_all _ fun t => ?_)
     simp only [EuclideanSpace.norm_sq_eq, Real.norm_eq_abs, sq_abs]
-  have hu2 : Integrable fun x => u x ^ 2 := (memLp_two_iff_integrable_sq hu.1).1 hu
+  have hu2 : Integrable fun x => u x ^ 2 := (memLp_two_iff_integrable_sq hu.aestronglyMeasurable).1 hu
   have hvar : ∫ x, (u x - ∫ y, u y) ^ 2 = (∫ x, u x ^ 2) - (∫ x, u x) ^ 2 := by
     have e : ∀ x, (u x - ∫ y, u y) ^ 2 = u x ^ 2 - 2 * (∫ y, u y) * u x + (∫ y, u y) ^ 2 :=
       fun x => by ring
