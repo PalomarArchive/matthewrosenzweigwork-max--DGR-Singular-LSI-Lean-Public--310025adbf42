@@ -1,12 +1,8 @@
 version: v0.4
 project:
   name: Uniform Poincaré inequalities for Riesz gases — periodic diffusive extension
-  description: This formalization establishes uniform Poincaré inequalities for labeled interacting Riesz particles
-    on the unit torus, with constants independent of the number of particles N≥2 and inverse temperature β in a
-    prescribed bounded nonnegative range. The principal estimates cover d≥2 and d−2<s<d, with positive kernel coefficient.
-    The separate bounded-profile result uses 0<s<1, with either a directional distributional bound or an integrable
-    modulus assumption. Other declarations treat the decomposition of the log density, tagged-particle transfer,
-    and agreement of the two definitions of the modulated Gibbs law.
+  description: >-
+    Uniform Poincaré inequalities for smooth tests of N≥2 labeled Riesz particles on the unit torus, with constants independent of N and 0≤β≤B. For d≥2, d−2<s<d and positive kernel coefficient, the canonical and prescribed modulated Gibbs laws admit such estimates uniformly over continuous log backgrounds b with ∫ exp(b)=1 and periodic lift b(x)+κ‖x‖²/2 convex for fixed κ. Under the same background condition, the expanded and literal modulated laws agree for every β≥0. The tagged-particle comparison assumes a measurable nonnegative density q of integral one, a shift c with g+c≥0, and an almost-everywhere bound (g+c)*q≤K. Each marginal is bounded below and above by exp(−BK exp(BK)) and exp(BK) times q-volume, respectively; a many-particle Poincaré constant C transfers to q-volume with constant exp(BK(1+exp(BK))) C. The separate bounded-profile estimates for d≥2 and 0<s<1 assume measurable normalized q with fixed 0<qlo≤q≤qhi almost everywhere. Either the distributional derivative of log q in one oriented coordinate is bounded below by −σ for almost every transverse slice, with one common finite positive measure σ of mass≤S, or the reciprocal of q has a nonnegative nondecreasing modulus w on the periodic lift with ∫₀¹ w(r)r^(−1−s) dr finite. The score-extension estimate in the principal exponent range uses a normalized log background b=b₁+b₂+b₃+c₀: all three periodic lifts are Lipschitz with common bound L, Δb₁≥−κ and D²b₂≤κI distributionally, and b₃=0 or 0≤α≤1, s+1−α<d, with differentiable lift and L-Hölder derivative of exponent α when α>0.
   authors:
   - Matias Delgadino
   - Rishabh Gvalani
